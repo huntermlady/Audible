@@ -1,0 +1,675 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_13_DAL_SEA",
+  "season": 2026,
+  "week": 13,
+  "team": "DAL",
+  "opponent": "SEA",
+  "role": "DC",
+  "generated_at": "2026-12-03T03:20:59Z",
+  "stats_as_of": "2026-11-30",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_13_DAL_SEA",
+      "season": 2026,
+      "team": "DAL",
+      "opponent": "SEA",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "DAL.def.2026.overall.all.epa_per_play",
+        "label": "DAL defense: EPA/play, all plays",
+        "value": 0.114,
+        "display": "+0.11",
+        "unit": "epa",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.0095,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "DAL.def.2026.overall.all.success_rate",
+        "label": "DAL defense: success rate, all plays",
+        "value": 0.4825,
+        "display": "48%",
+        "unit": "rate",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.4416,
+        "league_display": "44%"
+      },
+      {
+        "id": "DAL.def.2026.overall.all.explosive_rate",
+        "label": "DAL defense: explosive-play rate, all plays",
+        "value": 0.1035,
+        "display": "10%",
+        "unit": "rate",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.0876,
+        "league_display": "9%"
+      },
+      {
+        "id": "DAL.def.2026.overall.all.blitz_rate",
+        "label": "DAL defense: blitz rate, all plays",
+        "value": 0.2192,
+        "display": "22%",
+        "unit": "rate",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.3111,
+        "league_display": "31%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d1-long.success_rate",
+        "label": "DAL defense: success rate, 1st & long",
+        "value": 0.4708,
+        "display": "47%",
+        "unit": "rate",
+        "n": 291,
+        "low_sample": false,
+        "league_value": 0.4417,
+        "league_display": "44%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "DAL defense: run success rate, 1st & long",
+        "value": 0.4359,
+        "display": "44%",
+        "unit": "rate",
+        "n": 291,
+        "low_sample": false,
+        "league_value": 0.3849,
+        "league_display": "38%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "DAL defense: dropback success rate, 1st & long",
+        "value": 0.5111,
+        "display": "51%",
+        "unit": "rate",
+        "n": 291,
+        "low_sample": false,
+        "league_value": 0.4991,
+        "league_display": "50%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "DAL defense: explosive-play rate, 1st & long",
+        "value": 0.1134,
+        "display": "11%",
+        "unit": "rate",
+        "n": 291,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d3-short.success_rate",
+        "label": "DAL defense: success rate, 3rd & short",
+        "value": 0.6585,
+        "display": "66%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.5978,
+        "league_display": "60%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "DAL defense: run success rate, 3rd & short",
+        "value": 0.8421,
+        "display": "84%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.6617,
+        "league_display": "66%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "DAL defense: blitz rate, 3rd & short",
+        "value": 0.4091,
+        "display": "41%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.3971,
+        "league_display": "40%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "DAL defense: dropback success rate, 3rd & long",
+        "value": 0.375,
+        "display": "38%",
+        "unit": "rate",
+        "n": 33,
+        "low_sample": false,
+        "league_value": 0.3183,
+        "league_display": "32%"
+      },
+      {
+        "id": "DAL.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "DAL defense: blitz rate, 3rd & long",
+        "value": 0.3125,
+        "display": "31%",
+        "unit": "rate",
+        "n": 33,
+        "low_sample": false,
+        "league_value": 0.4336,
+        "league_display": "43%"
+      },
+      {
+        "id": "DAL.def.2026.zone.red_zone.success_rate",
+        "label": "DAL defense: success rate, red zone",
+        "value": 0.4959,
+        "display": "50%",
+        "unit": "rate",
+        "n": 123,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "DAL.def.2026.zone.red_zone.epa_per_play",
+        "label": "DAL defense: EPA/play, red zone",
+        "value": 0.1294,
+        "display": "+0.13",
+        "unit": "epa",
+        "n": 123,
+        "low_sample": false,
+        "league_value": 0.051,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "DAL.def.2026.zone.red_zone.pass_success_rate",
+        "label": "DAL defense: dropback success rate, red zone",
+        "value": 0.5357,
+        "display": "54%",
+        "unit": "rate",
+        "n": 123,
+        "low_sample": false,
+        "league_value": 0.4261,
+        "league_display": "43%"
+      },
+      {
+        "id": "DAL.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "DAL defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.4865,
+        "display": "49%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.4235,
+        "league_display": "42%"
+      },
+      {
+        "id": "SEA.off.2026.overall.all.epa_per_play",
+        "label": "SEA offense: EPA/play, all plays",
+        "value": -0.0215,
+        "display": "-0.02",
+        "unit": "epa",
+        "n": 670,
+        "low_sample": false,
+        "league_value": 0.0095,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "SEA.off.2026.overall.all.success_rate",
+        "label": "SEA offense: success rate, all plays",
+        "value": 0.4313,
+        "display": "43%",
+        "unit": "rate",
+        "n": 670,
+        "low_sample": false,
+        "league_value": 0.4416,
+        "league_display": "44%"
+      },
+      {
+        "id": "SEA.off.2026.overall.all.pass_rate",
+        "label": "SEA offense: pass rate, all plays",
+        "value": 0.5612,
+        "display": "56%",
+        "unit": "rate",
+        "n": 670,
+        "low_sample": false,
+        "league_value": 0.601,
+        "league_display": "60%"
+      },
+      {
+        "id": "SEA.off.2026.overall.all.proe",
+        "label": "SEA offense: pass rate over expected, all plays",
+        "value": -0.0533,
+        "display": "-5%",
+        "unit": "rate",
+        "n": 670,
+        "low_sample": false,
+        "league_value": -0.0138,
+        "league_display": "-1%"
+      },
+      {
+        "id": "SEA.off.2026.overall.all.explosive_rate",
+        "label": "SEA offense: explosive-play rate, all plays",
+        "value": 0.0821,
+        "display": "8%",
+        "unit": "rate",
+        "n": 670,
+        "low_sample": false,
+        "league_value": 0.0876,
+        "league_display": "9%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d1-long.pass_rate",
+        "label": "SEA offense: pass rate, 1st & long",
+        "value": 0.428,
+        "display": "43%",
+        "unit": "rate",
+        "n": 271,
+        "low_sample": false,
+        "league_value": 0.4972,
+        "league_display": "50%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d1-long.proe",
+        "label": "SEA offense: pass rate over expected, 1st & long",
+        "value": -0.069,
+        "display": "-7%",
+        "unit": "rate",
+        "n": 271,
+        "low_sample": false,
+        "league_value": -0.0158,
+        "league_display": "-2%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d1-long.success_rate",
+        "label": "SEA offense: success rate, 1st & long",
+        "value": 0.4391,
+        "display": "44%",
+        "unit": "rate",
+        "n": 271,
+        "low_sample": false,
+        "league_value": 0.4417,
+        "league_display": "44%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "SEA offense: play-action rate, 1st & long",
+        "value": 0.4224,
+        "display": "42%",
+        "unit": "rate",
+        "n": 271,
+        "low_sample": false,
+        "league_value": 0.3963,
+        "league_display": "40%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d3-short.pass_rate",
+        "label": "SEA offense: pass rate, 3rd & short",
+        "value": 0.4688,
+        "display": "47%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.477,
+        "league_display": "48%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d3-short.success_rate",
+        "label": "SEA offense: success rate, 3rd & short",
+        "value": 0.5313,
+        "display": "53%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.5978,
+        "league_display": "60%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "SEA offense: run success rate, 3rd & short",
+        "value": 0.4118,
+        "display": "41%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.6617,
+        "league_display": "66%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "SEA offense: dropback success rate, 3rd & long",
+        "value": 0.4091,
+        "display": "41%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.3183,
+        "league_display": "32%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d3-long.sack_rate",
+        "label": "SEA offense: sack rate, 3rd & long",
+        "value": 0.1136,
+        "display": "11%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.1038,
+        "league_display": "10%"
+      },
+      {
+        "id": "SEA.off.2026.down_dist.d3-long.screen_rate",
+        "label": "SEA offense: screen rate, 3rd & long",
+        "value": 0,
+        "display": "0%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.0672,
+        "league_display": "7%"
+      },
+      {
+        "id": "SEA.off.2026.zone.red_zone.pass_rate",
+        "label": "SEA offense: pass rate, red zone",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 90,
+        "low_sample": false,
+        "league_value": 0.5295,
+        "league_display": "53%"
+      },
+      {
+        "id": "SEA.off.2026.zone.red_zone.success_rate",
+        "label": "SEA offense: success rate, red zone",
+        "value": 0.4556,
+        "display": "46%",
+        "unit": "rate",
+        "n": 90,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "SEA.off.2026.zone.red_zone.epa_per_play",
+        "label": "SEA offense: EPA/play, red zone",
+        "value": -0.0437,
+        "display": "-0.04",
+        "unit": "epa",
+        "n": 90,
+        "low_sample": false,
+        "league_value": 0.051,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "SEA.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "SEA offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8125,
+        "display": "81%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.8309,
+        "league_display": "83%"
+      },
+      {
+        "id": "SEA.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "SEA offense: success rate, trailing by one score, two-minute",
+        "value": 0.25,
+        "display": "25%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.4457,
+        "league_display": "45%"
+      }
+    ]
+  },
+  "headline": "Against a pass-heavy, low-projection offense, prioritize pass coverage and pressure to limit deep threats and exploit play-action tendencies.",
+  "keys": [
+    {
+      "detail": "SEA offense has a below-leverage pass rate over expected (-5%) and underperforms in 1st & long pass success (43% vs league 50%), indicating a weak pass game that can be exploited with pressure and man coverage.",
+      "stat_ids": [
+        "SEA.off.2026.overall.all.proe",
+        "SEA.off.2026.down_dist.d1-long.pass_rate",
+        "SEA.off.2026.down_dist.d1-long.success_rate"
+      ],
+      "title": "Weak 1st & Long Pass Game"
+    },
+    {
+      "detail": "SEA offense has a high pass rate in two-minute situations (81%) and low success rate (25%) when trailing, suggesting a high-risk, high-reward offense that needs tight man coverage and simulated pressure to stop drives.",
+      "stat_ids": [
+        "SEA.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "SEA.off.2026.score_time.trail_1_8-two_minute.success_rate"
+      ],
+      "title": "High-Risk Two-Minute Offense"
+    },
+    {
+      "detail": "DAL defense has a 48% overall success rate and 47% success rate on 1st & long, which is about league average, but its 3rd & long pass success rate (38%) is well below league average, indicating a vulnerability in deep passing situations.",
+      "stat_ids": [
+        "DAL.def.2026.overall.all.success_rate",
+        "DAL.def.2026.down_dist.d3-long.pass_success_rate"
+      ],
+      "title": "Vulnerability on 3rd & Long"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Even front with single-high shell",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=41 for 3rd & short success rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Even front with single-high shell",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "SEA.off.2026.down_dist.d1-long.pass_rate",
+            "SEA.off.2026.down_dist.d1-long.proe"
+          ],
+          "text": "SEA offense has a low pass rate over expected and underperforms in 1st & long, suggesting a weak pass game that can be exploited with a balanced front and man coverage."
+        },
+        {
+          "stat_ids": [
+            "DAL.def.2026.down_dist.d1-long.success_rate",
+            "DAL.def.2026.down_dist.d1-long.pass_success_rate"
+          ],
+          "text": "DAL defense has a 47% success rate on 1st & long, about league average, indicating a solid foundation for early downs."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Tight man coverage with 41% blitz rate",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "blitz",
+          "when": "third_short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=41 for 3rd & short success rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Tight man coverage with 41% blitz rate",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "blitz"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "SEA.off.2026.down_dist.d3-long.sack_rate",
+            "SEA.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "SEA offense has a 11% sack rate and 0% screen rate on 3rd & long, indicating a low risk of run plays and high reliance on pass, making man coverage essential."
+        },
+        {
+          "stat_ids": [
+            "DAL.def.2026.down_dist.d3-long.pass_success_rate",
+            "DAL.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "DAL defense has a 38% pass success rate and 31% blitz rate on 3rd & long, showing a below-average performance and low pressure, indicating a need for more pressure."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Two-deep shell with simulated pressure",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=33 for 3rd & long data; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Two-deep shell with simulated pressure",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "SEA.off.2026.down_dist.d3-long.pass_success_rate",
+            "SEA.off.2026.down_dist.d3-long.sack_rate"
+          ],
+          "text": "SEA offense has a 41% pass success rate and 11% sack rate on 3rd & long, indicating a high pass attempt rate with low success, making deep coverage and pressure critical."
+        },
+        {
+          "stat_ids": [
+            "DAL.def.2026.down_dist.d3-long.pass_success_rate",
+            "DAL.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "DAL defense has a 38% pass success rate and 31% blitz rate on 3rd & long, showing a below-average performance and low pressure, indicating a need for more pressure."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Two-deep zone with man coverage behind",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=90 for red zone data; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Two-deep zone with man coverage behind",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "SEA.off.2026.zone.red_zone.pass_rate",
+            "SEA.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "SEA offense has a 50% pass rate and 46% success rate in red zone, indicating a high pass volume with low success, making deep coverage essential."
+        },
+        {
+          "stat_ids": [
+            "DAL.def.2026.zone.red_zone.success_rate",
+            "DAL.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "DAL defense has a 50% success rate and 54% pass success rate in red zone, showing a strong performance in this high-pressure zone."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Man coverage with simulated pressure",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=32 for two-minute data; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Man coverage with simulated pressure",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "SEA.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+            "SEA.off.2026.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "SEA offense has an 81% pass rate and 25% success rate when trailing, indicating a high-risk, high-reward offense that needs tight man coverage and simulated pressure to stop drives."
+        },
+        {
+          "stat_ids": [
+            "DAL.def.2026.overall.all.success_rate",
+            "DAL.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "DAL defense has a 48% overall success rate and 50% red zone success rate, showing a consistent performance that supports a defensive focus on man coverage."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_13_CIN_CLE",
+  "season": 2026,
+  "week": 13,
+  "team": "CLE",
+  "opponent": "CIN",
+  "role": "OC",
+  "generated_at": "2026-12-03T03:20:59Z",
+  "stats_as_of": "2026-11-30",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_13_CIN_CLE",
+      "season": 2026,
+      "team": "CLE",
+      "opponent": "CIN",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "CLE.off.2026.overall.all.epa_per_play",
+        "label": "CLE offense: EPA/play, all plays",
+        "value": -0.0431,
+        "display": "-0.04",
+        "unit": "epa",
+        "n": 672,
+        "low_sample": false,
+        "league_value": 0.0095,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.success_rate",
+        "label": "CLE offense: success rate, all plays",
+        "value": 0.4226,
+        "display": "42%",
+        "unit": "rate",
+        "n": 672,
+        "low_sample": false,
+        "league_value": 0.4416,
+        "league_display": "44%"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.pass_rate",
+        "label": "CLE offense: pass rate, all plays",
+        "value": 0.6548,
+        "display": "65%",
+        "unit": "rate",
+        "n": 672,
+        "low_sample": false,
+        "league_value": 0.601,
+        "league_display": "60%"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.proe",
+        "label": "CLE offense: pass rate over expected, all plays",
+        "value": 0.0063,
+        "display": "1%",
+        "unit": "rate",
+        "n": 672,
+        "low_sample": false,
+        "league_value": -0.0138,
+        "league_display": "-1%"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.explosive_rate",
+        "label": "CLE offense: explosive-play rate, all plays",
+        "value": 0.0789,
+        "display": "8%",
+        "unit": "rate",
+        "n": 672,
+        "low_sample": false,
+        "league_value": 0.0876,
+        "league_display": "9%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.pass_rate",
+        "label": "CLE offense: pass rate, 1st & long",
+        "value": 0.5747,
+        "display": "57%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.4972,
+        "league_display": "50%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.proe",
+        "label": "CLE offense: pass rate over expected, 1st & long",
+        "value": 0.0347,
+        "display": "3%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": -0.0158,
+        "league_display": "-2%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.success_rate",
+        "label": "CLE offense: success rate, 1st & long",
+        "value": 0.4406,
+        "display": "44%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.4417,
+        "league_display": "44%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "CLE offense: play-action rate, 1st & long",
+        "value": 0.36,
+        "display": "36%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.3963,
+        "league_display": "40%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-short.pass_rate",
+        "label": "CLE offense: pass rate, 3rd & short",
+        "value": 0.3636,
+        "display": "36%",
+        "unit": "rate",
+        "n": 33,
+        "low_sample": false,
+        "league_value": 0.477,
+        "league_display": "48%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-short.success_rate",
+        "label": "CLE offense: success rate, 3rd & short",
+        "value": 0.6364,
+        "display": "64%",
+        "unit": "rate",
+        "n": 33,
+        "low_sample": false,
+        "league_value": 0.5978,
+        "league_display": "60%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "CLE offense: run success rate, 3rd & short",
+        "value": 0.5714,
+        "display": "57%",
+        "unit": "rate",
+        "n": 33,
+        "low_sample": false,
+        "league_value": 0.6617,
+        "league_display": "66%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "CLE offense: dropback success rate, 3rd & long",
+        "value": 0.2143,
+        "display": "21%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.3183,
+        "league_display": "32%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-long.sack_rate",
+        "label": "CLE offense: sack rate, 3rd & long",
+        "value": 0.119,
+        "display": "12%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.1038,
+        "league_display": "10%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-long.screen_rate",
+        "label": "CLE offense: screen rate, 3rd & long",
+        "value": 0.0476,
+        "display": "5%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.0672,
+        "league_display": "7%"
+      },
+      {
+        "id": "CLE.off.2026.zone.red_zone.pass_rate",
+        "label": "CLE offense: pass rate, red zone",
+        "value": 0.5263,
+        "display": "53%",
+        "unit": "rate",
+        "n": 76,
+        "low_sample": false,
+        "league_value": 0.5295,
+        "league_display": "53%"
+      },
+      {
+        "id": "CLE.off.2026.zone.red_zone.success_rate",
+        "label": "CLE offense: success rate, red zone",
+        "value": 0.4342,
+        "display": "43%",
+        "unit": "rate",
+        "n": 76,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "CLE.off.2026.zone.red_zone.epa_per_play",
+        "label": "CLE offense: EPA/play, red zone",
+        "value": -0.1174,
+        "display": "-0.12",
+        "unit": "epa",
+        "n": 76,
+        "low_sample": false,
+        "league_value": 0.051,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "CLE.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "CLE offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8966,
+        "display": "90%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.8309,
+        "league_display": "83%"
+      },
+      {
+        "id": "CLE.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "CLE offense: success rate, trailing by one score, two-minute",
+        "value": 0.4138,
+        "display": "41%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.4457,
+        "league_display": "45%"
+      },
+      {
+        "id": "CIN.def.2026.overall.all.epa_per_play",
+        "label": "CIN defense: EPA/play, all plays",
+        "value": -0.0007,
+        "display": "0.00",
+        "unit": "epa",
+        "n": 674,
+        "low_sample": false,
+        "league_value": 0.0095,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "CIN.def.2026.overall.all.success_rate",
+        "label": "CIN defense: success rate, all plays",
+        "value": 0.4466,
+        "display": "45%",
+        "unit": "rate",
+        "n": 674,
+        "low_sample": false,
+        "league_value": 0.4416,
+        "league_display": "44%"
+      },
+      {
+        "id": "CIN.def.2026.overall.all.explosive_rate",
+        "label": "CIN defense: explosive-play rate, all plays",
+        "value": 0.0994,
+        "display": "10%",
+        "unit": "rate",
+        "n": 674,
+        "low_sample": false,
+        "league_value": 0.0876,
+        "league_display": "9%"
+      },
+      {
+        "id": "CIN.def.2026.overall.all.blitz_rate",
+        "label": "CIN defense: blitz rate, all plays",
+        "value": 0.1837,
+        "display": "18%",
+        "unit": "rate",
+        "n": 674,
+        "low_sample": false,
+        "league_value": 0.3111,
+        "league_display": "31%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d1-long.success_rate",
+        "label": "CIN defense: success rate, 1st & long",
+        "value": 0.4291,
+        "display": "43%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.4417,
+        "league_display": "44%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "CIN defense: run success rate, 1st & long",
+        "value": 0.3509,
+        "display": "35%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.3849,
+        "league_display": "38%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "CIN defense: dropback success rate, 1st & long",
+        "value": 0.4898,
+        "display": "49%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.4991,
+        "league_display": "50%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "CIN defense: explosive-play rate, 1st & long",
+        "value": 0.0996,
+        "display": "10%",
+        "unit": "rate",
+        "n": 261,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d3-short.success_rate",
+        "label": "CIN defense: success rate, 3rd & short",
+        "value": 0.6923,
+        "display": "69%",
+        "unit": "rate",
+        "n": 39,
+        "low_sample": false,
+        "league_value": 0.5978,
+        "league_display": "60%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "CIN defense: run success rate, 3rd & short",
+        "value": 0.6522,
+        "display": "65%",
+        "unit": "rate",
+        "n": 39,
+        "low_sample": false,
+        "league_value": 0.6617,
+        "league_display": "66%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "CIN defense: blitz rate, 3rd & short",
+        "value": 0.375,
+        "display": "38%",
+        "unit": "rate",
+        "n": 39,
+        "low_sample": false,
+        "league_value": 0.3971,
+        "league_display": "40%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "CIN defense: dropback success rate, 3rd & long",
+        "value": 0.3214,
+        "display": "32%",
+        "unit": "rate",
+        "n": 30,
+        "low_sample": false,
+        "league_value": 0.3183,
+        "league_display": "32%"
+      },
+      {
+        "id": "CIN.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "CIN defense: blitz rate, 3rd & long",
+        "value": 0.4643,
+        "display": "46%",
+        "unit": "rate",
+        "n": 30,
+        "low_sample": false,
+        "league_value": 0.4336,
+        "league_display": "43%"
+      },
+      {
+        "id": "CIN.def.2026.zone.red_zone.success_rate",
+        "label": "CIN defense: success rate, red zone",
+        "value": 0.3186,
+        "display": "32%",
+        "unit": "rate",
+        "n": 113,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "CIN.def.2026.zone.red_zone.epa_per_play",
+        "label": "CIN defense: EPA/play, red zone",
+        "value": -0.3093,
+        "display": "-0.31",
+        "unit": "epa",
+        "n": 113,
+        "low_sample": false,
+        "league_value": 0.051,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "CIN.def.2026.zone.red_zone.pass_success_rate",
+        "label": "CIN defense: dropback success rate, red zone",
+        "value": 0.2698,
+        "display": "27%",
+        "unit": "rate",
+        "n": 113,
+        "low_sample": false,
+        "league_value": 0.4261,
+        "league_display": "43%"
+      },
+      {
+        "id": "CIN.def.2025.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "CIN defense: dropback success rate, trailing by one score, two-minute (2025)",
+        "value": 0.425,
+        "display": "43%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.4535,
+        "league_display": "45%"
+      },
+      {
+        "id": "CIN.def.2025.score_time.trail_1_8-two_minute.zone_rate",
+        "label": "CIN defense: zone coverage rate, trailing by one score, two-minute (2025)",
+        "value": 0.7,
+        "display": "70%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.6621,
+        "league_display": "66%"
+      }
+    ]
+  },
+  "headline": "Prioritize play-action and quick passes in third and long situations due to CIN's high blitz rate and poor red zone dropback success.",
+  "keys": [
+    {
+      "detail": "CLE's pass rate on 1st & long is well above league average (57%) and pass rate over expected is +3%, indicating strong pass execution under pressure.",
+      "stat_ids": [
+        "CLE.off.2026.down_dist.d1-long.pass_rate",
+        "CLE.off.2026.down_dist.d1-long.proe"
+      ],
+      "title": "Strong 1st & Long Pass Execution"
+    },
+    {
+      "detail": "CIN defense has a high blitz rate (18%) and poor red zone dropback success (27%), making deep passes and red zone plays risky.",
+      "stat_ids": [
+        "CIN.def.2026.overall.all.blitz_rate",
+        "CIN.def.2026.zone.red_zone.pass_success_rate"
+      ],
+      "title": "CIN Defense Over-Relies on Blitz and Fails in Red Zone"
+    },
+    {
+      "detail": "CLE's explosive-play rate (8%) is slightly below league average, and run success on 3rd & short is below league (57%), indicating limited run efficiency.",
+      "stat_ids": [
+        "CLE.off.2026.overall.all.explosive_rate",
+        "CLE.off.2026.down_dist.d3-short.run_success_rate"
+      ],
+      "title": "Limited Run Efficiency in Short Yardage"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "1st & 10"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=33 for 3rd & short success rate; confidence reduced"
+      ],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.down_dist.d1-long.pass_rate",
+            "CLE.off.2026.down_dist.d1-long.proe"
+          ],
+          "text": "CLE's pass rate on 1st & long is 57% (above league), and pass rate over expected is +3%, indicating strong pass execution under pressure."
+        },
+        {
+          "stat_ids": [
+            "CIN.def.2026.down_dist.d1-long.pass_success_rate",
+            "CIN.def.2026.down_dist.d1-long.explosive_rate"
+          ],
+          "text": "CIN's pass success rate on 1st & long is 49% (league 50%), and explosive rate is 10%, suggesting a balanced defense with limited pressure on passes."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "3rd & short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=39 for 3rd & short success rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.down_dist.d3-short.run_success_rate",
+            "CIN.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "CLE's 3rd & short run success rate is 57% (below league), and CIN's run success rate is 65% (above league), indicating CIN's run defense is strong."
+        },
+        {
+          "stat_ids": [
+            "CIN.def.2026.down_dist.d3-short.blitz_rate",
+            "CLE.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "CIN's 3rd & short blitz rate is 38% (near league), suggesting a balanced defense that may not over-press runs."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "3rd & long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=43 for 3rd & long screen rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.down_dist.d3-long.screen_rate",
+            "CIN.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "CLE's screen rate on 3rd & long is 5% (league 7%), and CIN's blitz rate on 3rd & long is 46% (above league), indicating a high-pressure defense that benefits from screen plays."
+        },
+        {
+          "stat_ids": [
+            "CIN.def.2026.down_dist.d3-long.blitz_rate",
+            "CIN.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "CIN's 3rd & long blitz rate is 46% (above league), and pass success rate is 32% (league 32%), suggesting a defense that pressures the pass but fails to stop it."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=76 for red zone EPA/play; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.zone.red_zone.pass_rate",
+            "CLE.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "CLE's red zone pass rate is 53% (league 53%) and success rate is 43% (league 45%), indicating consistent pass execution in tight spaces."
+        },
+        {
+          "stat_ids": [
+            "CIN.def.2026.zone.red_zone.success_rate",
+            "CIN.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "CIN's red zone success rate is 32% (league 45%) and pass success rate is 27%, indicating a weak defense in the red zone."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=47 for 2025 trailing defense data; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CIN.def.2025.score_time.trail_1_8-two_minute.pass_success_rate",
+            "CIN.def.2025.score_time.trail_1_8-two_minute.zone_rate"
+          ],
+          "text": "CIN's two-minute pass success rate is 43% (league 45%) and zone coverage rate is 70% (above league), suggesting a strong zone defense that may limit passing options."
+        },
+        {
+          "stat_ids": [
+            "CLE.off.2026.overall.all.explosive_rate",
+            "CLE.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "CLE's explosive-play rate is 8% (below league), indicating limited high-risk plays; a quick pass is safer than a run."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}
