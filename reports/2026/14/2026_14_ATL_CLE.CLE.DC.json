@@ -1,0 +1,678 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_ATL_CLE",
+  "season": 2026,
+  "week": 14,
+  "team": "CLE",
+  "opponent": "ATL",
+  "role": "DC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_ATL_CLE",
+      "season": 2026,
+      "team": "CLE",
+      "opponent": "ATL",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "CLE.def.2026.overall.all.epa_per_play",
+        "label": "CLE defense: EPA/play, all plays",
+        "value": -0.0302,
+        "display": "-0.03",
+        "unit": "epa",
+        "n": 746,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "CLE.def.2026.overall.all.success_rate",
+        "label": "CLE defense: success rate, all plays",
+        "value": 0.4169,
+        "display": "42%",
+        "unit": "rate",
+        "n": 746,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "CLE.def.2026.overall.all.explosive_rate",
+        "label": "CLE defense: explosive-play rate, all plays",
+        "value": 0.1059,
+        "display": "11%",
+        "unit": "rate",
+        "n": 746,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "CLE.def.2026.overall.all.blitz_rate",
+        "label": "CLE defense: blitz rate, all plays",
+        "value": 0.2848,
+        "display": "28%",
+        "unit": "rate",
+        "n": 746,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d1-long.success_rate",
+        "label": "CLE defense: success rate, 1st & long",
+        "value": 0.4068,
+        "display": "41%",
+        "unit": "rate",
+        "n": 295,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "CLE defense: run success rate, 1st & long",
+        "value": 0.3649,
+        "display": "36%",
+        "unit": "rate",
+        "n": 295,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "CLE defense: dropback success rate, 1st & long",
+        "value": 0.449,
+        "display": "45%",
+        "unit": "rate",
+        "n": 295,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "CLE defense: explosive-play rate, 1st & long",
+        "value": 0.1153,
+        "display": "12%",
+        "unit": "rate",
+        "n": 295,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d3-short.success_rate",
+        "label": "CLE defense: success rate, 3rd & short",
+        "value": 0.587,
+        "display": "59%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "CLE defense: run success rate, 3rd & short",
+        "value": 0.76,
+        "display": "76%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "CLE defense: blitz rate, 3rd & short",
+        "value": 0.2381,
+        "display": "24%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "CLE defense: dropback success rate, 3rd & long",
+        "value": 0.2708,
+        "display": "27%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "CLE.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "CLE defense: blitz rate, 3rd & long",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "CLE.def.2026.zone.red_zone.success_rate",
+        "label": "CLE defense: success rate, red zone",
+        "value": 0.419,
+        "display": "42%",
+        "unit": "rate",
+        "n": 105,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "CLE.def.2026.zone.red_zone.epa_per_play",
+        "label": "CLE defense: EPA/play, red zone",
+        "value": 0.0181,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 105,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "CLE.def.2026.zone.red_zone.pass_success_rate",
+        "label": "CLE defense: dropback success rate, red zone",
+        "value": 0.3906,
+        "display": "39%",
+        "unit": "rate",
+        "n": 105,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "CLE.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "CLE defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.3846,
+        "display": "38%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      },
+      {
+        "id": "ATL.off.2026.overall.all.epa_per_play",
+        "label": "ATL offense: EPA/play, all plays",
+        "value": -0.092,
+        "display": "-0.09",
+        "unit": "epa",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "ATL.off.2026.overall.all.success_rate",
+        "label": "ATL offense: success rate, all plays",
+        "value": 0.4199,
+        "display": "42%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "ATL.off.2026.overall.all.pass_rate",
+        "label": "ATL offense: pass rate, all plays",
+        "value": 0.5618,
+        "display": "56%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "ATL.off.2026.overall.all.proe",
+        "label": "ATL offense: pass rate over expected, all plays",
+        "value": -0.0664,
+        "display": "-7%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "ATL.off.2026.overall.all.explosive_rate",
+        "label": "ATL offense: explosive-play rate, all plays",
+        "value": 0.0955,
+        "display": "10%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d1-long.pass_rate",
+        "label": "ATL offense: pass rate, 1st & long",
+        "value": 0.4669,
+        "display": "47%",
+        "unit": "rate",
+        "n": 287,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d1-long.proe",
+        "label": "ATL offense: pass rate over expected, 1st & long",
+        "value": -0.0693,
+        "display": "-7%",
+        "unit": "rate",
+        "n": 287,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d1-long.success_rate",
+        "label": "ATL offense: success rate, 1st & long",
+        "value": 0.4495,
+        "display": "45%",
+        "unit": "rate",
+        "n": 287,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "ATL offense: play-action rate, 1st & long",
+        "value": 0.3731,
+        "display": "37%",
+        "unit": "rate",
+        "n": 287,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d3-short.pass_rate",
+        "label": "ATL offense: pass rate, 3rd & short",
+        "value": 0.4286,
+        "display": "43%",
+        "unit": "rate",
+        "n": 42,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d3-short.success_rate",
+        "label": "ATL offense: success rate, 3rd & short",
+        "value": 0.5952,
+        "display": "60%",
+        "unit": "rate",
+        "n": 42,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "ATL offense: run success rate, 3rd & short",
+        "value": 0.5833,
+        "display": "58%",
+        "unit": "rate",
+        "n": 42,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "ATL offense: dropback success rate, 3rd & long",
+        "value": 0.2895,
+        "display": "29%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d3-long.sack_rate",
+        "label": "ATL offense: sack rate, 3rd & long",
+        "value": 0.0263,
+        "display": "3%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "ATL.off.2026.down_dist.d3-long.screen_rate",
+        "label": "ATL offense: screen rate, 3rd & long",
+        "value": 0.1316,
+        "display": "13%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "ATL.off.2026.zone.red_zone.pass_rate",
+        "label": "ATL offense: pass rate, red zone",
+        "value": 0.5288,
+        "display": "53%",
+        "unit": "rate",
+        "n": 104,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "ATL.off.2026.zone.red_zone.success_rate",
+        "label": "ATL offense: success rate, red zone",
+        "value": 0.4231,
+        "display": "42%",
+        "unit": "rate",
+        "n": 104,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "ATL.off.2026.zone.red_zone.epa_per_play",
+        "label": "ATL offense: EPA/play, red zone",
+        "value": 0.019,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 104,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "ATL.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "ATL offense: pass rate, trailing by one score, two-minute",
+        "value": 0.75,
+        "display": "75%",
+        "unit": "rate",
+        "n": 20,
+        "low_sample": false,
+        "league_value": 0.8306,
+        "league_display": "83%"
+      },
+      {
+        "id": "ATL.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "ATL offense: success rate, trailing by one score, two-minute",
+        "value": 0.55,
+        "display": "55%",
+        "unit": "rate",
+        "n": 20,
+        "low_sample": false,
+        "league_value": 0.4463,
+        "league_display": "45%"
+      }
+    ]
+  },
+  "headline": "Against a pass-heavy, play-action-prone offense with a negative pass rate over expected, defend the pass with aggressive pressure and man coverage, especially in third and long and red zone situations.",
+  "keys": [
+    {
+      "detail": "ATL offense has a high pass rate (56%) and a negative pass rate over expected (-7%), indicating a tendency to pass even when not expected to succeed. This calls for strong man coverage and pressure to limit deep passes.",
+      "stat_ids": [
+        "ATL.off.2026.overall.all.pass_rate",
+        "ATL.off.2026.overall.all.proe"
+      ],
+      "title": "Pass-Heavy Offense with Poor Expected Performance"
+    },
+    {
+      "detail": "ATL offense shows a high play-action rate (37%) in 1st & long, suggesting a deceptive run-pass option. This requires a simulated pressure or man coverage behind a front that can react quickly.",
+      "stat_ids": [
+        "ATL.off.2026.down_dist.d1-long.play_action_rate"
+      ],
+      "title": "High Play-Action Usage in 1st & Long"
+    },
+    {
+      "detail": "CLE defense has a low success rate in 3rd & long (27%) and a low dropback success rate (32%) in 3rd & long, indicating vulnerability to deep passes and run plays. This demands a two-deep zone or man coverage with pressure.",
+      "stat_ids": [
+        "CLE.def.2026.down_dist.d3-long.pass_success_rate",
+        "CLE.def.2026.down_dist.d3-long.blitz_rate"
+      ],
+      "title": "Weak 3rd & Long Defense"
+    },
+    {
+      "detail": "ATL offense has a high screen rate (13%) in 3rd & long, which increases the risk of quick runs or short passes. This requires a front that can pressure and a man coverage that can take away slants and fades.",
+      "stat_ids": [
+        "ATL.off.2026.down_dist.d3-long.screen_rate"
+      ],
+      "title": "High Screen Rate in 3rd & Long"
+    },
+    {
+      "detail": "In red zone, both offenses have low success rates (42% for ATL, 42% for CLE), and ATL has a high pass rate (53%), indicating a high-risk, high-reward environment. Man coverage and simulated pressure are essential.",
+      "stat_ids": [
+        "ATL.off.2026.zone.red_zone.pass_rate",
+        "CLE.def.2026.zone.red_zone.success_rate"
+      ],
+      "title": "Red Zone Vulnerability"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "3-deep shell",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "when offense is balanced"
+        }
+      ],
+      "caveats": [
+        "Low sample size for CLE's 3rd & short success rate (n=46) and pass success rate (n=42) reduces confidence in this call."
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "single-high shell",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ATL.off.2026.overall.all.pass_rate"
+          ],
+          "text": "ATL offense has a high pass rate (56%), so a single-high shell with man coverage is a baseline defense to match the pass tendency."
+        },
+        {
+          "stat_ids": [
+            "ATL.off.2026.down_dist.d1-long.play_action_rate"
+          ],
+          "text": "ATL uses play-action (37%) in 1st & long, so a man coverage behind a front that can react is needed to counter deception."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "tight man coverage",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "when offense is balanced"
+        }
+      ],
+      "caveats": [
+        "Low sample size for CLE's 3rd & short pass success rate (n=42) and run success rate (n=42) reduces confidence in this call."
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "tight man coverage",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "CLE has low run success rate in 3rd & short (n=42), indicating vulnerability to run plays."
+        },
+        {
+          "stat_ids": [
+            "ATL.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "ATL has a 58% run success rate in 3rd & short, which is below league average (66%), suggesting a run-heavy tendency."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "two-deep shell",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "when offense is balanced"
+        }
+      ],
+      "caveats": [
+        "Low sample size for CLE's 3rd & long pass success rate (n=51) and blitz rate (n=51) reduces confidence in this call."
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "two-deep shell",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "CLE defense has a 27% pass success rate in 3rd & long, which is below league average (32%)."
+        },
+        {
+          "stat_ids": [
+            "ATL.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "ATL has a 29% dropback success rate in 3rd & long, indicating a high risk of deep passes."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "dime sub-package",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "when trailing by one score"
+        }
+      ],
+      "caveats": [
+        "Low sample size for both red zone success rates (n=105) and pass success rates (n=105) limits confidence in red zone defense."
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "two-deep shell",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ATL.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "ATL has a 53% pass rate in red zone, so a two-deep shell is needed to take away deep passes."
+        },
+        {
+          "stat_ids": [
+            "CLE.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "CLE defense has a 42% success rate in red zone, which is below league average (45%), indicating a need for aggressive coverage."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "man coverage with simulated pressure",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "when trailing by one score"
+        }
+      ],
+      "caveats": [
+        "Very low sample size for ATL's two-minute success rate (n=20) and pass rate (n=20) reduces confidence in this call."
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "man coverage with simulated pressure",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ATL.off.2026.score_time.trail_1_8-two_minute.pass_rate"
+          ],
+          "text": "ATL has a 75% pass rate in two-minute situations, indicating a high reliance on passing under pressure."
+        },
+        {
+          "stat_ids": [
+            "ATL.off.2026.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "ATL has a 55% success rate in two-minute situations, which is above league average (45%), indicating a high-risk, high-reward environment."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

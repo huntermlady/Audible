@@ -1,0 +1,684 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_LAC_LV",
+  "season": 2026,
+  "week": 14,
+  "team": "LV",
+  "opponent": "LAC",
+  "role": "OC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_LAC_LV",
+      "season": 2026,
+      "team": "LV",
+      "opponent": "LAC",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "LV.off.2026.overall.all.epa_per_play",
+        "label": "LV offense: EPA/play, all plays",
+        "value": -0.0071,
+        "display": "-0.01",
+        "unit": "epa",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "LV.off.2026.overall.all.success_rate",
+        "label": "LV offense: success rate, all plays",
+        "value": 0.4214,
+        "display": "42%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "LV.off.2026.overall.all.pass_rate",
+        "label": "LV offense: pass rate, all plays",
+        "value": 0.6203,
+        "display": "62%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "LV.off.2026.overall.all.proe",
+        "label": "LV offense: pass rate over expected, all plays",
+        "value": -0.0309,
+        "display": "-3%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "LV.off.2026.overall.all.explosive_rate",
+        "label": "LV offense: explosive-play rate, all plays",
+        "value": 0.0793,
+        "display": "8%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d1-long.pass_rate",
+        "label": "LV offense: pass rate, 1st & long",
+        "value": 0.6127,
+        "display": "61%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d1-long.proe",
+        "label": "LV offense: pass rate over expected, 1st & long",
+        "value": 0.0644,
+        "display": "6%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d1-long.success_rate",
+        "label": "LV offense: success rate, 1st & long",
+        "value": 0.4366,
+        "display": "44%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "LV offense: play-action rate, 1st & long",
+        "value": 0.4655,
+        "display": "47%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d3-short.pass_rate",
+        "label": "LV offense: pass rate, 3rd & short",
+        "value": 0.525,
+        "display": "53%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d3-short.success_rate",
+        "label": "LV offense: success rate, 3rd & short",
+        "value": 0.65,
+        "display": "65%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "LV offense: run success rate, 3rd & short",
+        "value": 0.6316,
+        "display": "63%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "LV offense: dropback success rate, 3rd & long",
+        "value": 0.325,
+        "display": "33%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d3-long.sack_rate",
+        "label": "LV offense: sack rate, 3rd & long",
+        "value": 0.1,
+        "display": "10%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "LV.off.2026.down_dist.d3-long.screen_rate",
+        "label": "LV offense: screen rate, 3rd & long",
+        "value": 0.075,
+        "display": "8%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "LV.off.2026.zone.red_zone.pass_rate",
+        "label": "LV offense: pass rate, red zone",
+        "value": 0.5517,
+        "display": "55%",
+        "unit": "rate",
+        "n": 116,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "LV.off.2026.zone.red_zone.success_rate",
+        "label": "LV offense: success rate, red zone",
+        "value": 0.3621,
+        "display": "36%",
+        "unit": "rate",
+        "n": 116,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "LV.off.2026.zone.red_zone.epa_per_play",
+        "label": "LV offense: EPA/play, red zone",
+        "value": -0.0378,
+        "display": "-0.04",
+        "unit": "epa",
+        "n": 116,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "LV.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "LV offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8636,
+        "display": "86%",
+        "unit": "rate",
+        "n": 22,
+        "low_sample": false,
+        "league_value": 0.8306,
+        "league_display": "83%"
+      },
+      {
+        "id": "LV.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "LV offense: success rate, trailing by one score, two-minute",
+        "value": 0.3636,
+        "display": "36%",
+        "unit": "rate",
+        "n": 22,
+        "low_sample": false,
+        "league_value": 0.4463,
+        "league_display": "45%"
+      },
+      {
+        "id": "LAC.def.2026.overall.all.epa_per_play",
+        "label": "LAC defense: EPA/play, all plays",
+        "value": 0.0594,
+        "display": "+0.06",
+        "unit": "epa",
+        "n": 714,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "LAC.def.2026.overall.all.success_rate",
+        "label": "LAC defense: success rate, all plays",
+        "value": 0.4524,
+        "display": "45%",
+        "unit": "rate",
+        "n": 714,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "LAC.def.2026.overall.all.explosive_rate",
+        "label": "LAC defense: explosive-play rate, all plays",
+        "value": 0.0868,
+        "display": "9%",
+        "unit": "rate",
+        "n": 714,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "LAC.def.2026.overall.all.blitz_rate",
+        "label": "LAC defense: blitz rate, all plays",
+        "value": 0.2454,
+        "display": "25%",
+        "unit": "rate",
+        "n": 714,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d1-long.success_rate",
+        "label": "LAC defense: success rate, 1st & long",
+        "value": 0.4189,
+        "display": "42%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "LAC defense: run success rate, 1st & long",
+        "value": 0.2919,
+        "display": "29%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "LAC defense: dropback success rate, 1st & long",
+        "value": 0.5704,
+        "display": "57%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "LAC defense: explosive-play rate, 1st & long",
+        "value": 0.1014,
+        "display": "10%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d3-short.success_rate",
+        "label": "LAC defense: success rate, 3rd & short",
+        "value": 0.5122,
+        "display": "51%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "LAC defense: run success rate, 3rd & short",
+        "value": 0.619,
+        "display": "62%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "LAC defense: blitz rate, 3rd & short",
+        "value": 0.6,
+        "display": "60%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "LAC defense: dropback success rate, 3rd & long",
+        "value": 0.3947,
+        "display": "39%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "LAC.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "LAC defense: blitz rate, 3rd & long",
+        "value": 0.3947,
+        "display": "39%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "LAC.def.2026.zone.red_zone.success_rate",
+        "label": "LAC defense: success rate, red zone",
+        "value": 0.4683,
+        "display": "47%",
+        "unit": "rate",
+        "n": 126,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "LAC.def.2026.zone.red_zone.epa_per_play",
+        "label": "LAC defense: EPA/play, red zone",
+        "value": 0.1307,
+        "display": "+0.13",
+        "unit": "epa",
+        "n": 126,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "LAC.def.2026.zone.red_zone.pass_success_rate",
+        "label": "LAC defense: dropback success rate, red zone",
+        "value": 0.4727,
+        "display": "47%",
+        "unit": "rate",
+        "n": 126,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "LAC.def.2025.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "LAC defense: dropback success rate, trailing by one score, two-minute (2025)",
+        "value": 0.375,
+        "display": "38%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.4535,
+        "league_display": "45%"
+      },
+      {
+        "id": "LAC.def.2025.score_time.trail_1_8-two_minute.zone_rate",
+        "label": "LAC defense: zone coverage rate, trailing by one score, two-minute (2025)",
+        "value": 0.7083,
+        "display": "71%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.6621,
+        "league_display": "66%"
+      }
+    ]
+  },
+  "headline": "Prioritize play-action and quick passes in all situations due to LAC's high blitz and low run defense, especially in third and long and red zone scenarios.",
+  "keys": [
+    {
+      "detail": "LV offense has a high play-action rate on 1st & long (47%) and a pass rate above league average (61%), which aligns with LAC's high blitz rate (25%) and poor run defense (29% run success rate).",
+      "stat_ids": [
+        "LV.off.2026.down_dist.d1-long.play_action_rate",
+        "LV.off.2026.down_dist.d1-long.pass_rate",
+        "LAC.def.2026.down_dist.d1-long.run_success_rate"
+      ],
+      "title": "Play-Action Dominance on 1st & Long"
+    },
+    {
+      "detail": "LV offense has a 33% success rate on 3rd & long, below league average, and a 10% sack rate, indicating poor conversion on long downs; LAC defense allows 39% pass success on 3rd & long, which is above league average, suggesting a weak pass defense.",
+      "stat_ids": [
+        "LV.off.2026.down_dist.d3-long.pass_success_rate",
+        "LAC.def.2026.down_dist.d3-long.pass_success_rate",
+        "LV.off.2026.down_dist.d3-long.sack_rate"
+      ],
+      "title": "Weak 3rd & Long Conversion"
+    },
+    {
+      "detail": "LV offense has a 55% pass rate in red zone, above league average, and a -0.04 EPA/play, indicating efficient play; LAC defense allows 47% pass success in red zone and +0.13 EPA/play, showing a strong defensive pressure and poor red zone coverage.",
+      "stat_ids": [
+        "LV.off.2026.zone.red_zone.pass_rate",
+        "LV.off.2026.zone.red_zone.epa_per_play",
+        "LAC.def.2026.zone.red_zone.pass_success_rate",
+        "LAC.def.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Red Zone Efficiency vs. LAC's Pressure"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "Low sample size on 3rd & short success rate (n=40); confidence reduced"
+      ],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LV.off.2026.down_dist.d1-long.play_action_rate",
+            "LAC.def.2026.down_dist.d1-long.pass_success_rate"
+          ],
+          "text": "LV has a 47% play-action rate on 1st & long and LAC allows 57% pass success on 1st & long, indicating a favorable pass environment with play-action."
+        },
+        {
+          "stat_ids": [
+            "LAC.def.2026.down_dist.d1-long.run_success_rate"
+          ],
+          "text": "LAC has a 29% run success rate on 1st & long, indicating poor run defense and a strong pass defense, making play-action a safe and effective option."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Run play",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "third_short"
+        }
+      ],
+      "caveats": [
+        "Low sample size on 3rd & short defense (n=41); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LAC.def.2026.down_dist.d3-short.blitz_rate",
+            "LAC.def.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "LAC has a 60% blitz rate and 51% success rate on 3rd & short, indicating a strong defensive pressure and poor conversion, making quick passes a viable option."
+        },
+        {
+          "stat_ids": [
+            "LV.off.2026.down_dist.d3-short.pass_rate"
+          ],
+          "text": "LV's pass rate on 3rd & short is not explicitly given, but overall pass rate is 61%, suggesting a consistent passing strategy."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "Low sample size on 3rd & long screen rate (n=44); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LV.off.2026.down_dist.d3-long.screen_rate",
+            "LAC.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "LV has an 8% screen rate on 3rd & long and LAC has a 39% blitz rate on 3rd & long, indicating a high risk of pressure and a need for quick, short plays."
+        },
+        {
+          "stat_ids": [
+            "LV.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "LV has a 33% success rate on 3rd & long, below league average, suggesting poor conversion and a need for alternative plays."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant fade",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "Low sample size on red zone success rate (n=116); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LV.off.2026.zone.red_zone.pass_rate",
+            "LV.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "LV has a 55% pass rate and -0.04 EPA/play in red zone, indicating efficient and effective passing under pressure."
+        },
+        {
+          "stat_ids": [
+            "LAC.def.2026.zone.red_zone.pass_success_rate",
+            "LAC.def.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "LAC allows 47% pass success and +0.13 EPA/play in red zone, showing a strong defensive pressure and poor pass defense, making quick passes a high-risk, high-reward option."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Zone coverage pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "Limited data on LAC's two-minute zone coverage (n=29); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass with zone coverage",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LAC.def.2025.score_time.trail_1_8-two_minute.zone_rate"
+          ],
+          "text": "LAC has a 71% zone coverage rate in two-minute scenarios, indicating a strong defensive structure that may limit open passing lanes."
+        },
+        {
+          "stat_ids": [
+            "LAC.def.2025.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "LAC allows only 38% pass success in two-minute scenarios, suggesting a weak pass defense and a high risk of turnovers."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

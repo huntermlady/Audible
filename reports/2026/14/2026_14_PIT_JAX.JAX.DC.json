@@ -1,0 +1,695 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_PIT_JAX",
+  "season": 2026,
+  "week": 14,
+  "team": "JAX",
+  "opponent": "PIT",
+  "role": "DC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_PIT_JAX",
+      "season": 2026,
+      "team": "JAX",
+      "opponent": "PIT",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "JAX.def.2026.overall.all.epa_per_play",
+        "label": "JAX defense: EPA/play, all plays",
+        "value": -0.0818,
+        "display": "-0.08",
+        "unit": "epa",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "JAX.def.2026.overall.all.success_rate",
+        "label": "JAX defense: success rate, all plays",
+        "value": 0.4059,
+        "display": "41%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "JAX.def.2026.overall.all.explosive_rate",
+        "label": "JAX defense: explosive-play rate, all plays",
+        "value": 0.0702,
+        "display": "7%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "JAX.def.2026.overall.all.blitz_rate",
+        "label": "JAX defense: blitz rate, all plays",
+        "value": 0.3363,
+        "display": "34%",
+        "unit": "rate",
+        "n": 712,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d1-long.success_rate",
+        "label": "JAX defense: success rate, 1st & long",
+        "value": 0.4049,
+        "display": "40%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "JAX defense: run success rate, 1st & long",
+        "value": 0.3768,
+        "display": "38%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "JAX defense: dropback success rate, 1st & long",
+        "value": 0.4315,
+        "display": "43%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "JAX defense: explosive-play rate, 1st & long",
+        "value": 0.1021,
+        "display": "10%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d3-short.success_rate",
+        "label": "JAX defense: success rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "JAX defense: run success rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "JAX defense: blitz rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "JAX defense: dropback success rate, 3rd & long",
+        "value": 0.3077,
+        "display": "31%",
+        "unit": "rate",
+        "n": 55,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "JAX.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "JAX defense: blitz rate, 3rd & long",
+        "value": 0.4423,
+        "display": "44%",
+        "unit": "rate",
+        "n": 55,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "JAX.def.2026.zone.red_zone.success_rate",
+        "label": "JAX defense: success rate, red zone",
+        "value": 0.3625,
+        "display": "36%",
+        "unit": "rate",
+        "n": 80,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "JAX.def.2026.zone.red_zone.epa_per_play",
+        "label": "JAX defense: EPA/play, red zone",
+        "value": -0.3467,
+        "display": "-0.35",
+        "unit": "epa",
+        "n": 80,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "JAX.def.2026.zone.red_zone.pass_success_rate",
+        "label": "JAX defense: dropback success rate, red zone",
+        "value": 0.3778,
+        "display": "38%",
+        "unit": "rate",
+        "n": 80,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "JAX.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "JAX defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.4348,
+        "display": "43%",
+        "unit": "rate",
+        "n": 26,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.epa_per_play",
+        "label": "PIT offense: EPA/play, all plays",
+        "value": -0.0195,
+        "display": "-0.02",
+        "unit": "epa",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.success_rate",
+        "label": "PIT offense: success rate, all plays",
+        "value": 0.4089,
+        "display": "41%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.pass_rate",
+        "label": "PIT offense: pass rate, all plays",
+        "value": 0.6217,
+        "display": "62%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.proe",
+        "label": "PIT offense: pass rate over expected, all plays",
+        "value": -0.0094,
+        "display": "-1%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.explosive_rate",
+        "label": "PIT offense: explosive-play rate, all plays",
+        "value": 0.0918,
+        "display": "9%",
+        "unit": "rate",
+        "n": 719,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.pass_rate",
+        "label": "PIT offense: pass rate, 1st & long",
+        "value": 0.5282,
+        "display": "53%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.proe",
+        "label": "PIT offense: pass rate over expected, 1st & long",
+        "value": 0.0061,
+        "display": "1%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.success_rate",
+        "label": "PIT offense: success rate, 1st & long",
+        "value": 0.3732,
+        "display": "37%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "PIT offense: play-action rate, 1st & long",
+        "value": 0.2533,
+        "display": "25%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-short.pass_rate",
+        "label": "PIT offense: pass rate, 3rd & short",
+        "value": 0.4545,
+        "display": "45%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-short.success_rate",
+        "label": "PIT offense: success rate, 3rd & short",
+        "value": 0.7045,
+        "display": "70%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "PIT offense: run success rate, 3rd & short",
+        "value": 0.8333,
+        "display": "83%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "PIT offense: dropback success rate, 3rd & long",
+        "value": 0.275,
+        "display": "28%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-long.sack_rate",
+        "label": "PIT offense: sack rate, 3rd & long",
+        "value": 0.175,
+        "display": "18%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-long.screen_rate",
+        "label": "PIT offense: screen rate, 3rd & long",
+        "value": 0.075,
+        "display": "8%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "PIT.off.2026.zone.red_zone.pass_rate",
+        "label": "PIT offense: pass rate, red zone",
+        "value": 0.6737,
+        "display": "67%",
+        "unit": "rate",
+        "n": 95,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "PIT.off.2026.zone.red_zone.success_rate",
+        "label": "PIT offense: success rate, red zone",
+        "value": 0.3789,
+        "display": "38%",
+        "unit": "rate",
+        "n": 95,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "PIT.off.2026.zone.red_zone.epa_per_play",
+        "label": "PIT offense: EPA/play, red zone",
+        "value": -0.1852,
+        "display": "-0.19",
+        "unit": "epa",
+        "n": 95,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "PIT.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "PIT offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.8507,
+        "display": "85%",
+        "unit": "rate",
+        "n": 67,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "PIT.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "PIT offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.4925,
+        "display": "49%",
+        "unit": "rate",
+        "n": 67,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      }
+    ]
+  },
+  "headline": "Against a high-pass-rate, quick-game offense, prioritize pass coverage and simulated pressure in early downs and third and long situations.",
+  "keys": [
+    {
+      "detail": "JAX defense allows 41% success rate on all plays, which is well below league average of 44%; this indicates a weak overall defensive performance.",
+      "stat_ids": [
+        "JAX.def.2026.overall.all.success_rate"
+      ],
+      "title": "Weak overall success rate"
+    },
+    {
+      "detail": "JAX defense has a 34% blitz rate, which is above league average of 31%; this suggests a tendency to use pressure, but not consistently.",
+      "stat_ids": [
+        "JAX.def.2026.overall.all.blitz_rate"
+      ],
+      "title": "Moderate blitz rate"
+    },
+    {
+      "detail": "PIT offense has a 62% pass rate and 53% pass rate on 1st & long, indicating a strong reliance on passing, especially in high-down situations.",
+      "stat_ids": [
+        "PIT.off.2026.overall.all.pass_rate",
+        "PIT.off.2026.down_dist.d1-long.pass_rate"
+      ],
+      "title": "High pass rate offense"
+    },
+    {
+      "detail": "JAX defense has a 40% success rate on 1st & long, below league average of 44%; this shows poor performance in high-down, high-risk situations.",
+      "stat_ids": [
+        "JAX.def.2026.down_dist.d1-long.success_rate"
+      ],
+      "title": "Poor 1st & long defense"
+    },
+    {
+      "detail": "In the red zone, JAX defense allows a 36% success rate and -0.35 EPA/play, both below league average, indicating a weak red zone defense.",
+      "stat_ids": [
+        "JAX.def.2026.zone.red_zone.success_rate",
+        "JAX.def.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Weak red zone defense"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "2-man coverage",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=38 for 3rd & short; confidence reduced for 3rd & short calls"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "2-man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.overall.all.pass_rate"
+          ],
+          "text": "PIT offense has a 62% pass rate, which is above league average, so coverage must be focused on pass protection."
+        },
+        {
+          "stat_ids": [
+            "JAX.def.2026.down_dist.d1-long.success_rate"
+          ],
+          "text": "JAX defense has a 40% success rate on 1st & long, which is below league average, indicating a need for stronger pass coverage."
+        },
+        {
+          "stat_ids": [
+            "JAX.def.2026.overall.all.success_rate"
+          ],
+          "text": "JAX defense's overall success rate of 41% is below league average, suggesting a general weakness in stopping the offense."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "2-man coverage",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "third_short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=38 for 3rd & short; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "2-man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "PIT offense has an 83% run success rate on 3rd & short, indicating a strong run game that must be contained."
+        },
+        {
+          "stat_ids": [
+            "JAX.def.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "No data available for 3rd & short success rate; inference based on overall performance."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "2-man coverage",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=55 for 3rd & long; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "2-man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "JAX.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "JAX defense has a 31% dropback success rate on 3rd & long, below league average of 32%, indicating poor pass defense."
+        },
+        {
+          "stat_ids": [
+            "PIT.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "PIT offense has a 28% dropback success rate on 3rd & long, which is below league average, suggesting a high-risk pass attempt."
+        },
+        {
+          "stat_ids": [
+            "JAX.def.2026.overall.all.success_rate"
+          ],
+          "text": "JAX defense's overall success rate of 41% is below league average, indicating a general weakness in stopping the offense."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "2-man coverage",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=80 for red zone defense; confidence reduced"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "2-man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "JAX.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "JAX defense has a 36% success rate in the red zone, which is below league average of 45%, indicating a need for tighter coverage."
+        },
+        {
+          "stat_ids": [
+            "JAX.def.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "JAX defense has -0.35 EPA/play in the red zone, which is below league average, showing a tendency to allow more negative plays."
+        },
+        {
+          "stat_ids": [
+            "PIT.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "PIT offense has a 67% pass rate in the red zone, indicating a strong reliance on passing in high-pressure zones."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "2-man coverage",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "No direct data for PIT offense in two-minute scenario; inference based on 2025 data"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "2-man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2025.score_time.trail_1_8-two_minute.pass_rate"
+          ],
+          "text": "PIT offense has an 85% pass rate in two-minute situations, indicating a strong tendency to pass under pressure."
+        },
+        {
+          "stat_ids": [
+            "PIT.off.2025.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "PIT offense has a 49% success rate in two-minute situations, which is above league average, suggesting a high-risk, high-reward pass game."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

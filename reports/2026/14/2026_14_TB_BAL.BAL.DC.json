@@ -1,0 +1,604 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_TB_BAL",
+  "season": 2026,
+  "week": 14,
+  "team": "BAL",
+  "opponent": "TB",
+  "role": "DC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_TB_BAL",
+      "season": 2026,
+      "team": "BAL",
+      "opponent": "TB",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "BAL.def.2026.overall.all.epa_per_play",
+        "label": "BAL defense: EPA/play, all plays",
+        "value": 0.0232,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.success_rate",
+        "label": "BAL defense: success rate, all plays",
+        "value": 0.4489,
+        "display": "45%",
+        "unit": "rate",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.explosive_rate",
+        "label": "BAL defense: explosive-play rate, all plays",
+        "value": 0.082,
+        "display": "8%",
+        "unit": "rate",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.blitz_rate",
+        "label": "BAL defense: blitz rate, all plays",
+        "value": 0.3204,
+        "display": "32%",
+        "unit": "rate",
+        "n": 744,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.success_rate",
+        "label": "BAL defense: success rate, 1st & long",
+        "value": 0.4646,
+        "display": "46%",
+        "unit": "rate",
+        "n": 297,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "BAL defense: run success rate, 1st & long",
+        "value": 0.4129,
+        "display": "41%",
+        "unit": "rate",
+        "n": 297,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "BAL defense: dropback success rate, 1st & long",
+        "value": 0.5211,
+        "display": "52%",
+        "unit": "rate",
+        "n": 297,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "BAL defense: explosive-play rate, 1st & long",
+        "value": 0.0943,
+        "display": "9%",
+        "unit": "rate",
+        "n": 297,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-short.success_rate",
+        "label": "BAL defense: success rate, 3rd & short",
+        "value": 0.475,
+        "display": "48%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "BAL defense: run success rate, 3rd & short",
+        "value": 0.4211,
+        "display": "42%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "BAL defense: blitz rate, 3rd & short",
+        "value": 0.7143,
+        "display": "71%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "BAL defense: dropback success rate, 3rd & long",
+        "value": 0.4545,
+        "display": "45%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "BAL defense: blitz rate, 3rd & long",
+        "value": 0.3182,
+        "display": "32%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "BAL.def.2026.zone.red_zone.success_rate",
+        "label": "BAL defense: success rate, red zone",
+        "value": 0.472,
+        "display": "47%",
+        "unit": "rate",
+        "n": 125,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "BAL.def.2026.zone.red_zone.epa_per_play",
+        "label": "BAL defense: EPA/play, red zone",
+        "value": 0.0788,
+        "display": "+0.08",
+        "unit": "epa",
+        "n": 125,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "BAL.def.2026.zone.red_zone.pass_success_rate",
+        "label": "BAL defense: dropback success rate, red zone",
+        "value": 0.3585,
+        "display": "36%",
+        "unit": "rate",
+        "n": 125,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "BAL.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "BAL defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.45,
+        "display": "45%",
+        "unit": "rate",
+        "n": 23,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      },
+      {
+        "id": "TB.off.2026.overall.all.epa_per_play",
+        "label": "TB offense: EPA/play, all plays",
+        "value": -0.045,
+        "display": "-0.05",
+        "unit": "epa",
+        "n": 751,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "TB.off.2026.overall.all.success_rate",
+        "label": "TB offense: success rate, all plays",
+        "value": 0.4181,
+        "display": "42%",
+        "unit": "rate",
+        "n": 751,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "TB.off.2026.overall.all.pass_rate",
+        "label": "TB offense: pass rate, all plays",
+        "value": 0.5579,
+        "display": "56%",
+        "unit": "rate",
+        "n": 751,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "TB.off.2026.overall.all.proe",
+        "label": "TB offense: pass rate over expected, all plays",
+        "value": -0.089,
+        "display": "-9%",
+        "unit": "rate",
+        "n": 751,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "TB.off.2026.overall.all.explosive_rate",
+        "label": "TB offense: explosive-play rate, all plays",
+        "value": 0.0826,
+        "display": "8%",
+        "unit": "rate",
+        "n": 751,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d1-long.pass_rate",
+        "label": "TB offense: pass rate, 1st & long",
+        "value": 0.4296,
+        "display": "43%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d1-long.proe",
+        "label": "TB offense: pass rate over expected, 1st & long",
+        "value": -0.1117,
+        "display": "-11%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d1-long.success_rate",
+        "label": "TB offense: success rate, 1st & long",
+        "value": 0.3908,
+        "display": "39%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "TB offense: play-action rate, 1st & long",
+        "value": 0.4344,
+        "display": "43%",
+        "unit": "rate",
+        "n": 284,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d3-short.pass_rate",
+        "label": "TB offense: pass rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d3-short.success_rate",
+        "label": "TB offense: success rate, 3rd & short",
+        "value": 0.7037,
+        "display": "70%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "TB offense: run success rate, 3rd & short",
+        "value": 0.7037,
+        "display": "70%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "TB offense: dropback success rate, 3rd & long",
+        "value": 0.2889,
+        "display": "29%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d3-long.sack_rate",
+        "label": "TB offense: sack rate, 3rd & long",
+        "value": 0.1778,
+        "display": "18%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "TB.off.2026.down_dist.d3-long.screen_rate",
+        "label": "TB offense: screen rate, 3rd & long",
+        "value": 0.0889,
+        "display": "9%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "TB.off.2026.zone.red_zone.pass_rate",
+        "label": "TB offense: pass rate, red zone",
+        "value": 0.4724,
+        "display": "47%",
+        "unit": "rate",
+        "n": 127,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "TB.off.2026.zone.red_zone.success_rate",
+        "label": "TB offense: success rate, red zone",
+        "value": 0.4724,
+        "display": "47%",
+        "unit": "rate",
+        "n": 127,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "TB.off.2026.zone.red_zone.epa_per_play",
+        "label": "TB offense: EPA/play, red zone",
+        "value": 0.0211,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 127,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "TB.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "TB offense: pass rate, trailing by one score, two-minute",
+        "value": 0.9375,
+        "display": "94%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.8306,
+        "league_display": "83%"
+      },
+      {
+        "id": "TB.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "TB offense: success rate, trailing by one score, two-minute",
+        "value": 0.2813,
+        "display": "28%",
+        "unit": "rate",
+        "n": 32,
+        "low_sample": false,
+        "league_value": 0.4463,
+        "league_display": "45%"
+      }
+    ]
+  },
+  "headline": "Against a pass-heavy, underperforming offense with a low success rate on first downs, prioritize pressure and man coverage to disrupt timing and force mistakes.",
+  "keys": [
+    {
+      "detail": "BAL defense has a 45% success rate on all plays, slightly above league average, and a 32% blitz rate, which is about league average. This suggests a balanced defense that can apply pressure without overextending.",
+      "stat_ids": [
+        "BAL.def.2026.overall.all.success_rate",
+        "BAL.def.2026.overall.all.blitz_rate"
+      ],
+      "title": "Solid Overall Defense with Balanced Pressure"
+    },
+    {
+      "detail": "TB offense has a 56% pass rate and a -9% pass rate over expected, indicating a tendency to pass with poor efficiency. This makes man coverage and simulated pressure highly effective.",
+      "stat_ids": [
+        "TB.off.2026.overall.all.pass_rate",
+        "TB.off.2026.overall.all.proe"
+      ],
+      "title": "Offense Overreaches on Pass Attempts"
+    },
+    {
+      "detail": "In 3rd & long, BAL defense allows only 45% dropback success rate and has a 32% blitz rate, which is below league average. This indicates a vulnerability to deep passes and a need for a two-deep shell.",
+      "stat_ids": [
+        "BAL.def.2026.down_dist.d3-long.pass_success_rate",
+        "BAL.def.2026.down_dist.d3-long.blitz_rate"
+      ],
+      "title": "Weak 3rd & Long Dropback Defense"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "TB.off.2026.overall.all.pass_rate"
+          ],
+          "text": "TB offense has a 56% pass rate, which is above league average, so man coverage is a key defensive response."
+        },
+        {
+          "stat_ids": [
+            "TB.off.2026.overall.all.proe"
+          ],
+          "text": "TB offense has a -9% pass rate over expected, indicating poor pass execution, making man coverage effective."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "TB.off.2026.down_dist.d3-short.pass_rate"
+          ],
+          "text": "TB offense has a 50% pass rate on 3rd & short, which is above league average, indicating a high pass volume in short yardage."
+        },
+        {
+          "stat_ids": [
+            "TB.off.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "TB offense has a 70% success rate on 3rd & short, which is above league average, suggesting a strong run-pass balance."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "TB.off.2026.down_dist.d1-long.pass_rate"
+          ],
+          "text": "TB offense has a 43% pass rate on 1st & long, below league average, indicating a tendency to pass with poor execution."
+        },
+        {
+          "stat_ids": [
+            "TB.off.2026.down_dist.d1-long.proe"
+          ],
+          "text": "TB offense has a -11% pass rate over expected on 1st & long, showing a significant inefficiency in pass attempts."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "TB.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "TB offense has a 47% pass rate in the red zone, which is below league average, suggesting a tendency to pass in tight spaces."
+        },
+        {
+          "stat_ids": [
+            "BAL.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "BAL defense allows only 36% dropback success rate in the red zone, indicating a high risk of deep completions."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "TB.off.2026.score_time.trail_1_8-two_minute.pass_rate"
+          ],
+          "text": "TB offense has a 94% pass rate when trailing by one score in two-minute situations, indicating a high reliance on passing under pressure."
+        },
+        {
+          "stat_ids": [
+            "TB.off.2026.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "TB offense has only a 28% success rate in two-minute, trailing by one, which is below league average, showing poor execution under duress."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

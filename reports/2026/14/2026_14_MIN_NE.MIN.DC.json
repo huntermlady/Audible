@@ -1,0 +1,667 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_MIN_NE",
+  "season": 2026,
+  "week": 14,
+  "team": "MIN",
+  "opponent": "NE",
+  "role": "DC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "failed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_MIN_NE",
+      "season": 2026,
+      "team": "MIN",
+      "opponent": "NE",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "MIN.def.2026.overall.all.epa_per_play",
+        "label": "MIN defense: EPA/play, all plays",
+        "value": -0.0644,
+        "display": "-0.06",
+        "unit": "epa",
+        "n": 700,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "MIN.def.2026.overall.all.success_rate",
+        "label": "MIN defense: success rate, all plays",
+        "value": 0.4086,
+        "display": "41%",
+        "unit": "rate",
+        "n": 700,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "MIN.def.2026.overall.all.explosive_rate",
+        "label": "MIN defense: explosive-play rate, all plays",
+        "value": 0.0871,
+        "display": "9%",
+        "unit": "rate",
+        "n": 700,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "MIN.def.2026.overall.all.blitz_rate",
+        "label": "MIN defense: blitz rate, all plays",
+        "value": 0.6998,
+        "display": "70%",
+        "unit": "rate",
+        "n": 700,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d1-long.success_rate",
+        "label": "MIN defense: success rate, 1st & long",
+        "value": 0.4203,
+        "display": "42%",
+        "unit": "rate",
+        "n": 276,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "MIN defense: run success rate, 1st & long",
+        "value": 0.3521,
+        "display": "35%",
+        "unit": "rate",
+        "n": 276,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "MIN defense: dropback success rate, 1st & long",
+        "value": 0.4925,
+        "display": "49%",
+        "unit": "rate",
+        "n": 276,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "MIN defense: explosive-play rate, 1st & long",
+        "value": 0.1014,
+        "display": "10%",
+        "unit": "rate",
+        "n": 276,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d3-short.success_rate",
+        "label": "MIN defense: success rate, 3rd & short",
+        "value": 0.4474,
+        "display": "45%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "MIN defense: run success rate, 3rd & short",
+        "value": 0.4762,
+        "display": "48%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "MIN defense: blitz rate, 3rd & short",
+        "value": 0.4706,
+        "display": "47%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "MIN defense: dropback success rate, 3rd & long",
+        "value": 0.2432,
+        "display": "24%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "MIN.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "MIN defense: blitz rate, 3rd & long",
+        "value": 0.7027,
+        "display": "70%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "MIN.def.2026.zone.red_zone.success_rate",
+        "label": "MIN defense: success rate, red zone",
+        "value": 0.4198,
+        "display": "42%",
+        "unit": "rate",
+        "n": 81,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "MIN.def.2026.zone.red_zone.epa_per_play",
+        "label": "MIN defense: EPA/play, red zone",
+        "value": -0.1239,
+        "display": "-0.12",
+        "unit": "epa",
+        "n": 81,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "MIN.def.2026.zone.red_zone.pass_success_rate",
+        "label": "MIN defense: dropback success rate, red zone",
+        "value": 0.3571,
+        "display": "36%",
+        "unit": "rate",
+        "n": 81,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "MIN.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "MIN defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.3235,
+        "display": "32%",
+        "unit": "rate",
+        "n": 38,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      },
+      {
+        "id": "NE.off.2026.overall.all.epa_per_play",
+        "label": "NE offense: EPA/play, all plays",
+        "value": 0.0367,
+        "display": "+0.04",
+        "unit": "epa",
+        "n": 710,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NE.off.2026.overall.all.success_rate",
+        "label": "NE offense: success rate, all plays",
+        "value": 0.462,
+        "display": "46%",
+        "unit": "rate",
+        "n": 710,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "NE.off.2026.overall.all.pass_rate",
+        "label": "NE offense: pass rate, all plays",
+        "value": 0.5958,
+        "display": "60%",
+        "unit": "rate",
+        "n": 710,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "NE.off.2026.overall.all.proe",
+        "label": "NE offense: pass rate over expected, all plays",
+        "value": 0.0011,
+        "display": "0%",
+        "unit": "rate",
+        "n": 710,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "NE.off.2026.overall.all.explosive_rate",
+        "label": "NE offense: explosive-play rate, all plays",
+        "value": 0.0986,
+        "display": "10%",
+        "unit": "rate",
+        "n": 710,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d1-long.pass_rate",
+        "label": "NE offense: pass rate, 1st & long",
+        "value": 0.485,
+        "display": "49%",
+        "unit": "rate",
+        "n": 301,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d1-long.proe",
+        "label": "NE offense: pass rate over expected, 1st & long",
+        "value": -0.012,
+        "display": "-1%",
+        "unit": "rate",
+        "n": 301,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d1-long.success_rate",
+        "label": "NE offense: success rate, 1st & long",
+        "value": 0.4551,
+        "display": "46%",
+        "unit": "rate",
+        "n": 301,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "NE offense: play-action rate, 1st & long",
+        "value": 0.2808,
+        "display": "28%",
+        "unit": "rate",
+        "n": 301,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d3-short.pass_rate",
+        "label": "NE offense: pass rate, 3rd & short",
+        "value": 0.4667,
+        "display": "47%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d3-short.success_rate",
+        "label": "NE offense: success rate, 3rd & short",
+        "value": 0.7111,
+        "display": "71%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "NE offense: run success rate, 3rd & short",
+        "value": 0.7917,
+        "display": "79%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NE offense: dropback success rate, 3rd & long",
+        "value": 0.303,
+        "display": "30%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d3-long.sack_rate",
+        "label": "NE offense: sack rate, 3rd & long",
+        "value": 0.1515,
+        "display": "15%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "NE.off.2026.down_dist.d3-long.screen_rate",
+        "label": "NE offense: screen rate, 3rd & long",
+        "value": 0.0909,
+        "display": "9%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "NE.off.2026.zone.red_zone.pass_rate",
+        "label": "NE offense: pass rate, red zone",
+        "value": 0.617,
+        "display": "62%",
+        "unit": "rate",
+        "n": 94,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "NE.off.2026.zone.red_zone.success_rate",
+        "label": "NE offense: success rate, red zone",
+        "value": 0.4894,
+        "display": "49%",
+        "unit": "rate",
+        "n": 94,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "NE.off.2026.zone.red_zone.epa_per_play",
+        "label": "NE offense: EPA/play, red zone",
+        "value": 0.0651,
+        "display": "+0.07",
+        "unit": "epa",
+        "n": 94,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "NE.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "NE offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.8333,
+        "display": "83%",
+        "unit": "rate",
+        "n": 36,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "NE.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "NE offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.5556,
+        "display": "56%",
+        "unit": "rate",
+        "n": 36,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      }
+    ]
+  },
+  "headline": "Against a high-pass-rate, quick-game offense, prioritize pressure and man coverage to limit deep passes and exploit run-pass tendencies.",
+  "keys": [
+    {
+      "detail": "MIN defense has a high blitz rate (70%) and a success rate slightly below league average (41%), indicating aggressive pressure is common but may not yield high success in key situations.",
+      "stat_ids": [
+        "MIN.def.2026.overall.all.success_rate",
+        "MIN.def.2026.overall.all.blitz_rate"
+      ],
+      "title": "High Blitz Rate, Below-Average Success"
+    },
+    {
+      "detail": "NE offense has a 60% pass rate and a 46% success rate, with a strong tendency to pass on 1st & long (49%) and in red zone (62%), suggesting a deep, pass-first approach.",
+      "stat_ids": [
+        "NE.off.2026.overall.all.pass_rate",
+        "NE.off.2026.down_dist.d1-long.pass_rate",
+        "NE.off.2026.zone.red_zone.pass_rate"
+      ],
+      "title": "Pass-Heavy Offense"
+    },
+    {
+      "detail": "In red zone, NE offense has a 49% success rate and +0.07 EPA/play, indicating aggressive, high-risk passing in tight spaces; MIN defense has a 36% dropback success rate and -0.12 EPA/play, showing poor pass defense in this zone.",
+      "stat_ids": [
+        "NE.off.2026.zone.red_zone.success_rate",
+        "NE.off.2026.zone.red_zone.epa_per_play",
+        "MIN.def.2026.zone.red_zone.pass_success_rate",
+        "MIN.def.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Weak Red Zone Pass Defense"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "3-deep shell",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "Low sample size for 3rd & short data (n=38); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "2-deep shell",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NE.off.2026.overall.all.pass_rate"
+          ],
+          "text": "NE offense has a 60% pass rate, indicating a pass-first tendency that should be met with a two-deep shell to limit deep passes."
+        },
+        {
+          "stat_ids": [
+            "MIN.def.2026.overall.all.blitz_rate"
+          ],
+          "text": "MIN defense has a 70% blitz rate, which is well above league average, suggesting pressure is a key component of their scheme."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "man coverage",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_short"
+        }
+      ],
+      "caveats": [
+        "Low sample size for 3rd & short (n=38); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NE.off.2026.down_dist.d3-short.pass_rate"
+          ],
+          "text": "NE offense has a 47% pass rate on 3rd & short, slightly above league average, indicating a consistent pass tendency."
+        },
+        {
+          "stat_ids": [
+            "MIN.def.2026.overall.all.success_rate"
+          ],
+          "text": "MIN defense has a 41% overall success rate, below league average, suggesting a need for tighter coverage on passes."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "2-deep shell",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "Low sample size for 3rd & long (n=38); confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "2-deep shell",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NE.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "NE offense has a 30% dropback success rate on 3rd & long, below league average, indicating a high-risk, low-reward pass tendency."
+        },
+        {
+          "stat_ids": [
+            "MIN.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "MIN defense has a 24% dropback success rate on 3rd & long, the worst in this sheet, showing a critical weakness in pass defense."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "man coverage",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "none",
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "MIN defense has low sample size (n=81) in red zone; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NE.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "NE offense has a 62% pass rate in red zone, indicating a high volume of deep passes that must be taken away with man coverage."
+        },
+        {
+          "stat_ids": [
+            "MIN.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "MIN defense has a 36% dropback success rate in red zone, the worst in this sheet, indicating a failure to stop passes in tight spaces."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "man coverage",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "none",
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "Data on NE offense in two-minute scenario is from 2025; not current; confidence reduced"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "man coverage",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NE.off.2025.score_time.trail_1_8-two_minute.pass_rate"
+          ],
+          "text": "NE offense has an 83% pass rate in two-minute situations, indicating a high-pass-rate, high-risk approach that must be countered with man coverage."
+        },
+        {
+          "stat_ids": [
+            "NE.off.2025.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "NE offense has a 56% success rate in two-minute situations, indicating a high-risk, high-reward pass strategy."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

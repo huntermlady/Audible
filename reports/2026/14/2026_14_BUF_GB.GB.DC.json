@@ -1,0 +1,696 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_BUF_GB",
+  "season": 2026,
+  "week": 14,
+  "team": "GB",
+  "opponent": "BUF",
+  "role": "DC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_BUF_GB",
+      "season": 2026,
+      "team": "GB",
+      "opponent": "BUF",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "GB.def.2026.overall.all.epa_per_play",
+        "label": "GB defense: EPA/play, all plays",
+        "value": -0.0296,
+        "display": "-0.03",
+        "unit": "epa",
+        "n": 791,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "GB.def.2026.overall.all.success_rate",
+        "label": "GB defense: success rate, all plays",
+        "value": 0.4513,
+        "display": "45%",
+        "unit": "rate",
+        "n": 791,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "GB.def.2026.overall.all.explosive_rate",
+        "label": "GB defense: explosive-play rate, all plays",
+        "value": 0.0796,
+        "display": "8%",
+        "unit": "rate",
+        "n": 791,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "GB.def.2026.overall.all.blitz_rate",
+        "label": "GB defense: blitz rate, all plays",
+        "value": 0.375,
+        "display": "38%",
+        "unit": "rate",
+        "n": 791,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d1-long.success_rate",
+        "label": "GB defense: success rate, 1st & long",
+        "value": 0.4768,
+        "display": "48%",
+        "unit": "rate",
+        "n": 323,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "GB defense: run success rate, 1st & long",
+        "value": 0.4573,
+        "display": "46%",
+        "unit": "rate",
+        "n": 323,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "GB defense: dropback success rate, 1st & long",
+        "value": 0.4969,
+        "display": "50%",
+        "unit": "rate",
+        "n": 323,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "GB defense: explosive-play rate, 1st & long",
+        "value": 0.1022,
+        "display": "10%",
+        "unit": "rate",
+        "n": 323,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d3-short.success_rate",
+        "label": "GB defense: success rate, 3rd & short",
+        "value": 0.6735,
+        "display": "67%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "GB defense: run success rate, 3rd & short",
+        "value": 0.7778,
+        "display": "78%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "GB defense: blitz rate, 3rd & short",
+        "value": 0.6818,
+        "display": "68%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "GB defense: dropback success rate, 3rd & long",
+        "value": 0.375,
+        "display": "38%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "GB.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "GB defense: blitz rate, 3rd & long",
+        "value": 0.35,
+        "display": "35%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "GB.def.2026.zone.red_zone.success_rate",
+        "label": "GB defense: success rate, red zone",
+        "value": 0.4737,
+        "display": "47%",
+        "unit": "rate",
+        "n": 133,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "GB.def.2026.zone.red_zone.epa_per_play",
+        "label": "GB defense: EPA/play, red zone",
+        "value": 0.0451,
+        "display": "+0.05",
+        "unit": "epa",
+        "n": 133,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "GB.def.2026.zone.red_zone.pass_success_rate",
+        "label": "GB defense: dropback success rate, red zone",
+        "value": 0.4,
+        "display": "40%",
+        "unit": "rate",
+        "n": 133,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "GB.def.2025.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "GB defense: dropback success rate, trailing by one score, two-minute (2025)",
+        "value": 0.4419,
+        "display": "44%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.4535,
+        "league_display": "45%"
+      },
+      {
+        "id": "GB.def.2025.score_time.trail_1_8-two_minute.zone_rate",
+        "label": "GB defense: zone coverage rate, trailing by one score, two-minute (2025)",
+        "value": 0.7143,
+        "display": "71%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.6621,
+        "league_display": "66%"
+      },
+      {
+        "id": "BUF.off.2026.overall.all.epa_per_play",
+        "label": "BUF offense: EPA/play, all plays",
+        "value": 0.1066,
+        "display": "+0.11",
+        "unit": "epa",
+        "n": 749,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "BUF.off.2026.overall.all.success_rate",
+        "label": "BUF offense: success rate, all plays",
+        "value": 0.4833,
+        "display": "48%",
+        "unit": "rate",
+        "n": 749,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.off.2026.overall.all.pass_rate",
+        "label": "BUF offense: pass rate, all plays",
+        "value": 0.5421,
+        "display": "54%",
+        "unit": "rate",
+        "n": 749,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "BUF.off.2026.overall.all.proe",
+        "label": "BUF offense: pass rate over expected, all plays",
+        "value": -0.0178,
+        "display": "-2%",
+        "unit": "rate",
+        "n": 749,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "BUF.off.2026.overall.all.explosive_rate",
+        "label": "BUF offense: explosive-play rate, all plays",
+        "value": 0.1121,
+        "display": "11%",
+        "unit": "rate",
+        "n": 749,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d1-long.pass_rate",
+        "label": "BUF offense: pass rate, 1st & long",
+        "value": 0.4092,
+        "display": "41%",
+        "unit": "rate",
+        "n": 303,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d1-long.proe",
+        "label": "BUF offense: pass rate over expected, 1st & long",
+        "value": -0.0496,
+        "display": "-5%",
+        "unit": "rate",
+        "n": 303,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d1-long.success_rate",
+        "label": "BUF offense: success rate, 1st & long",
+        "value": 0.4554,
+        "display": "46%",
+        "unit": "rate",
+        "n": 303,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "BUF offense: play-action rate, 1st & long",
+        "value": 0.5081,
+        "display": "51%",
+        "unit": "rate",
+        "n": 303,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d3-short.pass_rate",
+        "label": "BUF offense: pass rate, 3rd & short",
+        "value": 0.3256,
+        "display": "33%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d3-short.success_rate",
+        "label": "BUF offense: success rate, 3rd & short",
+        "value": 0.6047,
+        "display": "60%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "BUF offense: run success rate, 3rd & short",
+        "value": 0.6207,
+        "display": "62%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "BUF offense: dropback success rate, 3rd & long",
+        "value": 0.3902,
+        "display": "39%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d3-long.sack_rate",
+        "label": "BUF offense: sack rate, 3rd & long",
+        "value": 0.1707,
+        "display": "17%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "BUF.off.2026.down_dist.d3-long.screen_rate",
+        "label": "BUF offense: screen rate, 3rd & long",
+        "value": 0.0244,
+        "display": "2%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "BUF.off.2026.zone.red_zone.pass_rate",
+        "label": "BUF offense: pass rate, red zone",
+        "value": 0.4255,
+        "display": "43%",
+        "unit": "rate",
+        "n": 141,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "BUF.off.2026.zone.red_zone.success_rate",
+        "label": "BUF offense: success rate, red zone",
+        "value": 0.4397,
+        "display": "44%",
+        "unit": "rate",
+        "n": 141,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "BUF.off.2026.zone.red_zone.epa_per_play",
+        "label": "BUF offense: EPA/play, red zone",
+        "value": 0.0312,
+        "display": "+0.03",
+        "unit": "epa",
+        "n": 141,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "BUF.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "BUF offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.8,
+        "display": "80%",
+        "unit": "rate",
+        "n": 35,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "BUF.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "BUF offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.5143,
+        "display": "51%",
+        "unit": "rate",
+        "n": 35,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      }
+    ]
+  },
+  "headline": "Against a high-pass-rate, quick-game offense with a strong deep passing tendency, GB defense must prioritize pressure and man coverage to limit explosive plays and exploit play-action inconsistencies.",
+  "keys": [
+    {
+      "detail": "GB defense has a 38% blitz rate, well above league average, and a 45% success rate on all plays, about league average, indicating a consistent but not aggressive defensive scheme.",
+      "stat_ids": [
+        "GB.def.2026.overall.all.blitz_rate",
+        "GB.def.2026.overall.all.success_rate"
+      ],
+      "title": "Blitz Rate Above Average"
+    },
+    {
+      "detail": "BUF offense has a 54% pass rate and -2% pass rate over expected, indicating a high volume of passes that are underperforming relative to expectations, suggesting a vulnerability to pressure and man coverage.",
+      "stat_ids": [
+        "BUF.off.2026.overall.all.pass_rate",
+        "BUF.off.2026.overall.all.proe"
+      ],
+      "title": "High Pass Rate, Underperforming"
+    },
+    {
+      "detail": "In 3rd & long, GB defense allows a 38% dropback success rate, well below league average, and has a 35% blitz rate, below league average, indicating a need for more aggressive front and pressure in long-yardage situations.",
+      "stat_ids": [
+        "GB.def.2026.down_dist.d3-long.pass_success_rate",
+        "GB.def.2026.down_dist.d3-long.blitz_rate"
+      ],
+      "title": "Weak 3rd & Long Dropback Defense"
+    },
+    {
+      "detail": "BUF's red zone pass rate is 43%, below league average, and red zone success rate is 44%, about league average, suggesting a tendency to pass in the red zone with limited success, making man coverage and simulated pressure effective.",
+      "stat_ids": [
+        "BUF.off.2026.zone.red_zone.pass_rate",
+        "BUF.off.2026.zone.red_zone.success_rate"
+      ],
+      "title": "Red Zone Passing Tendency Low"
+    },
+    {
+      "detail": "In two-minute situations when trailing, BUF offense has a 80% pass rate and 51% success rate, indicating a high reliance on passing under pressure, making zone coverage and man coverage with pressure critical.",
+      "stat_ids": [
+        "BUF.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "BUF.off.2025.score_time.trail_1_8-two_minute.success_rate"
+      ],
+      "title": "High Pass Rate in Two-Minute, Trailing"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Even front with single-high shell",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=49 for 3rd & short success rate; confidence reduced for 3rd & short calls"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Even front with single-high shell",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "GB.def.2026.overall.all.success_rate",
+            "GB.def.2026.overall.all.blitz_rate"
+          ],
+          "text": "GB defense has about league average success rate and above-average blitz rate, suggesting a balanced scheme that can be matched to an even front with single-high."
+        },
+        {
+          "stat_ids": [
+            "BUF.off.2026.overall.all.pass_rate"
+          ],
+          "text": "BUF has a high pass rate, so man coverage with a single-high shell is appropriate to limit deep threats."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Even front with cover1",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=43 for 3rd & short success rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Even front with cover1",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "BUF.off.2026.down_dist.d3-short.success_rate",
+            "BUF.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "BUF has a 60% success rate on 3rd & short, with a 62% run success rate, indicating a balanced approach that can be matched with even front and cover1."
+        },
+        {
+          "stat_ids": [
+            "GB.def.2026.overall.all.success_rate"
+          ],
+          "text": "GB defense has about league average success rate, suggesting a stable scheme that can be maintained in short-yardage situations."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Two-deep shell with man coverage behind it",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=41 for 3rd & long blitz rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Two-deep shell with man coverage behind it",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "GB.def.2026.down_dist.d3-long.pass_success_rate",
+            "GB.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "GB defense has a 38% dropback success rate and 35% blitz rate in 3rd & long, below league average, indicating a need for more aggressive coverage and man coverage behind the sticks."
+        },
+        {
+          "stat_ids": [
+            "BUF.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "BUF has a 39% dropback success rate in 3rd & long, suggesting a vulnerability to deep passes that can be exploited with two-deep coverage."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Two-deep zone with simulated pressure",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=133 for red zone success rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Two-deep zone with simulated pressure",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "GB.def.2026.zone.red_zone.success_rate",
+            "GB.def.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "GB defense has a 47% success rate and +0.05 EPA/play in red zone, slightly above league average, indicating a modest edge that can be amplified with simulated pressure."
+        },
+        {
+          "stat_ids": [
+            "BUF.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "BUF has a 43% red zone pass rate, below league average, suggesting a reduced deep threat, making two-deep zone viable."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Two-deep zone with simulated pressure",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=35 for trailing two-minute data; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Two-deep zone with simulated pressure",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "BUF.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+            "BUF.off.2025.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "BUF has an 80% pass rate and 51% success rate in two-minute, trailing situations, indicating a high reliance on passing under pressure, making two-deep zone and simulated pressure effective."
+        },
+        {
+          "stat_ids": [
+            "GB.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "GB has a 47% red zone success rate, slightly above league average, suggesting a modest edge that can be amplified in high-pressure situations."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

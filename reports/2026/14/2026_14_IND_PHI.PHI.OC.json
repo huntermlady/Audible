@@ -1,0 +1,666 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_IND_PHI",
+  "season": 2026,
+  "week": 14,
+  "team": "PHI",
+  "opponent": "IND",
+  "role": "OC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_IND_PHI",
+      "season": 2026,
+      "team": "PHI",
+      "opponent": "IND",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "PHI.off.2026.overall.all.epa_per_play",
+        "label": "PHI offense: EPA/play, all plays",
+        "value": -0.0775,
+        "display": "-0.08",
+        "unit": "epa",
+        "n": 696,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "PHI.off.2026.overall.all.success_rate",
+        "label": "PHI offense: success rate, all plays",
+        "value": 0.3736,
+        "display": "37%",
+        "unit": "rate",
+        "n": 696,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "PHI.off.2026.overall.all.pass_rate",
+        "label": "PHI offense: pass rate, all plays",
+        "value": 0.6408,
+        "display": "64%",
+        "unit": "rate",
+        "n": 696,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "PHI.off.2026.overall.all.proe",
+        "label": "PHI offense: pass rate over expected, all plays",
+        "value": -0.0207,
+        "display": "-2%",
+        "unit": "rate",
+        "n": 696,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "PHI.off.2026.overall.all.explosive_rate",
+        "label": "PHI offense: explosive-play rate, all plays",
+        "value": 0.0632,
+        "display": "6%",
+        "unit": "rate",
+        "n": 696,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d1-long.pass_rate",
+        "label": "PHI offense: pass rate, 1st & long",
+        "value": 0.45,
+        "display": "45%",
+        "unit": "rate",
+        "n": 260,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d1-long.proe",
+        "label": "PHI offense: pass rate over expected, 1st & long",
+        "value": -0.095,
+        "display": "-10%",
+        "unit": "rate",
+        "n": 260,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d1-long.success_rate",
+        "label": "PHI offense: success rate, 1st & long",
+        "value": 0.3654,
+        "display": "37%",
+        "unit": "rate",
+        "n": 260,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "PHI offense: play-action rate, 1st & long",
+        "value": 0.3504,
+        "display": "35%",
+        "unit": "rate",
+        "n": 260,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d3-short.pass_rate",
+        "label": "PHI offense: pass rate, 3rd & short",
+        "value": 0.4643,
+        "display": "46%",
+        "unit": "rate",
+        "n": 28,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d3-short.success_rate",
+        "label": "PHI offense: success rate, 3rd & short",
+        "value": 0.4643,
+        "display": "46%",
+        "unit": "rate",
+        "n": 28,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "PHI offense: run success rate, 3rd & short",
+        "value": 0.7333,
+        "display": "73%",
+        "unit": "rate",
+        "n": 28,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "PHI offense: dropback success rate, 3rd & long",
+        "value": 0.4048,
+        "display": "40%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d3-long.sack_rate",
+        "label": "PHI offense: sack rate, 3rd & long",
+        "value": 0.0714,
+        "display": "7%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "PHI.off.2026.down_dist.d3-long.screen_rate",
+        "label": "PHI offense: screen rate, 3rd & long",
+        "value": 0.0476,
+        "display": "5%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "PHI.off.2026.zone.red_zone.pass_rate",
+        "label": "PHI offense: pass rate, red zone",
+        "value": 0.3514,
+        "display": "35%",
+        "unit": "rate",
+        "n": 74,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "PHI.off.2026.zone.red_zone.success_rate",
+        "label": "PHI offense: success rate, red zone",
+        "value": 0.4595,
+        "display": "46%",
+        "unit": "rate",
+        "n": 74,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "PHI.off.2026.zone.red_zone.epa_per_play",
+        "label": "PHI offense: EPA/play, red zone",
+        "value": 0.0781,
+        "display": "+0.08",
+        "unit": "epa",
+        "n": 74,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "PHI.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "PHI offense: pass rate, trailing by one score, two-minute",
+        "value": 0.9512,
+        "display": "95%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.8306,
+        "league_display": "83%"
+      },
+      {
+        "id": "PHI.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "PHI offense: success rate, trailing by one score, two-minute",
+        "value": 0.3415,
+        "display": "34%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.4463,
+        "league_display": "45%"
+      },
+      {
+        "id": "IND.def.2026.overall.all.epa_per_play",
+        "label": "IND defense: EPA/play, all plays",
+        "value": 0.054,
+        "display": "+0.05",
+        "unit": "epa",
+        "n": 701,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "IND.def.2026.overall.all.success_rate",
+        "label": "IND defense: success rate, all plays",
+        "value": 0.4337,
+        "display": "43%",
+        "unit": "rate",
+        "n": 701,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "IND.def.2026.overall.all.explosive_rate",
+        "label": "IND defense: explosive-play rate, all plays",
+        "value": 0.1098,
+        "display": "11%",
+        "unit": "rate",
+        "n": 701,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "IND.def.2026.overall.all.blitz_rate",
+        "label": "IND defense: blitz rate, all plays",
+        "value": 0.2117,
+        "display": "21%",
+        "unit": "rate",
+        "n": 701,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d1-long.success_rate",
+        "label": "IND defense: success rate, 1st & long",
+        "value": 0.451,
+        "display": "45%",
+        "unit": "rate",
+        "n": 286,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "IND defense: run success rate, 1st & long",
+        "value": 0.4451,
+        "display": "45%",
+        "unit": "rate",
+        "n": 286,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "IND defense: dropback success rate, 1st & long",
+        "value": 0.459,
+        "display": "46%",
+        "unit": "rate",
+        "n": 286,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "IND defense: explosive-play rate, 1st & long",
+        "value": 0.1189,
+        "display": "12%",
+        "unit": "rate",
+        "n": 286,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d3-short.success_rate",
+        "label": "IND defense: success rate, 3rd & short",
+        "value": 0.5185,
+        "display": "52%",
+        "unit": "rate",
+        "n": 27,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "IND defense: run success rate, 3rd & short",
+        "value": 0.6364,
+        "display": "64%",
+        "unit": "rate",
+        "n": 27,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "IND defense: blitz rate, 3rd & short",
+        "value": 0.3125,
+        "display": "31%",
+        "unit": "rate",
+        "n": 27,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "IND defense: dropback success rate, 3rd & long",
+        "value": 0.1818,
+        "display": "18%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "IND.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "IND defense: blitz rate, 3rd & long",
+        "value": 0.3409,
+        "display": "34%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "IND.def.2026.zone.red_zone.success_rate",
+        "label": "IND defense: success rate, red zone",
+        "value": 0.407,
+        "display": "41%",
+        "unit": "rate",
+        "n": 86,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "IND.def.2026.zone.red_zone.epa_per_play",
+        "label": "IND defense: EPA/play, red zone",
+        "value": 0.0125,
+        "display": "+0.01",
+        "unit": "epa",
+        "n": 86,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "IND.def.2026.zone.red_zone.pass_success_rate",
+        "label": "IND defense: dropback success rate, red zone",
+        "value": 0.3469,
+        "display": "35%",
+        "unit": "rate",
+        "n": 86,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "IND.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "IND defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.1667,
+        "display": "17%",
+        "unit": "rate",
+        "n": 24,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      }
+    ]
+  },
+  "headline": "Against a defense that blitzes often and allows poor pass success in third & long, PHI must rely on play-action and quick passes to avoid pressure and convert key downs.",
+  "keys": [
+    {
+      "detail": "PHI's pass rate in 1st & long is well below league average, and pass success rate is 37% (league 44%), indicating poor conversion under pressure.",
+      "stat_ids": [
+        "PHI.off.2026.down_dist.d1-long.pass_rate",
+        "PHI.off.2026.down_dist.d1-long.success_rate"
+      ],
+      "title": "Poor 1st & Long Conversion"
+    },
+    {
+      "detail": "IND defense has a high blitz rate (21% overall, 34% in 3rd & long) and low pass success in 3rd & long (18% vs league 32%), making deep passes and dropbacks risky.",
+      "stat_ids": [
+        "IND.def.2026.overall.all.blitz_rate",
+        "IND.def.2026.down_dist.d3-long.pass_success_rate"
+      ],
+      "title": "IND Defense Pressures Dropbacks"
+    },
+    {
+      "detail": "PHI's explosive-play rate (6%) is below league average, and pass rate over expected is -2%, showing inefficiency in passing execution.",
+      "stat_ids": [
+        "PHI.off.2026.overall.all.explosive_rate",
+        "PHI.off.2026.overall.all.proe"
+      ],
+      "title": "Low Explosiveness in Offense"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "1st & 10"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=28 for 3rd & short pass success; confidence reduced for short-yardage decisions"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Play-action pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PHI.off.2026.down_dist.d1-long.pass_rate",
+            "PHI.off.2026.down_dist.d1-long.success_rate"
+          ],
+          "text": "PHI's pass rate and success rate on 1st & long are below league average, indicating poor conversion under pressure."
+        },
+        {
+          "stat_ids": [
+            "IND.def.2026.overall.all.blitz_rate"
+          ],
+          "text": "IND defense has a high blitz rate (21%), increasing risk of sacks on dropbacks."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "3rd & short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=28 for 3rd & short success rate; confidence reduced"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PHI.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "PHI's run success rate on 3rd & short is 73%, above league average (66%)."
+        },
+        {
+          "stat_ids": [
+            "IND.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "IND defense allows 64% run success on 3rd & short, indicating soft run defense."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "3rd & long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=44 for 3rd & long screen rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PHI.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "PHI's screen rate on 3rd & long is 5%, below league average (7%)."
+        },
+        {
+          "stat_ids": [
+            "IND.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "IND defense has a 34% blitz rate on 3rd & long, increasing risk of pressure on dropbacks."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=74 for red zone pass rate; confidence reduced"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PHI.off.2026.zone.red_zone.pass_rate",
+            "PHI.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "PHI's red zone pass rate (35%) is below league average, and success rate (46%) is about league average."
+        },
+        {
+          "stat_ids": [
+            "IND.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "IND defense allows only 35% pass success in red zone, indicating poor coverage on quick passes."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "trailing by one score"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=24 for IND defense two-minute pass success; confidence reduced"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "IND.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "IND defense allows only 17% pass success in two-minute situations, indicating poor coverage under pressure."
+        },
+        {
+          "stat_ids": [
+            "PHI.off.2026.overall.all.explosive_rate"
+          ],
+          "text": "PHI's explosive-play rate is below league average, limiting ability to generate big plays."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

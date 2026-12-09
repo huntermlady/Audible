@@ -1,0 +1,678 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_TEN_DET",
+  "season": 2026,
+  "week": 14,
+  "team": "DET",
+  "opponent": "TEN",
+  "role": "OC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_TEN_DET",
+      "season": 2026,
+      "team": "DET",
+      "opponent": "TEN",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "DET.off.2026.overall.all.epa_per_play",
+        "label": "DET offense: EPA/play, all plays",
+        "value": 0.1245,
+        "display": "+0.12",
+        "unit": "epa",
+        "n": 766,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "DET.off.2026.overall.all.success_rate",
+        "label": "DET offense: success rate, all plays",
+        "value": 0.5026,
+        "display": "50%",
+        "unit": "rate",
+        "n": 766,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.pass_rate",
+        "label": "DET offense: pass rate, all plays",
+        "value": 0.5666,
+        "display": "57%",
+        "unit": "rate",
+        "n": 766,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.proe",
+        "label": "DET offense: pass rate over expected, all plays",
+        "value": -0.002,
+        "display": "0%",
+        "unit": "rate",
+        "n": 766,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.explosive_rate",
+        "label": "DET offense: explosive-play rate, all plays",
+        "value": 0.1162,
+        "display": "12%",
+        "unit": "rate",
+        "n": 766,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.pass_rate",
+        "label": "DET offense: pass rate, 1st & long",
+        "value": 0.5172,
+        "display": "52%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.proe",
+        "label": "DET offense: pass rate over expected, 1st & long",
+        "value": 0.0379,
+        "display": "4%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.success_rate",
+        "label": "DET offense: success rate, 1st & long",
+        "value": 0.5141,
+        "display": "51%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "DET offense: play-action rate, 1st & long",
+        "value": 0.4667,
+        "display": "47%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-short.pass_rate",
+        "label": "DET offense: pass rate, 3rd & short",
+        "value": 0.5366,
+        "display": "54%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-short.success_rate",
+        "label": "DET offense: success rate, 3rd & short",
+        "value": 0.5122,
+        "display": "51%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "DET offense: run success rate, 3rd & short",
+        "value": 0.6842,
+        "display": "68%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "DET offense: dropback success rate, 3rd & long",
+        "value": 0.3784,
+        "display": "38%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-long.sack_rate",
+        "label": "DET offense: sack rate, 3rd & long",
+        "value": 0.1081,
+        "display": "11%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-long.screen_rate",
+        "label": "DET offense: screen rate, 3rd & long",
+        "value": 0.1622,
+        "display": "16%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "DET.off.2026.zone.red_zone.pass_rate",
+        "label": "DET offense: pass rate, red zone",
+        "value": 0.5035,
+        "display": "50%",
+        "unit": "rate",
+        "n": 143,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "DET.off.2026.zone.red_zone.success_rate",
+        "label": "DET offense: success rate, red zone",
+        "value": 0.4895,
+        "display": "49%",
+        "unit": "rate",
+        "n": 143,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "DET.off.2026.zone.red_zone.epa_per_play",
+        "label": "DET offense: EPA/play, red zone",
+        "value": 0.1657,
+        "display": "+0.17",
+        "unit": "epa",
+        "n": 143,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "DET.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "DET offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.931,
+        "display": "93%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "DET.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "DET offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.3793,
+        "display": "38%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      },
+      {
+        "id": "TEN.def.2026.overall.all.epa_per_play",
+        "label": "TEN defense: EPA/play, all plays",
+        "value": 0.1211,
+        "display": "+0.12",
+        "unit": "epa",
+        "n": 763,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "TEN.def.2026.overall.all.success_rate",
+        "label": "TEN defense: success rate, all plays",
+        "value": 0.4941,
+        "display": "49%",
+        "unit": "rate",
+        "n": 763,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "TEN.def.2026.overall.all.explosive_rate",
+        "label": "TEN defense: explosive-play rate, all plays",
+        "value": 0.1035,
+        "display": "10%",
+        "unit": "rate",
+        "n": 763,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "TEN.def.2026.overall.all.blitz_rate",
+        "label": "TEN defense: blitz rate, all plays",
+        "value": 0.2483,
+        "display": "25%",
+        "unit": "rate",
+        "n": 763,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d1-long.success_rate",
+        "label": "TEN defense: success rate, 1st & long",
+        "value": 0.4857,
+        "display": "49%",
+        "unit": "rate",
+        "n": 315,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "TEN defense: run success rate, 1st & long",
+        "value": 0.3861,
+        "display": "39%",
+        "unit": "rate",
+        "n": 315,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "TEN defense: dropback success rate, 1st & long",
+        "value": 0.586,
+        "display": "59%",
+        "unit": "rate",
+        "n": 315,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "TEN defense: explosive-play rate, 1st & long",
+        "value": 0.1111,
+        "display": "11%",
+        "unit": "rate",
+        "n": 315,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d3-short.success_rate",
+        "label": "TEN defense: success rate, 3rd & short",
+        "value": 0.5676,
+        "display": "57%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "TEN defense: run success rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "TEN defense: blitz rate, 3rd & short",
+        "value": 0.2667,
+        "display": "27%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "TEN defense: dropback success rate, 3rd & long",
+        "value": 0.3947,
+        "display": "39%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "TEN.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "TEN defense: blitz rate, 3rd & long",
+        "value": 0.4474,
+        "display": "45%",
+        "unit": "rate",
+        "n": 40,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "TEN.def.2026.zone.red_zone.success_rate",
+        "label": "TEN defense: success rate, red zone",
+        "value": 0.542,
+        "display": "54%",
+        "unit": "rate",
+        "n": 131,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "TEN.def.2026.zone.red_zone.epa_per_play",
+        "label": "TEN defense: EPA/play, red zone",
+        "value": 0.2265,
+        "display": "+0.23",
+        "unit": "epa",
+        "n": 131,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "TEN.def.2026.zone.red_zone.pass_success_rate",
+        "label": "TEN defense: dropback success rate, red zone",
+        "value": 0.55,
+        "display": "55%",
+        "unit": "rate",
+        "n": 131,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "TEN.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "TEN defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.4815,
+        "display": "48%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      }
+    ]
+  },
+  "headline": "Prioritize play-action and quick passes on 1st & long due to TEN's high blitz rate and strong run defense.",
+  "keys": [
+    {
+      "detail": "DET's pass rate on 1st & long is well above league average at 52%, and play-action is used 47% of the time, indicating a strong reliance on deception.",
+      "stat_ids": [
+        "DET.off.2026.down_dist.d1-long.pass_rate",
+        "DET.off.2026.down_dist.d1-long.play_action_rate"
+      ],
+      "title": "High Play-Action Usage on 1st & Long"
+    },
+    {
+      "detail": "TEN's 3rd & long pass success rate is 38%, below league average, and their 3rd & long blitz rate is 45%, indicating a high-pressure defense that favors stopping the run.",
+      "stat_ids": [
+        "TEN.def.2026.down_dist.d3-long.pass_success_rate",
+        "TEN.def.2026.down_dist.d3-long.blitz_rate"
+      ],
+      "title": "TEN's 3rd & Long Defense is Pressured and Inefficient"
+    },
+    {
+      "detail": "DET's red zone pass rate is 50%, slightly below league average, but EPA per play is +0.17, showing efficient execution in tight spaces.",
+      "stat_ids": [
+        "DET.off.2026.zone.red_zone.pass_rate",
+        "DET.off.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Red Zone Efficiency with Moderate Passing"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "early_down"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d1-long.play_action_rate"
+          ],
+          "text": "DET uses play-action 47% of the time on 1st & long, indicating a proven strategy against high-pressure defenses."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.down_dist.d1-long.success_rate"
+          ],
+          "text": "TEN's success rate on 1st & long is 49%, slightly below league average, suggesting a weak pass defense under pressure."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.down_dist.d1-long.explosive_rate"
+          ],
+          "text": "TEN's explosive-play rate on 1st & long is 11%, about league average, indicating limited ability to generate big plays."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "third_short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "DET's run success rate on 3rd & short is 68%, above league average, indicating strong run efficiency."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "TEN's 3rd & short run success rate is 50%, below league average, suggesting a weak run defense."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "TEN's 3rd & short blitz rate is 27%, below league average, indicating less pressure on the run."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "third_long"
+        }
+      ],
+      "caveats": [],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "DET's screen rate on 3rd & long is 16%, above league average, indicating a consistent use of screen plays."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "TEN's 3rd & long blitz rate is 45%, above league average, suggesting a high-pressure defense that may collapse on quick plays."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "TEN's 3rd & long pass success rate is 39%, below league average, indicating a weak pass defense under pressure."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "DET's red zone pass rate is 50%, slightly below league average, but still above 45%, indicating a balanced approach."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "DET's EPA per play in red zone is +0.17, well above league average, showing efficient execution."
+        },
+        {
+          "stat_ids": [
+            "TEN.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "TEN's red zone pass success rate is 55%, above league average, suggesting a strong pass defense in tight spaces."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "TEN.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "TEN's two-minute pass success rate is 48%, above league average, suggesting a moderate pass defense under time pressure."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d1-long.play_action_rate"
+          ],
+          "text": "DET's play-action usage on 1st & long is 47%, indicating a consistent use of deception to exploit defensive gaps."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

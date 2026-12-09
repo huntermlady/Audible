@@ -1,0 +1,666 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_NO_CAR",
+  "season": 2026,
+  "week": 14,
+  "team": "NO",
+  "opponent": "CAR",
+  "role": "OC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_NO_CAR",
+      "season": 2026,
+      "team": "NO",
+      "opponent": "CAR",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "NO.off.2026.overall.all.epa_per_play",
+        "label": "NO offense: EPA/play, all plays",
+        "value": -0.0461,
+        "display": "-0.05",
+        "unit": "epa",
+        "n": 794,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NO.off.2026.overall.all.success_rate",
+        "label": "NO offense: success rate, all plays",
+        "value": 0.4169,
+        "display": "42%",
+        "unit": "rate",
+        "n": 794,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "NO.off.2026.overall.all.pass_rate",
+        "label": "NO offense: pass rate, all plays",
+        "value": 0.6411,
+        "display": "64%",
+        "unit": "rate",
+        "n": 794,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "NO.off.2026.overall.all.proe",
+        "label": "NO offense: pass rate over expected, all plays",
+        "value": -0.0062,
+        "display": "-1%",
+        "unit": "rate",
+        "n": 794,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "NO.off.2026.overall.all.explosive_rate",
+        "label": "NO offense: explosive-play rate, all plays",
+        "value": 0.068,
+        "display": "7%",
+        "unit": "rate",
+        "n": 794,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d1-long.pass_rate",
+        "label": "NO offense: pass rate, 1st & long",
+        "value": 0.5463,
+        "display": "55%",
+        "unit": "rate",
+        "n": 313,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d1-long.proe",
+        "label": "NO offense: pass rate over expected, 1st & long",
+        "value": -0.0123,
+        "display": "-1%",
+        "unit": "rate",
+        "n": 313,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d1-long.success_rate",
+        "label": "NO offense: success rate, 1st & long",
+        "value": 0.3898,
+        "display": "39%",
+        "unit": "rate",
+        "n": 313,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "NO offense: play-action rate, 1st & long",
+        "value": 0.2749,
+        "display": "27%",
+        "unit": "rate",
+        "n": 313,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d3-short.pass_rate",
+        "label": "NO offense: pass rate, 3rd & short",
+        "value": 0.4043,
+        "display": "40%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d3-short.success_rate",
+        "label": "NO offense: success rate, 3rd & short",
+        "value": 0.5957,
+        "display": "60%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "NO offense: run success rate, 3rd & short",
+        "value": 0.6071,
+        "display": "61%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NO offense: dropback success rate, 3rd & long",
+        "value": 0.3488,
+        "display": "35%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d3-long.sack_rate",
+        "label": "NO offense: sack rate, 3rd & long",
+        "value": 0.093,
+        "display": "9%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "NO.off.2026.down_dist.d3-long.screen_rate",
+        "label": "NO offense: screen rate, 3rd & long",
+        "value": 0.093,
+        "display": "9%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "NO.off.2026.zone.red_zone.pass_rate",
+        "label": "NO offense: pass rate, red zone",
+        "value": 0.5484,
+        "display": "55%",
+        "unit": "rate",
+        "n": 124,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "NO.off.2026.zone.red_zone.success_rate",
+        "label": "NO offense: success rate, red zone",
+        "value": 0.4597,
+        "display": "46%",
+        "unit": "rate",
+        "n": 124,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "NO.off.2026.zone.red_zone.epa_per_play",
+        "label": "NO offense: EPA/play, red zone",
+        "value": 0.0064,
+        "display": "+0.01",
+        "unit": "epa",
+        "n": 124,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "NO.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "NO offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8298,
+        "display": "83%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.8306,
+        "league_display": "83%"
+      },
+      {
+        "id": "NO.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "NO offense: success rate, trailing by one score, two-minute",
+        "value": 0.4894,
+        "display": "49%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.4463,
+        "league_display": "45%"
+      },
+      {
+        "id": "CAR.def.2026.overall.all.epa_per_play",
+        "label": "CAR defense: EPA/play, all plays",
+        "value": 0.0351,
+        "display": "+0.04",
+        "unit": "epa",
+        "n": 779,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "CAR.def.2026.overall.all.success_rate",
+        "label": "CAR defense: success rate, all plays",
+        "value": 0.4403,
+        "display": "44%",
+        "unit": "rate",
+        "n": 779,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "CAR.def.2026.overall.all.explosive_rate",
+        "label": "CAR defense: explosive-play rate, all plays",
+        "value": 0.0834,
+        "display": "8%",
+        "unit": "rate",
+        "n": 779,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "CAR.def.2026.overall.all.blitz_rate",
+        "label": "CAR defense: blitz rate, all plays",
+        "value": 0.2784,
+        "display": "28%",
+        "unit": "rate",
+        "n": 779,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d1-long.success_rate",
+        "label": "CAR defense: success rate, 1st & long",
+        "value": 0.4204,
+        "display": "42%",
+        "unit": "rate",
+        "n": 314,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "CAR defense: run success rate, 1st & long",
+        "value": 0.3851,
+        "display": "39%",
+        "unit": "rate",
+        "n": 314,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "CAR defense: dropback success rate, 1st & long",
+        "value": 0.4518,
+        "display": "45%",
+        "unit": "rate",
+        "n": 314,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "CAR defense: explosive-play rate, 1st & long",
+        "value": 0.1051,
+        "display": "11%",
+        "unit": "rate",
+        "n": 314,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d3-short.success_rate",
+        "label": "CAR defense: success rate, 3rd & short",
+        "value": 0.6744,
+        "display": "67%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "CAR defense: run success rate, 3rd & short",
+        "value": 0.6667,
+        "display": "67%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "CAR defense: blitz rate, 3rd & short",
+        "value": 0.4737,
+        "display": "47%",
+        "unit": "rate",
+        "n": 43,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "CAR defense: dropback success rate, 3rd & long",
+        "value": 0.3902,
+        "display": "39%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "CAR.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "CAR defense: blitz rate, 3rd & long",
+        "value": 0.4146,
+        "display": "41%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "CAR.def.2026.zone.red_zone.success_rate",
+        "label": "CAR defense: success rate, red zone",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 120,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "CAR.def.2026.zone.red_zone.epa_per_play",
+        "label": "CAR defense: EPA/play, red zone",
+        "value": 0.1906,
+        "display": "+0.19",
+        "unit": "epa",
+        "n": 120,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "CAR.def.2026.zone.red_zone.pass_success_rate",
+        "label": "CAR defense: dropback success rate, red zone",
+        "value": 0.4,
+        "display": "40%",
+        "unit": "rate",
+        "n": 120,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "CAR.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "CAR defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.3478,
+        "display": "35%",
+        "unit": "rate",
+        "n": 24,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      }
+    ]
+  },
+  "headline": "Against a defense that blitzes and pressures often, prioritize play-action and quick passes to exploit coverage gaps and maintain clock control.",
+  "keys": [
+    {
+      "detail": "NO offense has a higher pass rate than league average on 1st & long, but lower success rate and a negative proe, indicating inconsistent execution under pressure.",
+      "stat_ids": [
+        "NO.off.2026.down_dist.d1-long.pass_rate",
+        "NO.off.2026.down_dist.d1-long.success_rate",
+        "NO.off.2026.down_dist.d1-long.proe"
+      ],
+      "title": "1st & Long: Pass Rate Above League, But Poor Success"
+    },
+    {
+      "detail": "NO offense has a low explosive-play rate and underperforms in red zone success, despite a high pass rate there, suggesting limited ability to convert in critical zones.",
+      "stat_ids": [
+        "NO.off.2026.overall.all.explosive_rate",
+        "NO.off.2026.zone.red_zone.success_rate"
+      ],
+      "title": "Red Zone Inefficiency"
+    },
+    {
+      "detail": "CAR defense has a high blitz rate on 3rd & short and 3rd & long, and a high explosive rate, indicating aggressive and unpredictable coverage that favors quick, short plays.",
+      "stat_ids": [
+        "CAR.def.2026.down_dist.d3-short.blitz_rate",
+        "CAR.def.2026.down_dist.d3-long.blitz_rate",
+        "CAR.def.2026.overall.all.explosive_rate"
+      ],
+      "title": "CAR Defense Aggressively Blitzes"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "1st & 10"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=47 for 3rd & short success rate; confidence reduced for short-yardage decisions"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Play-action",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NO.off.2026.down_dist.d3-short.pass_rate",
+            "NO.off.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "NO offense has a pass rate above league average on 3rd & short, and a success rate at league average, suggesting play-action can be effective."
+        },
+        {
+          "stat_ids": [
+            "CAR.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "CAR defense has a high blitz rate on 3rd & short, making play-action a viable option to create space and avoid pressure."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "3rd & short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NO.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "NO offense has a run success rate above league average on 3rd & short, indicating inside runs are effective."
+        },
+        {
+          "stat_ids": [
+            "CAR.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "CAR defense has a run success rate at league average on 3rd & short, suggesting run efficiency is balanced."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "3rd & long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=43 for 3rd & long screen rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NO.off.2026.down_dist.d3-long.screen_rate",
+            "CAR.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "NO offense has a screen rate above league average on 3rd & long, and CAR defense has a high blitz rate on 3rd & long, making screen a viable option to avoid pressure."
+        },
+        {
+          "stat_ids": [
+            "NO.off.2026.down_dist.d3-long.sack_rate"
+          ],
+          "text": "NO offense has a sack rate slightly below league average on 3rd & long, indicating a relatively safe run/pass balance."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NO.off.2026.zone.red_zone.pass_rate",
+            "NO.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "NO offense has a pass rate above league average in red zone and a success rate slightly above league average, indicating a favorable pass-based approach."
+        },
+        {
+          "stat_ids": [
+            "CAR.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "CAR defense has a pass success rate below league average in red zone, suggesting a vulnerability to quick, short passes."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass (fade)",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "trailing by one score"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=24 for CAR defense two-minute pass success rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass (fade)",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NO.off.2026.overall.all.explosive_rate",
+            "CAR.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "NO offense has a low explosive-play rate, and CAR defense has a low two-minute pass success rate, suggesting quick, short passes are vulnerable to defense."
+        },
+        {
+          "stat_ids": [
+            "NO.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "NO offense has a high pass rate in red zone, indicating a consistent ability to execute short passes under pressure."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

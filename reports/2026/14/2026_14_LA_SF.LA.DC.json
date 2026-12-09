@@ -1,0 +1,667 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_14_LA_SF",
+  "season": 2026,
+  "week": 14,
+  "team": "LA",
+  "opponent": "SF",
+  "role": "DC",
+  "generated_at": "2026-12-09T17:32:48Z",
+  "stats_as_of": "2026-12-07",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_14_LA_SF",
+      "season": 2026,
+      "team": "LA",
+      "opponent": "SF",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "LA.def.2026.overall.all.epa_per_play",
+        "label": "LA defense: EPA/play, all plays",
+        "value": -0.0855,
+        "display": "-0.09",
+        "unit": "epa",
+        "n": 687,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "LA.def.2026.overall.all.success_rate",
+        "label": "LA defense: success rate, all plays",
+        "value": 0.4047,
+        "display": "40%",
+        "unit": "rate",
+        "n": 687,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "LA.def.2026.overall.all.explosive_rate",
+        "label": "LA defense: explosive-play rate, all plays",
+        "value": 0.0713,
+        "display": "7%",
+        "unit": "rate",
+        "n": 687,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "LA.def.2026.overall.all.blitz_rate",
+        "label": "LA defense: blitz rate, all plays",
+        "value": 0.2712,
+        "display": "27%",
+        "unit": "rate",
+        "n": 687,
+        "low_sample": false,
+        "league_value": 0.3118,
+        "league_display": "31%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d1-long.success_rate",
+        "label": "LA defense: success rate, 1st & long",
+        "value": 0.4007,
+        "display": "40%",
+        "unit": "rate",
+        "n": 277,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "LA defense: run success rate, 1st & long",
+        "value": 0.3649,
+        "display": "36%",
+        "unit": "rate",
+        "n": 277,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "LA defense: dropback success rate, 1st & long",
+        "value": 0.4419,
+        "display": "44%",
+        "unit": "rate",
+        "n": 277,
+        "low_sample": false,
+        "league_value": 0.5011,
+        "league_display": "50%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "LA defense: explosive-play rate, 1st & long",
+        "value": 0.0939,
+        "display": "9%",
+        "unit": "rate",
+        "n": 277,
+        "low_sample": false,
+        "league_value": 0.1004,
+        "league_display": "10%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d3-short.success_rate",
+        "label": "LA defense: success rate, 3rd & short",
+        "value": 0.5238,
+        "display": "52%",
+        "unit": "rate",
+        "n": 42,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "LA defense: run success rate, 3rd & short",
+        "value": 0.6364,
+        "display": "64%",
+        "unit": "rate",
+        "n": 42,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "LA defense: blitz rate, 3rd & short",
+        "value": 0.4,
+        "display": "40%",
+        "unit": "rate",
+        "n": 42,
+        "low_sample": false,
+        "league_value": 0.4043,
+        "league_display": "40%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "LA defense: dropback success rate, 3rd & long",
+        "value": 0.2353,
+        "display": "24%",
+        "unit": "rate",
+        "n": 35,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "LA.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "LA defense: blitz rate, 3rd & long",
+        "value": 0.4412,
+        "display": "44%",
+        "unit": "rate",
+        "n": 35,
+        "low_sample": false,
+        "league_value": 0.4296,
+        "league_display": "43%"
+      },
+      {
+        "id": "LA.def.2026.zone.red_zone.success_rate",
+        "label": "LA defense: success rate, red zone",
+        "value": 0.3804,
+        "display": "38%",
+        "unit": "rate",
+        "n": 92,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "LA.def.2026.zone.red_zone.epa_per_play",
+        "label": "LA defense: EPA/play, red zone",
+        "value": -0.0555,
+        "display": "-0.06",
+        "unit": "epa",
+        "n": 92,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "LA.def.2026.zone.red_zone.pass_success_rate",
+        "label": "LA defense: dropback success rate, red zone",
+        "value": 0.451,
+        "display": "45%",
+        "unit": "rate",
+        "n": 92,
+        "low_sample": false,
+        "league_value": 0.4252,
+        "league_display": "43%"
+      },
+      {
+        "id": "LA.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "LA defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.3548,
+        "display": "35%",
+        "unit": "rate",
+        "n": 41,
+        "low_sample": false,
+        "league_value": 0.429,
+        "league_display": "43%"
+      },
+      {
+        "id": "SF.off.2026.overall.all.epa_per_play",
+        "label": "SF offense: EPA/play, all plays",
+        "value": 0.1932,
+        "display": "+0.19",
+        "unit": "epa",
+        "n": 702,
+        "low_sample": false,
+        "league_value": 0.011,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "SF.off.2026.overall.all.success_rate",
+        "label": "SF offense: success rate, all plays",
+        "value": 0.5242,
+        "display": "52%",
+        "unit": "rate",
+        "n": 702,
+        "low_sample": false,
+        "league_value": 0.4414,
+        "league_display": "44%"
+      },
+      {
+        "id": "SF.off.2026.overall.all.pass_rate",
+        "label": "SF offense: pass rate, all plays",
+        "value": 0.5684,
+        "display": "57%",
+        "unit": "rate",
+        "n": 702,
+        "low_sample": false,
+        "league_value": 0.5993,
+        "league_display": "60%"
+      },
+      {
+        "id": "SF.off.2026.overall.all.proe",
+        "label": "SF offense: pass rate over expected, all plays",
+        "value": 0.0358,
+        "display": "4%",
+        "unit": "rate",
+        "n": 702,
+        "low_sample": false,
+        "league_value": -0.0145,
+        "league_display": "-1%"
+      },
+      {
+        "id": "SF.off.2026.overall.all.explosive_rate",
+        "label": "SF offense: explosive-play rate, all plays",
+        "value": 0.114,
+        "display": "11%",
+        "unit": "rate",
+        "n": 702,
+        "low_sample": false,
+        "league_value": 0.0878,
+        "league_display": "9%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d1-long.pass_rate",
+        "label": "SF offense: pass rate, 1st & long",
+        "value": 0.5203,
+        "display": "52%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.4948,
+        "league_display": "49%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d1-long.proe",
+        "label": "SF offense: pass rate over expected, 1st & long",
+        "value": 0.0738,
+        "display": "7%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": -0.0169,
+        "league_display": "-2%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d1-long.success_rate",
+        "label": "SF offense: success rate, 1st & long",
+        "value": 0.5169,
+        "display": "52%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.44,
+        "league_display": "44%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "SF offense: play-action rate, 1st & long",
+        "value": 0.3442,
+        "display": "34%",
+        "unit": "rate",
+        "n": 296,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d3-short.pass_rate",
+        "label": "SF offense: pass rate, 3rd & short",
+        "value": 0.5185,
+        "display": "52%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.4783,
+        "league_display": "48%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d3-short.success_rate",
+        "label": "SF offense: success rate, 3rd & short",
+        "value": 0.6111,
+        "display": "61%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.599,
+        "league_display": "60%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "SF offense: run success rate, 3rd & short",
+        "value": 0.7308,
+        "display": "73%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "SF offense: dropback success rate, 3rd & long",
+        "value": 0.4,
+        "display": "40%",
+        "unit": "rate",
+        "n": 28,
+        "low_sample": false,
+        "league_value": 0.3187,
+        "league_display": "32%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d3-long.sack_rate",
+        "label": "SF offense: sack rate, 3rd & long",
+        "value": 0.08,
+        "display": "8%",
+        "unit": "rate",
+        "n": 28,
+        "low_sample": false,
+        "league_value": 0.1034,
+        "league_display": "10%"
+      },
+      {
+        "id": "SF.off.2026.down_dist.d3-long.screen_rate",
+        "label": "SF offense: screen rate, 3rd & long",
+        "value": 0.04,
+        "display": "4%",
+        "unit": "rate",
+        "n": 28,
+        "low_sample": false,
+        "league_value": 0.0689,
+        "league_display": "7%"
+      },
+      {
+        "id": "SF.off.2026.zone.red_zone.pass_rate",
+        "label": "SF offense: pass rate, red zone",
+        "value": 0.5391,
+        "display": "54%",
+        "unit": "rate",
+        "n": 128,
+        "low_sample": false,
+        "league_value": 0.5258,
+        "league_display": "53%"
+      },
+      {
+        "id": "SF.off.2026.zone.red_zone.success_rate",
+        "label": "SF offense: success rate, red zone",
+        "value": 0.5625,
+        "display": "56%",
+        "unit": "rate",
+        "n": 128,
+        "low_sample": false,
+        "league_value": 0.448,
+        "league_display": "45%"
+      },
+      {
+        "id": "SF.off.2026.zone.red_zone.epa_per_play",
+        "label": "SF offense: EPA/play, red zone",
+        "value": 0.3909,
+        "display": "+0.39",
+        "unit": "epa",
+        "n": 128,
+        "low_sample": false,
+        "league_value": 0.0412,
+        "league_display": "+0.04"
+      },
+      {
+        "id": "SF.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "SF offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.913,
+        "display": "91%",
+        "unit": "rate",
+        "n": 23,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "SF.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "SF offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.6957,
+        "display": "70%",
+        "unit": "rate",
+        "n": 23,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      }
+    ]
+  },
+  "headline": "Against a high-pass-rate, quick-game offense, prioritize pressure and man coverage to limit deep passes and exploit play-action tendencies.",
+  "keys": [
+    {
+      "detail": "LA defense allows 40% success rate on all plays, well below league average of 44%; this indicates a systemic weakness in stopping offenses.",
+      "stat_ids": [
+        "LA.def.2026.overall.all.success_rate"
+      ],
+      "title": "Low Overall Success Rate"
+    },
+    {
+      "detail": "SF offense has a 57% pass rate and 4% pass rate over expected, indicating a strong and efficient passing attack with a tendency to exceed expectations.",
+      "stat_ids": [
+        "SF.off.2026.overall.all.pass_rate",
+        "SF.off.2026.overall.all.proe"
+      ],
+      "title": "High Pass Rate and Over-Expected Performance"
+    },
+    {
+      "detail": "SF offense shows a 52% pass rate on 1st & long and 52% success rate, indicating consistent passing in high-pressure situations with a tendency to succeed.",
+      "stat_ids": [
+        "SF.off.2026.down_dist.d1-long.pass_rate",
+        "SF.off.2026.down_dist.d1-long.success_rate"
+      ],
+      "title": "Strong 1st & Long Passing Tendency"
+    },
+    {
+      "detail": "LA defense has a 27% blitz rate, below league average of 31%, suggesting insufficient pressure to disrupt offensive timing.",
+      "stat_ids": [
+        "LA.def.2026.overall.all.blitz_rate"
+      ],
+      "title": "Low Blitz Rate"
+    },
+    {
+      "detail": "SF offense has a 11% explosive-play rate, above league average of 9%, indicating a tendency to generate big plays, especially in red zone and two-minute scenarios.",
+      "stat_ids": [
+        "SF.off.2026.overall.all.explosive_rate"
+      ],
+      "title": "Above-Average Explosive Play Rate"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "even front with single-high shell",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "early_down"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "even front with single-high shell",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LA.def.2026.overall.all.success_rate"
+          ],
+          "text": "LA defense has a 40% success rate, below league average, indicating a need to match the offense's tendencies early."
+        },
+        {
+          "stat_ids": [
+            "SF.off.2026.overall.all.pass_rate"
+          ],
+          "text": "SF offense has a 57% pass rate, suggesting a strong passing attack that must be matched with coverage."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "man coverage with simulated pressure",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "third_short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "man coverage with simulated pressure",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LA.def.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "LA defense has a 52% success rate on 3rd & short, below league average of 60%, indicating a need for tighter coverage."
+        },
+        {
+          "stat_ids": [
+            "SF.off.2026.down_dist.d3-short.pass_rate"
+          ],
+          "text": "SF offense has a 52% pass rate on 3rd & short, showing a consistent passing tendency."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "two-deep shell",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_long"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "two-deep shell",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LA.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "LA defense has a 24% dropback success rate on 3rd & long, below league average of 32%, indicating a failure to stop passes."
+        },
+        {
+          "stat_ids": [
+            "SF.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "SF offense has a 40% dropback success rate on 3rd & long, showing a high success rate in high-pressure passing situations."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "two-deep zone",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "two-deep zone",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "LA.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "LA defense has a 38% success rate in red zone, below league average of 45%, indicating a need for tighter coverage."
+        },
+        {
+          "stat_ids": [
+            "SF.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "SF offense has a 54% pass rate in red zone, showing a strong tendency to pass in high-pressure zones."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "two-deep zone",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "two-deep zone",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "SF.off.2025.score_time.trail_1_8-two_minute.pass_rate"
+          ],
+          "text": "SF offense has a 91% pass rate in two-minute scenarios, indicating a strong tendency to pass under pressure."
+        },
+        {
+          "stat_ids": [
+            "LA.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "LA defense has a 38% success rate in red zone, below league average, indicating a need for tighter coverage in high-pressure zones."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}
