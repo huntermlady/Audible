@@ -1,0 +1,657 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_15_BAL_PIT",
+  "season": 2026,
+  "week": 15,
+  "team": "PIT",
+  "opponent": "BAL",
+  "role": "OC",
+  "generated_at": "2026-12-16T14:59:47Z",
+  "stats_as_of": "2026-12-14",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_15_BAL_PIT",
+      "season": 2026,
+      "team": "PIT",
+      "opponent": "BAL",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "PIT.off.2026.overall.all.epa_per_play",
+        "label": "PIT offense: EPA/play, all plays",
+        "value": -0.0384,
+        "display": "-0.04",
+        "unit": "epa",
+        "n": 772,
+        "low_sample": false,
+        "league_value": 0.0129,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.success_rate",
+        "label": "PIT offense: success rate, all plays",
+        "value": 0.4054,
+        "display": "41%",
+        "unit": "rate",
+        "n": 772,
+        "low_sample": false,
+        "league_value": 0.4424,
+        "league_display": "44%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.pass_rate",
+        "label": "PIT offense: pass rate, all plays",
+        "value": 0.6218,
+        "display": "62%",
+        "unit": "rate",
+        "n": 772,
+        "low_sample": false,
+        "league_value": 0.5997,
+        "league_display": "60%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.proe",
+        "label": "PIT offense: pass rate over expected, all plays",
+        "value": -0.0161,
+        "display": "-2%",
+        "unit": "rate",
+        "n": 772,
+        "low_sample": false,
+        "league_value": -0.0144,
+        "league_display": "-1%"
+      },
+      {
+        "id": "PIT.off.2026.overall.all.explosive_rate",
+        "label": "PIT offense: explosive-play rate, all plays",
+        "value": 0.092,
+        "display": "9%",
+        "unit": "rate",
+        "n": 772,
+        "low_sample": false,
+        "league_value": 0.0873,
+        "league_display": "9%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.pass_rate",
+        "label": "PIT offense: pass rate, 1st & long",
+        "value": 0.5199,
+        "display": "52%",
+        "unit": "rate",
+        "n": 302,
+        "low_sample": false,
+        "league_value": 0.4954,
+        "league_display": "50%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.proe",
+        "label": "PIT offense: pass rate over expected, 1st & long",
+        "value": -0.0086,
+        "display": "-1%",
+        "unit": "rate",
+        "n": 302,
+        "low_sample": false,
+        "league_value": -0.0168,
+        "league_display": "-2%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.success_rate",
+        "label": "PIT offense: success rate, 1st & long",
+        "value": 0.3675,
+        "display": "37%",
+        "unit": "rate",
+        "n": 302,
+        "low_sample": false,
+        "league_value": 0.4401,
+        "league_display": "44%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "PIT offense: play-action rate, 1st & long",
+        "value": 0.2533,
+        "display": "25%",
+        "unit": "rate",
+        "n": 302,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-short.pass_rate",
+        "label": "PIT offense: pass rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.4807,
+        "league_display": "48%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-short.success_rate",
+        "label": "PIT offense: success rate, 3rd & short",
+        "value": 0.66,
+        "display": "66%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.6085,
+        "league_display": "61%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "PIT offense: run success rate, 3rd & short",
+        "value": 0.8,
+        "display": "80%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.6679,
+        "league_display": "67%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "PIT offense: dropback success rate, 3rd & long",
+        "value": 0.3023,
+        "display": "30%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.3199,
+        "league_display": "32%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-long.sack_rate",
+        "label": "PIT offense: sack rate, 3rd & long",
+        "value": 0.1628,
+        "display": "16%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.1055,
+        "league_display": "11%"
+      },
+      {
+        "id": "PIT.off.2026.down_dist.d3-long.screen_rate",
+        "label": "PIT offense: screen rate, 3rd & long",
+        "value": 0.075,
+        "display": "8%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.07,
+        "league_display": "7%"
+      },
+      {
+        "id": "PIT.off.2026.zone.red_zone.pass_rate",
+        "label": "PIT offense: pass rate, red zone",
+        "value": 0.67,
+        "display": "67%",
+        "unit": "rate",
+        "n": 100,
+        "low_sample": false,
+        "league_value": 0.5256,
+        "league_display": "53%"
+      },
+      {
+        "id": "PIT.off.2026.zone.red_zone.success_rate",
+        "label": "PIT offense: success rate, red zone",
+        "value": 0.37,
+        "display": "37%",
+        "unit": "rate",
+        "n": 100,
+        "low_sample": false,
+        "league_value": 0.4496,
+        "league_display": "45%"
+      },
+      {
+        "id": "PIT.off.2026.zone.red_zone.epa_per_play",
+        "label": "PIT offense: EPA/play, red zone",
+        "value": -0.212,
+        "display": "-0.21",
+        "unit": "epa",
+        "n": 100,
+        "low_sample": false,
+        "league_value": 0.0483,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "PIT.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "PIT offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.8507,
+        "display": "85%",
+        "unit": "rate",
+        "n": 67,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "PIT.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "PIT offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.4925,
+        "display": "49%",
+        "unit": "rate",
+        "n": 67,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.epa_per_play",
+        "label": "BAL defense: EPA/play, all plays",
+        "value": 0.0321,
+        "display": "+0.03",
+        "unit": "epa",
+        "n": 817,
+        "low_sample": false,
+        "league_value": 0.0129,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.success_rate",
+        "label": "BAL defense: success rate, all plays",
+        "value": 0.4565,
+        "display": "46%",
+        "unit": "rate",
+        "n": 817,
+        "low_sample": false,
+        "league_value": 0.4424,
+        "league_display": "44%"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.explosive_rate",
+        "label": "BAL defense: explosive-play rate, all plays",
+        "value": 0.0808,
+        "display": "8%",
+        "unit": "rate",
+        "n": 817,
+        "low_sample": false,
+        "league_value": 0.0873,
+        "league_display": "9%"
+      },
+      {
+        "id": "BAL.def.2026.overall.all.blitz_rate",
+        "label": "BAL defense: blitz rate, all plays",
+        "value": 0.3252,
+        "display": "33%",
+        "unit": "rate",
+        "n": 817,
+        "low_sample": false,
+        "league_value": 0.3132,
+        "league_display": "31%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.success_rate",
+        "label": "BAL defense: success rate, 1st & long",
+        "value": 0.472,
+        "display": "47%",
+        "unit": "rate",
+        "n": 322,
+        "low_sample": false,
+        "league_value": 0.4401,
+        "league_display": "44%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "BAL defense: run success rate, 1st & long",
+        "value": 0.4085,
+        "display": "41%",
+        "unit": "rate",
+        "n": 322,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "BAL defense: dropback success rate, 1st & long",
+        "value": 0.538,
+        "display": "54%",
+        "unit": "rate",
+        "n": 322,
+        "low_sample": false,
+        "league_value": 0.501,
+        "league_display": "50%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "BAL defense: explosive-play rate, 1st & long",
+        "value": 0.0901,
+        "display": "9%",
+        "unit": "rate",
+        "n": 322,
+        "low_sample": false,
+        "league_value": 0.0995,
+        "league_display": "10%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-short.success_rate",
+        "label": "BAL defense: success rate, 3rd & short",
+        "value": 0.5111,
+        "display": "51%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.6085,
+        "league_display": "61%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "BAL defense: run success rate, 3rd & short",
+        "value": 0.4545,
+        "display": "45%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.6679,
+        "league_display": "67%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "BAL defense: blitz rate, 3rd & short",
+        "value": 0.7391,
+        "display": "74%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.398,
+        "league_display": "40%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "BAL defense: dropback success rate, 3rd & long",
+        "value": 0.4167,
+        "display": "42%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.3199,
+        "league_display": "32%"
+      },
+      {
+        "id": "BAL.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "BAL defense: blitz rate, 3rd & long",
+        "value": 0.3333,
+        "display": "33%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.4386,
+        "league_display": "44%"
+      },
+      {
+        "id": "BAL.def.2026.zone.red_zone.success_rate",
+        "label": "BAL defense: success rate, red zone",
+        "value": 0.482,
+        "display": "48%",
+        "unit": "rate",
+        "n": 139,
+        "low_sample": false,
+        "league_value": 0.4496,
+        "league_display": "45%"
+      },
+      {
+        "id": "BAL.def.2026.zone.red_zone.epa_per_play",
+        "label": "BAL defense: EPA/play, red zone",
+        "value": 0.1375,
+        "display": "+0.14",
+        "unit": "epa",
+        "n": 139,
+        "low_sample": false,
+        "league_value": 0.0483,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "BAL.def.2026.zone.red_zone.pass_success_rate",
+        "label": "BAL defense: dropback success rate, red zone",
+        "value": 0.4127,
+        "display": "41%",
+        "unit": "rate",
+        "n": 139,
+        "low_sample": false,
+        "league_value": 0.4282,
+        "league_display": "43%"
+      },
+      {
+        "id": "BAL.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "BAL defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 35,
+        "low_sample": false,
+        "league_value": 0.4314,
+        "league_display": "43%"
+      }
+    ]
+  },
+  "headline": "Against a defense that blitzes frequently and allows high explosive plays, prioritize play-action and quick passes to exploit coverage gaps and avoid deep shots.",
+  "keys": [
+    {
+      "detail": "PIT offense has a 62% pass rate and 41% success rate overall, well above league average, indicating a reliable passing game that should be leveraged.",
+      "stat_ids": [
+        "PIT.off.2026.overall.all.pass_rate",
+        "PIT.off.2026.overall.all.success_rate"
+      ],
+      "title": "Strong Passing Foundation"
+    },
+    {
+      "detail": "PIT offense performs poorly on 3rd & long with only 30% dropback success and 16% sack rate, suggesting a need to avoid long-developing dropbacks and favor quick, short options.",
+      "stat_ids": [
+        "PIT.off.2026.down_dist.d3-long.pass_success_rate",
+        "PIT.off.2026.down_dist.d3-long.sack_rate"
+      ],
+      "title": "Poor 3rd & Long Performance"
+    },
+    {
+      "detail": "BAL defense has a 33% blitz rate overall and 74% blitz rate on 3rd & short, indicating aggressive pressure that makes play-action and quick passes more effective than deep shots.",
+      "stat_ids": [
+        "BAL.def.2026.overall.all.blitz_rate",
+        "BAL.def.2026.down_dist.d3-short.blitz_rate"
+      ],
+      "title": "Aggressive Defensive Pressure"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "early_down"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.overall.all.pass_rate",
+            "PIT.off.2026.overall.all.success_rate"
+          ],
+          "text": "PIT offense has a high pass rate and success rate, indicating a strong passing game that should be used early to build momentum."
+        },
+        {
+          "stat_ids": [
+            "BAL.def.2026.overall.all.blitz_rate"
+          ],
+          "text": "BAL defense blazes at 33%, making play-action a safer and more effective option than a traditional dropback."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "third_short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "PIT offense has an 80% run success rate on 3rd & short, which is well above league average and indicates strong run efficiency."
+        },
+        {
+          "stat_ids": [
+            "BAL.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "BAL defense has a 74% blitz rate on 3rd & short, making run plays a safer and more effective option than passing."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "third_long"
+        }
+      ],
+      "caveats": [],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "PIT offense has an 8% screen rate on 3rd & long, which is slightly above league average and indicates a small but consistent use of screen plays."
+        },
+        {
+          "stat_ids": [
+            "BAL.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "BAL defense has a 33% blitz rate on 3rd & long, making screen plays a viable option to create space and avoid pressure."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Quick slant or fade",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick slant or fade",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.zone.red_zone.pass_rate",
+            "PIT.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "PIT offense has a 67% pass rate and 37% success rate in red zone, showing a consistent pass-first approach in tight spaces."
+        },
+        {
+          "stat_ids": [
+            "BAL.def.2026.zone.red_zone.success_rate",
+            "BAL.def.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "BAL defense allows 48% success rate and +0.14 EPA per play in red zone, indicating a high-risk, high-reward zone that favors quick, short passes."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "PIT.off.2026.overall.all.pass_rate"
+          ],
+          "text": "PIT offense has a 62% pass rate, indicating a strong ability to execute quick, high-percentage passes in critical situations."
+        },
+        {
+          "stat_ids": [
+            "BAL.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "BAL defense allows only 50% success rate on two-minute dropbacks, suggesting a high-risk zone where quick passes are effective."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

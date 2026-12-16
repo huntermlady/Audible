@@ -1,0 +1,678 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_15_CLE_NYG",
+  "season": 2026,
+  "week": 15,
+  "team": "CLE",
+  "opponent": "NYG",
+  "role": "OC",
+  "generated_at": "2026-12-16T14:59:47Z",
+  "stats_as_of": "2026-12-14",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_15_CLE_NYG",
+      "season": 2026,
+      "team": "CLE",
+      "opponent": "NYG",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "CLE.off.2026.overall.all.epa_per_play",
+        "label": "CLE offense: EPA/play, all plays",
+        "value": -0.0164,
+        "display": "-0.02",
+        "unit": "epa",
+        "n": 797,
+        "low_sample": false,
+        "league_value": 0.0129,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.success_rate",
+        "label": "CLE offense: success rate, all plays",
+        "value": 0.4366,
+        "display": "44%",
+        "unit": "rate",
+        "n": 797,
+        "low_sample": false,
+        "league_value": 0.4424,
+        "league_display": "44%"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.pass_rate",
+        "label": "CLE offense: pass rate, all plays",
+        "value": 0.6336,
+        "display": "63%",
+        "unit": "rate",
+        "n": 797,
+        "low_sample": false,
+        "league_value": 0.5997,
+        "league_display": "60%"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.proe",
+        "label": "CLE offense: pass rate over expected, all plays",
+        "value": 0.0092,
+        "display": "1%",
+        "unit": "rate",
+        "n": 797,
+        "low_sample": false,
+        "league_value": -0.0144,
+        "league_display": "-1%"
+      },
+      {
+        "id": "CLE.off.2026.overall.all.explosive_rate",
+        "label": "CLE offense: explosive-play rate, all plays",
+        "value": 0.0803,
+        "display": "8%",
+        "unit": "rate",
+        "n": 797,
+        "low_sample": false,
+        "league_value": 0.0873,
+        "league_display": "9%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.pass_rate",
+        "label": "CLE offense: pass rate, 1st & long",
+        "value": 0.5548,
+        "display": "55%",
+        "unit": "rate",
+        "n": 310,
+        "low_sample": false,
+        "league_value": 0.4954,
+        "league_display": "50%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.proe",
+        "label": "CLE offense: pass rate over expected, 1st & long",
+        "value": 0.0361,
+        "display": "4%",
+        "unit": "rate",
+        "n": 310,
+        "low_sample": false,
+        "league_value": -0.0168,
+        "league_display": "-2%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.success_rate",
+        "label": "CLE offense: success rate, 1st & long",
+        "value": 0.4548,
+        "display": "45%",
+        "unit": "rate",
+        "n": 310,
+        "low_sample": false,
+        "league_value": 0.4401,
+        "league_display": "44%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "CLE offense: play-action rate, 1st & long",
+        "value": 0.407,
+        "display": "41%",
+        "unit": "rate",
+        "n": 310,
+        "low_sample": false,
+        "league_value": 0.4022,
+        "league_display": "40%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-short.pass_rate",
+        "label": "CLE offense: pass rate, 3rd & short",
+        "value": 0.3636,
+        "display": "36%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.4807,
+        "league_display": "48%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-short.success_rate",
+        "label": "CLE offense: success rate, 3rd & short",
+        "value": 0.6591,
+        "display": "66%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.6085,
+        "league_display": "61%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "CLE offense: run success rate, 3rd & short",
+        "value": 0.6071,
+        "display": "61%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.6679,
+        "league_display": "67%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "CLE offense: dropback success rate, 3rd & long",
+        "value": 0.24,
+        "display": "24%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.3199,
+        "league_display": "32%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-long.sack_rate",
+        "label": "CLE offense: sack rate, 3rd & long",
+        "value": 0.14,
+        "display": "14%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.1055,
+        "league_display": "11%"
+      },
+      {
+        "id": "CLE.off.2026.down_dist.d3-long.screen_rate",
+        "label": "CLE offense: screen rate, 3rd & long",
+        "value": 0.04,
+        "display": "4%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.07,
+        "league_display": "7%"
+      },
+      {
+        "id": "CLE.off.2026.zone.red_zone.pass_rate",
+        "label": "CLE offense: pass rate, red zone",
+        "value": 0.5161,
+        "display": "52%",
+        "unit": "rate",
+        "n": 93,
+        "low_sample": false,
+        "league_value": 0.5256,
+        "league_display": "53%"
+      },
+      {
+        "id": "CLE.off.2026.zone.red_zone.success_rate",
+        "label": "CLE offense: success rate, red zone",
+        "value": 0.4301,
+        "display": "43%",
+        "unit": "rate",
+        "n": 93,
+        "low_sample": false,
+        "league_value": 0.4496,
+        "league_display": "45%"
+      },
+      {
+        "id": "CLE.off.2026.zone.red_zone.epa_per_play",
+        "label": "CLE offense: EPA/play, red zone",
+        "value": -0.1115,
+        "display": "-0.11",
+        "unit": "epa",
+        "n": 93,
+        "low_sample": false,
+        "league_value": 0.0483,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "CLE.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "CLE offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8966,
+        "display": "90%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.8308,
+        "league_display": "83%"
+      },
+      {
+        "id": "CLE.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "CLE offense: success rate, trailing by one score, two-minute",
+        "value": 0.4138,
+        "display": "41%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.4502,
+        "league_display": "45%"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.epa_per_play",
+        "label": "NYG defense: EPA/play, all plays",
+        "value": 0.0284,
+        "display": "+0.03",
+        "unit": "epa",
+        "n": 777,
+        "low_sample": false,
+        "league_value": 0.0129,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.success_rate",
+        "label": "NYG defense: success rate, all plays",
+        "value": 0.4389,
+        "display": "44%",
+        "unit": "rate",
+        "n": 777,
+        "low_sample": false,
+        "league_value": 0.4424,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.explosive_rate",
+        "label": "NYG defense: explosive-play rate, all plays",
+        "value": 0.0875,
+        "display": "9%",
+        "unit": "rate",
+        "n": 777,
+        "low_sample": false,
+        "league_value": 0.0873,
+        "league_display": "9%"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.blitz_rate",
+        "label": "NYG defense: blitz rate, all plays",
+        "value": 0.378,
+        "display": "38%",
+        "unit": "rate",
+        "n": 777,
+        "low_sample": false,
+        "league_value": 0.3132,
+        "league_display": "31%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.success_rate",
+        "label": "NYG defense: success rate, 1st & long",
+        "value": 0.4434,
+        "display": "44%",
+        "unit": "rate",
+        "n": 309,
+        "low_sample": false,
+        "league_value": 0.4401,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "NYG defense: run success rate, 1st & long",
+        "value": 0.3631,
+        "display": "36%",
+        "unit": "rate",
+        "n": 309,
+        "low_sample": false,
+        "league_value": 0.3803,
+        "league_display": "38%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "NYG defense: dropback success rate, 1st & long",
+        "value": 0.539,
+        "display": "54%",
+        "unit": "rate",
+        "n": 309,
+        "low_sample": false,
+        "league_value": 0.501,
+        "league_display": "50%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "NYG defense: explosive-play rate, 1st & long",
+        "value": 0.0777,
+        "display": "8%",
+        "unit": "rate",
+        "n": 309,
+        "low_sample": false,
+        "league_value": 0.0995,
+        "league_display": "10%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-short.success_rate",
+        "label": "NYG defense: success rate, 3rd & short",
+        "value": 0.7273,
+        "display": "73%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.6085,
+        "league_display": "61%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "NYG defense: run success rate, 3rd & short",
+        "value": 0.6923,
+        "display": "69%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.6679,
+        "league_display": "67%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "NYG defense: blitz rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 44,
+        "low_sample": false,
+        "league_value": 0.398,
+        "league_display": "40%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NYG defense: dropback success rate, 3rd & long",
+        "value": 0.34,
+        "display": "34%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.3199,
+        "league_display": "32%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "NYG defense: blitz rate, 3rd & long",
+        "value": 0.6,
+        "display": "60%",
+        "unit": "rate",
+        "n": 52,
+        "low_sample": false,
+        "league_value": 0.4386,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYG.def.2026.zone.red_zone.success_rate",
+        "label": "NYG defense: success rate, red zone",
+        "value": 0.4274,
+        "display": "43%",
+        "unit": "rate",
+        "n": 124,
+        "low_sample": false,
+        "league_value": 0.4496,
+        "league_display": "45%"
+      },
+      {
+        "id": "NYG.def.2026.zone.red_zone.epa_per_play",
+        "label": "NYG defense: EPA/play, red zone",
+        "value": 0.0652,
+        "display": "+0.07",
+        "unit": "epa",
+        "n": 124,
+        "low_sample": false,
+        "league_value": 0.0483,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "NYG.def.2026.zone.red_zone.pass_success_rate",
+        "label": "NYG defense: dropback success rate, red zone",
+        "value": 0.4853,
+        "display": "49%",
+        "unit": "rate",
+        "n": 124,
+        "low_sample": false,
+        "league_value": 0.4282,
+        "league_display": "43%"
+      },
+      {
+        "id": "NYG.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "NYG defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 71,
+        "low_sample": false,
+        "league_value": 0.4314,
+        "league_display": "43%"
+      }
+    ]
+  },
+  "headline": "Prioritize play-action and quick passes against NYG's high blitz rate and weak 3rd & long dropback success, especially in red zone and two-minute situations.",
+  "keys": [
+    {
+      "detail": "CLE offense has a 41% play-action rate on 1st & long, which is about league average, and a 55% pass rate on 1st & long, well above league average, making play-action a reliable tool against NYG's high blitz rate.",
+      "stat_ids": [
+        "CLE.off.2026.down_dist.d1-long.pass_rate",
+        "CLE.off.2026.down_dist.d1-long.play_action_rate"
+      ],
+      "title": "Play-Action Dominance on 1st & Long"
+    },
+    {
+      "detail": "CLE's 3rd & long pass success rate is 24%, the worst in this sheet, and sack rate is 14%, above league average, indicating a high risk of failure on long downs; NYG's 3rd & long pass success rate is 34%, slightly above league average, but still low, suggesting a high-risk environment.",
+      "stat_ids": [
+        "CLE.off.2026.down_dist.d3-long.pass_success_rate",
+        "CLE.off.2026.down_dist.d3-long.sack_rate"
+      ],
+      "title": "High Risk on 3rd & Long"
+    },
+    {
+      "detail": "In red zone, CLE's pass rate is 52%, about league average, and EPA/play is -0.11, well below league average, indicating efficient passing; NYG's red zone success rate is 43%, below league average, suggesting a vulnerable zone.",
+      "stat_ids": [
+        "CLE.off.2026.zone.red_zone.pass_rate",
+        "CLE.off.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Red Zone Efficiency Advantage"
+    },
+    {
+      "detail": "When trailing by one score in two-minute situations, CLE's pass rate is 90%, well above league average, but success rate is 41%, below league average, indicating high volume but low conversion; NYG's two-minute dropback success rate is 50%, above league average, suggesting a strong defensive response.",
+      "stat_ids": [
+        "CLE.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "CLE.off.2026.score_time.trail_1_8-two_minute.success_rate"
+      ],
+      "title": "Two-Minute Pass Volume with Low Conversion"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "1st & 10"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: CLE's 3rd & short run success rate (n=44) and pass success rate (n=44) are from small samples; confidence reduced."
+      ],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.down_dist.d1-long.pass_rate",
+            "CLE.off.2026.down_dist.d1-long.play_action_rate"
+          ],
+          "text": "CLE has a 55% pass rate on 1st & long and 41% play-action rate, both above league average, making play-action a reliable option against NYG's high blitz rate."
+        },
+        {
+          "stat_ids": [
+            "NYG.def.2026.down_dist.d1-long.pass_success_rate",
+            "NYG.def.2026.down_dist.d1-long.explosive_rate"
+          ],
+          "text": "NYG's 1st & long pass success rate is 54%, above league average, and explosive rate is 8%, below league average, suggesting a balanced defense but high blitz potential."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "3rd & short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: NYG's 3rd & short blitz rate (n=44) is from a small sample; confidence reduced."
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NYG.def.2026.down_dist.d3-short.blitz_rate",
+            "NYG.def.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "NYG's 3rd & short blitz rate is 50%, above league average, and success rate is 73%, above league average, suggesting a strong defensive run game but high blitz potential."
+        },
+        {
+          "stat_ids": [
+            "CLE.off.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "CLE's 3rd & short success rate is not directly available, but given NYG's strong run defense, a run option is prudent."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "3rd & long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: CLE's 3rd & long screen rate is 4% (n=52), below league average; confidence reduced."
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "CLE's screen rate on 3rd & long is 4%, below league average, indicating limited use of screen plays; this is a low-confidence option."
+        },
+        {
+          "stat_ids": [
+            "NYG.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "NYG's 3rd & long blitz rate is 60%, well above league average, suggesting a high risk of coverage disruption on any pass."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: CLE's red zone success rate (n=93) and NYG's red zone success rate (n=124) are from moderate samples; confidence reduced."
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.zone.red_zone.pass_rate",
+            "CLE.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "CLE's red zone pass rate is 52%, about league average, and EPA/play is -0.11, well below league average, indicating efficient passing in tight spaces."
+        },
+        {
+          "stat_ids": [
+            "NYG.def.2026.zone.red_zone.success_rate",
+            "NYG.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "NYG's red zone success rate is 43%, below league average, and pass success rate is 49%, above league average, suggesting a defense that allows some passing but is vulnerable to quick, short routes."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick Pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "trailing by one score"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: CLE's two-minute success rate (n=71) is from a small sample; confidence reduced."
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick Pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CLE.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+            "CLE.off.2026.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "CLE has a 90% pass rate and 41% success rate in two-minute situations, indicating high volume but low conversion; this suggests a need for short, high-percentage plays."
+        },
+        {
+          "stat_ids": [
+            "NYG.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "NYG's two-minute dropback success rate is 50%, above league average, suggesting a strong defensive response to passing."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}
