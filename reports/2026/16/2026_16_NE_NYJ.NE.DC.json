@@ -1,0 +1,672 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_16_NE_NYJ",
+  "season": 2026,
+  "week": 16,
+  "team": "NE",
+  "opponent": "NYJ",
+  "role": "DC",
+  "generated_at": "2026-12-23T11:04:56Z",
+  "stats_as_of": "2026-12-21",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_16_NE_NYJ",
+      "season": 2026,
+      "team": "NE",
+      "opponent": "NYJ",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "NE.def.2026.overall.all.epa_per_play",
+        "label": "NE defense: EPA/play, all plays",
+        "value": 0.0086,
+        "display": "+0.01",
+        "unit": "epa",
+        "n": 849,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NE.def.2026.overall.all.success_rate",
+        "label": "NE defense: success rate, all plays",
+        "value": 0.4393,
+        "display": "44%",
+        "unit": "rate",
+        "n": 849,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "NE.def.2026.overall.all.explosive_rate",
+        "label": "NE defense: explosive-play rate, all plays",
+        "value": 0.0954,
+        "display": "10%",
+        "unit": "rate",
+        "n": 849,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "NE.def.2026.overall.all.blitz_rate",
+        "label": "NE defense: blitz rate, all plays",
+        "value": 0.3412,
+        "display": "34%",
+        "unit": "rate",
+        "n": 849,
+        "low_sample": false,
+        "league_value": 0.3126,
+        "league_display": "31%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d1-long.success_rate",
+        "label": "NE defense: success rate, 1st & long",
+        "value": 0.424,
+        "display": "42%",
+        "unit": "rate",
+        "n": 342,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "NE defense: run success rate, 1st & long",
+        "value": 0.3471,
+        "display": "35%",
+        "unit": "rate",
+        "n": 342,
+        "low_sample": false,
+        "league_value": 0.38,
+        "league_display": "38%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "NE defense: dropback success rate, 1st & long",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 342,
+        "low_sample": false,
+        "league_value": 0.5007,
+        "league_display": "50%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "NE defense: explosive-play rate, 1st & long",
+        "value": 0.0965,
+        "display": "10%",
+        "unit": "rate",
+        "n": 342,
+        "low_sample": false,
+        "league_value": 0.0993,
+        "league_display": "10%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d3-short.success_rate",
+        "label": "NE defense: success rate, 3rd & short",
+        "value": 0.5714,
+        "display": "57%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "NE defense: run success rate, 3rd & short",
+        "value": 0.5357,
+        "display": "54%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "NE defense: blitz rate, 3rd & short",
+        "value": 0.3333,
+        "display": "33%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.3935,
+        "league_display": "39%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NE defense: dropback success rate, 3rd & long",
+        "value": 0.3636,
+        "display": "36%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "NE.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "NE defense: blitz rate, 3rd & long",
+        "value": 0.5476,
+        "display": "55%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.4415,
+        "league_display": "44%"
+      },
+      {
+        "id": "NE.def.2026.zone.red_zone.success_rate",
+        "label": "NE defense: success rate, red zone",
+        "value": 0.3906,
+        "display": "39%",
+        "unit": "rate",
+        "n": 128,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "NE.def.2026.zone.red_zone.epa_per_play",
+        "label": "NE defense: EPA/play, red zone",
+        "value": -0.0492,
+        "display": "-0.05",
+        "unit": "epa",
+        "n": 128,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "NE.def.2026.zone.red_zone.pass_success_rate",
+        "label": "NE defense: dropback success rate, red zone",
+        "value": 0.3548,
+        "display": "35%",
+        "unit": "rate",
+        "n": 128,
+        "low_sample": false,
+        "league_value": 0.4286,
+        "league_display": "43%"
+      },
+      {
+        "id": "NE.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "NE defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.1667,
+        "display": "17%",
+        "unit": "rate",
+        "n": 24,
+        "low_sample": false,
+        "league_value": 0.4371,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYJ.off.2026.overall.all.epa_per_play",
+        "label": "NYJ offense: EPA/play, all plays",
+        "value": 0.0003,
+        "display": "0.00",
+        "unit": "epa",
+        "n": 835,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NYJ.off.2026.overall.all.success_rate",
+        "label": "NYJ offense: success rate, all plays",
+        "value": 0.4563,
+        "display": "46%",
+        "unit": "rate",
+        "n": 835,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYJ.off.2026.overall.all.pass_rate",
+        "label": "NYJ offense: pass rate, all plays",
+        "value": 0.5665,
+        "display": "57%",
+        "unit": "rate",
+        "n": 835,
+        "low_sample": false,
+        "league_value": 0.5988,
+        "league_display": "60%"
+      },
+      {
+        "id": "NYJ.off.2026.overall.all.proe",
+        "label": "NYJ offense: pass rate over expected, all plays",
+        "value": -0.0417,
+        "display": "-4%",
+        "unit": "rate",
+        "n": 835,
+        "low_sample": false,
+        "league_value": -0.0154,
+        "league_display": "-2%"
+      },
+      {
+        "id": "NYJ.off.2026.overall.all.explosive_rate",
+        "label": "NYJ offense: explosive-play rate, all plays",
+        "value": 0.0934,
+        "display": "9%",
+        "unit": "rate",
+        "n": 835,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d1-long.pass_rate",
+        "label": "NYJ offense: pass rate, 1st & long",
+        "value": 0.5148,
+        "display": "51%",
+        "unit": "rate",
+        "n": 338,
+        "low_sample": false,
+        "league_value": 0.4928,
+        "league_display": "49%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d1-long.proe",
+        "label": "NYJ offense: pass rate over expected, 1st & long",
+        "value": -0.0045,
+        "display": "0%",
+        "unit": "rate",
+        "n": 338,
+        "low_sample": false,
+        "league_value": -0.0194,
+        "league_display": "-2%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d1-long.success_rate",
+        "label": "NYJ offense: success rate, 1st & long",
+        "value": 0.4911,
+        "display": "49%",
+        "unit": "rate",
+        "n": 338,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "NYJ offense: play-action rate, 1st & long",
+        "value": 0.4138,
+        "display": "41%",
+        "unit": "rate",
+        "n": 338,
+        "low_sample": false,
+        "league_value": 0.4038,
+        "league_display": "40%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d3-short.pass_rate",
+        "label": "NYJ offense: pass rate, 3rd & short",
+        "value": 0.44,
+        "display": "44%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.4776,
+        "league_display": "48%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d3-short.success_rate",
+        "label": "NYJ offense: success rate, 3rd & short",
+        "value": 0.62,
+        "display": "62%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "NYJ offense: run success rate, 3rd & short",
+        "value": 0.6429,
+        "display": "64%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NYJ offense: dropback success rate, 3rd & long",
+        "value": 0.2558,
+        "display": "26%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d3-long.sack_rate",
+        "label": "NYJ offense: sack rate, 3rd & long",
+        "value": 0.0698,
+        "display": "7%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.104,
+        "league_display": "10%"
+      },
+      {
+        "id": "NYJ.off.2026.down_dist.d3-long.screen_rate",
+        "label": "NYJ offense: screen rate, 3rd & long",
+        "value": 0.1395,
+        "display": "14%",
+        "unit": "rate",
+        "n": 49,
+        "low_sample": false,
+        "league_value": 0.066,
+        "league_display": "7%"
+      },
+      {
+        "id": "NYJ.off.2026.zone.red_zone.pass_rate",
+        "label": "NYJ offense: pass rate, red zone",
+        "value": 0.5116,
+        "display": "51%",
+        "unit": "rate",
+        "n": 129,
+        "low_sample": false,
+        "league_value": 0.5251,
+        "league_display": "53%"
+      },
+      {
+        "id": "NYJ.off.2026.zone.red_zone.success_rate",
+        "label": "NYJ offense: success rate, red zone",
+        "value": 0.3643,
+        "display": "36%",
+        "unit": "rate",
+        "n": 129,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "NYJ.off.2026.zone.red_zone.epa_per_play",
+        "label": "NYJ offense: EPA/play, red zone",
+        "value": -0.1591,
+        "display": "-0.16",
+        "unit": "epa",
+        "n": 129,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "NYJ.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "NYJ offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8125,
+        "display": "81%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.8304,
+        "league_display": "83%"
+      },
+      {
+        "id": "NYJ.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "NYJ offense: success rate, trailing by one score, two-minute",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.4546,
+        "league_display": "45%"
+      }
+    ]
+  },
+  "headline": "Against a high-pass-rate, play-action-heavy offense with a weak red zone, prioritize pressure on 1st & long and deep coverage in red zone and two-minute situations.",
+  "keys": [
+    {
+      "detail": "NYJ offense has a high pass rate (57%) and a play-action rate above league average (41%), indicating a strong tendency to use play-action to draw coverage and set up passes.",
+      "stat_ids": [
+        "NYJ.off.2026.overall.all.pass_rate",
+        "NYJ.off.2026.down_dist.d1-long.play_action_rate"
+      ],
+      "title": "High Play-Action and Pass Tendency"
+    },
+    {
+      "detail": "NYJ offense's red zone performance is below league average (36% success rate), and they generate negative EPA per play in red zone, suggesting they struggle in the field and are vulnerable to pressure and man coverage.",
+      "stat_ids": [
+        "NYJ.off.2026.zone.red_zone.success_rate",
+        "NYJ.off.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Weak Red Zone Execution"
+    },
+    {
+      "detail": "NE defense has a 34% blitz rate overall and 55% blitz rate on 3rd & long, showing a consistent willingness to pressure, especially in high-down situations, which can disrupt timing and force mistakes.",
+      "stat_ids": [
+        "NE.def.2026.overall.all.blitz_rate",
+        "NE.def.2026.down_dist.d3-long.blitz_rate"
+      ],
+      "title": "High Blitz Rate on 3rd & Long"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Even front with single-high shell",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "1st & 10"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Even front with single-high shell",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NYJ.off.2026.overall.all.pass_rate"
+          ],
+          "text": "NYJ offense has a high pass rate (57%), so a balanced front with cover 3 provides coverage depth and allows for quick reaction to play-action."
+        },
+        {
+          "stat_ids": [
+            "NYJ.off.2026.down_dist.d1-long.play_action_rate"
+          ],
+          "text": "Play-action is used frequently (41%), so a cover 3 shell with man coverage behind it allows for quick reaction and disruption of play-action sets."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Tight man coverage with front load",
+          "coverage_shell": "cover1",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "3rd & short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Tight man coverage with front load",
+        "coverage_shell": "cover1",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NYJ.off.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "NYJ has a 62% success rate on 3rd & short, about league average, indicating a strong run/pass balance."
+        },
+        {
+          "stat_ids": [
+            "NYJ.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "NYJ has a 64% run success rate on 3rd & short, showing a strong run game that can be countered with tight man coverage."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Two-deep shell with man coverage",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "blitz",
+          "when": "3rd & long"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Two-deep shell with man coverage",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "blitz"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NYJ.off.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "NYJ has a 26% dropback success rate on 3rd & long, below league average, indicating poor pass success and vulnerability to pressure."
+        },
+        {
+          "stat_ids": [
+            "NYJ.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "NYJ has a 14% screen rate on 3rd & long, suggesting a tendency to use screens to draw defenders, which can be countered with man coverage."
+        },
+        {
+          "stat_ids": [
+            "NE.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "NE defense has a 55% blitz rate on 3rd & long, showing a strong tendency to pressure, which can force a sack or a safety."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Two-deep zone with man coverage",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "red zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Two-deep zone with man coverage",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NYJ.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "NYJ has a 51% pass rate in red zone, indicating a strong pass tendency in tight spaces."
+        },
+        {
+          "stat_ids": [
+            "NYJ.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "NYJ red zone success rate is 36%, below league average, showing vulnerability to pressure and man coverage."
+        },
+        {
+          "stat_ids": [
+            "NE.def.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "NE defense has a -0.05 EPA/play in red zone, indicating it allows fewer expected plays, suggesting it is effective at limiting offensive efficiency."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Two-deep zone with man coverage",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "trailing by one score, two-minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Two-deep zone with man coverage",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NYJ.off.2026.score_time.trail_1_8-two_minute.pass_rate"
+          ],
+          "text": "NYJ has an 81% pass rate in two-minute situations, indicating a strong pass tendency under pressure."
+        },
+        {
+          "stat_ids": [
+            "NYJ.off.2026.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "NYJ has a 50% success rate in two-minute situations, above league average, showing a high likelihood of success on short drives."
+        },
+        {
+          "stat_ids": [
+            "NE.def.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "NE defense has a -0.05 EPA/play in red zone, indicating it is effective at limiting offensive efficiency in high-pressure zones."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

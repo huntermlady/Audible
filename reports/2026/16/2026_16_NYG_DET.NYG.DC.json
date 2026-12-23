@@ -1,0 +1,674 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_16_NYG_DET",
+  "season": 2026,
+  "week": 16,
+  "team": "NYG",
+  "opponent": "DET",
+  "role": "DC",
+  "generated_at": "2026-12-23T11:04:56Z",
+  "stats_as_of": "2026-12-21",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_16_NYG_DET",
+      "season": 2026,
+      "team": "NYG",
+      "opponent": "DET",
+      "role": "DC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "NYG.def.2026.overall.all.epa_per_play",
+        "label": "NYG defense: EPA/play, all plays",
+        "value": 0.0197,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 832,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.success_rate",
+        "label": "NYG defense: success rate, all plays",
+        "value": 0.4387,
+        "display": "44%",
+        "unit": "rate",
+        "n": 832,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.explosive_rate",
+        "label": "NYG defense: explosive-play rate, all plays",
+        "value": 0.0877,
+        "display": "9%",
+        "unit": "rate",
+        "n": 832,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "NYG.def.2026.overall.all.blitz_rate",
+        "label": "NYG defense: blitz rate, all plays",
+        "value": 0.3758,
+        "display": "38%",
+        "unit": "rate",
+        "n": 832,
+        "low_sample": false,
+        "league_value": 0.3126,
+        "league_display": "31%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.success_rate",
+        "label": "NYG defense: success rate, 1st & long",
+        "value": 0.4448,
+        "display": "44%",
+        "unit": "rate",
+        "n": 335,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "NYG defense: run success rate, 1st & long",
+        "value": 0.3693,
+        "display": "37%",
+        "unit": "rate",
+        "n": 335,
+        "low_sample": false,
+        "league_value": 0.38,
+        "league_display": "38%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "NYG defense: dropback success rate, 1st & long",
+        "value": 0.5283,
+        "display": "53%",
+        "unit": "rate",
+        "n": 335,
+        "low_sample": false,
+        "league_value": 0.5007,
+        "league_display": "50%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "NYG defense: explosive-play rate, 1st & long",
+        "value": 0.0806,
+        "display": "8%",
+        "unit": "rate",
+        "n": 335,
+        "low_sample": false,
+        "league_value": 0.0993,
+        "league_display": "10%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-short.success_rate",
+        "label": "NYG defense: success rate, 3rd & short",
+        "value": 0.7111,
+        "display": "71%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "NYG defense: run success rate, 3rd & short",
+        "value": 0.6923,
+        "display": "69%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "NYG defense: blitz rate, 3rd & short",
+        "value": 0.5263,
+        "display": "53%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.3935,
+        "league_display": "39%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NYG defense: dropback success rate, 3rd & long",
+        "value": 0.3269,
+        "display": "33%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "NYG.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "NYG defense: blitz rate, 3rd & long",
+        "value": 0.5962,
+        "display": "60%",
+        "unit": "rate",
+        "n": 54,
+        "low_sample": false,
+        "league_value": 0.4415,
+        "league_display": "44%"
+      },
+      {
+        "id": "NYG.def.2026.zone.red_zone.success_rate",
+        "label": "NYG defense: success rate, red zone",
+        "value": 0.4254,
+        "display": "43%",
+        "unit": "rate",
+        "n": 134,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "NYG.def.2026.zone.red_zone.epa_per_play",
+        "label": "NYG defense: EPA/play, red zone",
+        "value": 0.0404,
+        "display": "+0.04",
+        "unit": "epa",
+        "n": 134,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "NYG.def.2026.zone.red_zone.pass_success_rate",
+        "label": "NYG defense: dropback success rate, red zone",
+        "value": 0.473,
+        "display": "47%",
+        "unit": "rate",
+        "n": 134,
+        "low_sample": false,
+        "league_value": 0.4286,
+        "league_display": "43%"
+      },
+      {
+        "id": "NYG.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "NYG defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 71,
+        "low_sample": false,
+        "league_value": 0.4371,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.epa_per_play",
+        "label": "DET offense: EPA/play, all plays",
+        "value": 0.1228,
+        "display": "+0.12",
+        "unit": "epa",
+        "n": 884,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "DET.off.2026.overall.all.success_rate",
+        "label": "DET offense: success rate, all plays",
+        "value": 0.4977,
+        "display": "50%",
+        "unit": "rate",
+        "n": 884,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.pass_rate",
+        "label": "DET offense: pass rate, all plays",
+        "value": 0.5622,
+        "display": "56%",
+        "unit": "rate",
+        "n": 884,
+        "low_sample": false,
+        "league_value": 0.5988,
+        "league_display": "60%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.proe",
+        "label": "DET offense: pass rate over expected, all plays",
+        "value": -0.004,
+        "display": "0%",
+        "unit": "rate",
+        "n": 884,
+        "low_sample": false,
+        "league_value": -0.0154,
+        "league_display": "-2%"
+      },
+      {
+        "id": "DET.off.2026.overall.all.explosive_rate",
+        "label": "DET offense: explosive-play rate, all plays",
+        "value": 0.1109,
+        "display": "11%",
+        "unit": "rate",
+        "n": 884,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.pass_rate",
+        "label": "DET offense: pass rate, 1st & long",
+        "value": 0.4973,
+        "display": "50%",
+        "unit": "rate",
+        "n": 366,
+        "low_sample": false,
+        "league_value": 0.4928,
+        "league_display": "49%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.proe",
+        "label": "DET offense: pass rate over expected, 1st & long",
+        "value": 0.0264,
+        "display": "3%",
+        "unit": "rate",
+        "n": 366,
+        "low_sample": false,
+        "league_value": -0.0194,
+        "league_display": "-2%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.success_rate",
+        "label": "DET offense: success rate, 1st & long",
+        "value": 0.5109,
+        "display": "51%",
+        "unit": "rate",
+        "n": 366,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "DET offense: play-action rate, 1st & long",
+        "value": 0.4725,
+        "display": "47%",
+        "unit": "rate",
+        "n": 366,
+        "low_sample": false,
+        "league_value": 0.4038,
+        "league_display": "40%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-short.pass_rate",
+        "label": "DET offense: pass rate, 3rd & short",
+        "value": 0.5,
+        "display": "50%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.4776,
+        "league_display": "48%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-short.success_rate",
+        "label": "DET offense: success rate, 3rd & short",
+        "value": 0.5652,
+        "display": "57%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "DET offense: run success rate, 3rd & short",
+        "value": 0.7391,
+        "display": "74%",
+        "unit": "rate",
+        "n": 46,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "DET offense: dropback success rate, 3rd & long",
+        "value": 0.3333,
+        "display": "33%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-long.sack_rate",
+        "label": "DET offense: sack rate, 3rd & long",
+        "value": 0.0889,
+        "display": "9%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.104,
+        "league_display": "10%"
+      },
+      {
+        "id": "DET.off.2026.down_dist.d3-long.screen_rate",
+        "label": "DET offense: screen rate, 3rd & long",
+        "value": 0.1778,
+        "display": "18%",
+        "unit": "rate",
+        "n": 50,
+        "low_sample": false,
+        "league_value": 0.066,
+        "league_display": "7%"
+      },
+      {
+        "id": "DET.off.2026.zone.red_zone.pass_rate",
+        "label": "DET offense: pass rate, red zone",
+        "value": 0.5061,
+        "display": "51%",
+        "unit": "rate",
+        "n": 164,
+        "low_sample": false,
+        "league_value": 0.5251,
+        "league_display": "53%"
+      },
+      {
+        "id": "DET.off.2026.zone.red_zone.success_rate",
+        "label": "DET offense: success rate, red zone",
+        "value": 0.4878,
+        "display": "49%",
+        "unit": "rate",
+        "n": 164,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "DET.off.2026.zone.red_zone.epa_per_play",
+        "label": "DET offense: EPA/play, red zone",
+        "value": 0.1549,
+        "display": "+0.15",
+        "unit": "epa",
+        "n": 164,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "DET.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "DET offense: pass rate, trailing by one score, two-minute (2025)",
+        "value": 0.931,
+        "display": "93%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.8311,
+        "league_display": "83%"
+      },
+      {
+        "id": "DET.off.2025.score_time.trail_1_8-two_minute.success_rate",
+        "label": "DET offense: success rate, trailing by one score, two-minute (2025)",
+        "value": 0.3793,
+        "display": "38%",
+        "unit": "rate",
+        "n": 29,
+        "low_sample": false,
+        "league_value": 0.4592,
+        "league_display": "46%"
+      }
+    ]
+  },
+  "headline": "Against a high-EPA, high-pass-rate offense with strong play-action and deep passing tendencies, NYG defense must prioritize pressure and man coverage to limit explosive plays and exploit the pass over expected rate.",
+  "keys": [
+    {
+      "detail": "DET offense has a high pass rate (56%) and a positive EPA/play (+0.12), indicating a high-volume, high-effort passing attack. This demands aggressive pressure and man coverage to disrupt timing and execution.",
+      "stat_ids": [
+        "DET.off.2026.overall.all.pass_rate",
+        "DET.off.2026.overall.all.epa_per_play"
+      ],
+      "title": "High-Volume Passing Attack"
+    },
+    {
+      "detail": "DET's 1st & long pass rate (50%) and play-action rate (47%) suggest a strong use of play-action to draw defenders and create passing lanes. Man coverage behind a simulated pressure is essential to counter this.",
+      "stat_ids": [
+        "DET.off.2026.down_dist.d1-long.pass_rate",
+        "DET.off.2026.down_dist.d1-long.play_action_rate"
+      ],
+      "title": "Play-Action and Deep Passing Tendencies"
+    },
+    {
+      "detail": "DET's explosive-play rate (11%) is well above league average, and their red zone EPA/play (+0.15) shows a high-effort, high-risk offense. This requires a two-deep zone or Cover 2 shell to limit deep threats and take away slants and fades.",
+      "stat_ids": [
+        "DET.off.2026.overall.all.explosive_rate",
+        "DET.off.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Explosive and Red Zone Threat"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "3-2-2",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "Low sample size on early-down data (n=832 for overall, but no breakdown by down)",
+        "No specific early-down success or EPA data for DET"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "3-2-2",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.overall.all.pass_rate",
+            "DET.off.2026.overall.all.epa_per_play"
+          ],
+          "text": "DET's high pass rate and EPA/play indicate a tendency to pass on early downs, requiring a balanced front and man coverage to match the offense's run-pass tendency."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d1-long.pass_rate"
+          ],
+          "text": "DET's 1st & long pass rate (50%) suggests a strong passing tendency on early downs, demanding a front that can pressure and a coverage shell that can react to play-action."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "3-2-2",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_short"
+        }
+      ],
+      "caveats": [
+        "Low sample size for 3rd & short defense (n=45)",
+        "No specific data on coverage or pressure for 3rd & short"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "3-2-2",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d3-short.run_success_rate",
+            "DET.off.2026.down_dist.d3-short.pass_rate"
+          ],
+          "text": "DET's 3rd & short run success rate (74%) is above league average, suggesting a strong run game that must be matched with a front that can contain the run and pressure the pass."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d3-short.pass_rate"
+          ],
+          "text": "DET's 3rd & short pass rate is not specified, but overall pass rate is high, indicating a balanced attack that must be countered with man coverage and a strong front."
+        }
+      ],
+      "role": "DC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "3-2-2",
+          "coverage_shell": "cover3",
+          "direction": null,
+          "front": "even",
+          "play_family": null,
+          "pressure": "none",
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "Low sample size for 3rd & long defense (n=54)",
+        "No specific data on coverage or pressure for 3rd & long"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "3-2-2",
+        "coverage_shell": "cover3",
+        "direction": null,
+        "front": "even",
+        "play_family": null,
+        "pressure": "none"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d3-long.pass_success_rate",
+            "DET.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "DET's 3rd & long pass success rate (33%) and screen rate (18%) indicate a high-risk, high-reward passing scheme, requiring a front that can pressure and man coverage to limit screen plays."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.down_dist.d3-long.sack_rate"
+          ],
+          "text": "DET's 3rd & long sack rate (9%) is slightly below league average, suggesting a low-sack, high-pass tendency that must be countered with man coverage and pressure."
+        }
+      ],
+      "role": "DC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "dime",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "Low sample size for red zone defense (n=134)",
+        "No red zone coverage or pressure data for NYG defense"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "dime",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2026.zone.red_zone.pass_rate",
+            "DET.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "DET's red zone pass rate (51%) and high EPA/play (+0.15) show a high-effort, deep-passing offense in the red zone, requiring a two-deep zone to take away slants and fades."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "DET's red zone success rate (49%) is about league average, but their high EPA suggests a high-risk, high-reward approach that must be contained with man coverage and simulated pressure."
+        }
+      ],
+      "role": "DC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "dime",
+          "coverage_shell": "cover2",
+          "direction": null,
+          "front": "bear",
+          "play_family": null,
+          "pressure": "sim",
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "No 2026 data on DET's two-minute offense; only 2025 data available (n=29)",
+        "2025 data shows low success rate (38%) in two-minute scenarios, suggesting a high-risk, high-reward offense"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "dime",
+        "coverage_shell": "cover2",
+        "direction": null,
+        "front": "bear",
+        "play_family": null,
+        "pressure": "sim"
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DET.off.2025.score_time.trail_1_8-two_minute.pass_rate",
+            "DET.off.2025.score_time.trail_1_8-two_minute.success_rate"
+          ],
+          "text": "DET's two-minute pass rate (93%) and low success rate (38%) indicate a high-risk, high-reward offense that must be countered with a two-deep zone and simulated pressure to limit deep throws and exploit defensive gaps."
+        },
+        {
+          "stat_ids": [
+            "DET.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "DET's red zone EPA/play (+0.15) shows a high-effort, high-risk offense that must be contained with a two-deep zone and man coverage."
+        }
+      ],
+      "role": "DC"
+    }
+  }
+}

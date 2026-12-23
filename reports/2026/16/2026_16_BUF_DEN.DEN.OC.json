@@ -1,0 +1,671 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_16_BUF_DEN",
+  "season": 2026,
+  "week": 16,
+  "team": "DEN",
+  "opponent": "BUF",
+  "role": "OC",
+  "generated_at": "2026-12-23T11:04:56Z",
+  "stats_as_of": "2026-12-21",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_16_BUF_DEN",
+      "season": 2026,
+      "team": "DEN",
+      "opponent": "BUF",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "DEN.off.2026.overall.all.epa_per_play",
+        "label": "DEN offense: EPA/play, all plays",
+        "value": 0.0032,
+        "display": "0.00",
+        "unit": "epa",
+        "n": 836,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "DEN.off.2026.overall.all.success_rate",
+        "label": "DEN offense: success rate, all plays",
+        "value": 0.4151,
+        "display": "42%",
+        "unit": "rate",
+        "n": 836,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "DEN.off.2026.overall.all.pass_rate",
+        "label": "DEN offense: pass rate, all plays",
+        "value": 0.5981,
+        "display": "60%",
+        "unit": "rate",
+        "n": 836,
+        "low_sample": false,
+        "league_value": 0.5988,
+        "league_display": "60%"
+      },
+      {
+        "id": "DEN.off.2026.overall.all.proe",
+        "label": "DEN offense: pass rate over expected, all plays",
+        "value": 0.0044,
+        "display": "0%",
+        "unit": "rate",
+        "n": 836,
+        "low_sample": false,
+        "league_value": -0.0154,
+        "league_display": "-2%"
+      },
+      {
+        "id": "DEN.off.2026.overall.all.explosive_rate",
+        "label": "DEN offense: explosive-play rate, all plays",
+        "value": 0.0778,
+        "display": "8%",
+        "unit": "rate",
+        "n": 836,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d1-long.pass_rate",
+        "label": "DEN offense: pass rate, 1st & long",
+        "value": 0.4838,
+        "display": "48%",
+        "unit": "rate",
+        "n": 339,
+        "low_sample": false,
+        "league_value": 0.4928,
+        "league_display": "49%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d1-long.proe",
+        "label": "DEN offense: pass rate over expected, 1st & long",
+        "value": -0.0085,
+        "display": "-1%",
+        "unit": "rate",
+        "n": 339,
+        "low_sample": false,
+        "league_value": -0.0194,
+        "league_display": "-2%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d1-long.success_rate",
+        "label": "DEN offense: success rate, 1st & long",
+        "value": 0.3864,
+        "display": "39%",
+        "unit": "rate",
+        "n": 339,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "DEN offense: play-action rate, 1st & long",
+        "value": 0.3841,
+        "display": "38%",
+        "unit": "rate",
+        "n": 339,
+        "low_sample": false,
+        "league_value": 0.4038,
+        "league_display": "40%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d3-short.pass_rate",
+        "label": "DEN offense: pass rate, 3rd & short",
+        "value": 0.451,
+        "display": "45%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.4776,
+        "league_display": "48%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d3-short.success_rate",
+        "label": "DEN offense: success rate, 3rd & short",
+        "value": 0.5686,
+        "display": "57%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "DEN offense: run success rate, 3rd & short",
+        "value": 0.6786,
+        "display": "68%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "DEN offense: dropback success rate, 3rd & long",
+        "value": 0.2708,
+        "display": "27%",
+        "unit": "rate",
+        "n": 53,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d3-long.sack_rate",
+        "label": "DEN offense: sack rate, 3rd & long",
+        "value": 0.0208,
+        "display": "2%",
+        "unit": "rate",
+        "n": 53,
+        "low_sample": false,
+        "league_value": 0.104,
+        "league_display": "10%"
+      },
+      {
+        "id": "DEN.off.2026.down_dist.d3-long.screen_rate",
+        "label": "DEN offense: screen rate, 3rd & long",
+        "value": 0.1042,
+        "display": "10%",
+        "unit": "rate",
+        "n": 53,
+        "low_sample": false,
+        "league_value": 0.066,
+        "league_display": "7%"
+      },
+      {
+        "id": "DEN.off.2026.zone.red_zone.pass_rate",
+        "label": "DEN offense: pass rate, red zone",
+        "value": 0.5364,
+        "display": "54%",
+        "unit": "rate",
+        "n": 110,
+        "low_sample": false,
+        "league_value": 0.5251,
+        "league_display": "53%"
+      },
+      {
+        "id": "DEN.off.2026.zone.red_zone.success_rate",
+        "label": "DEN offense: success rate, red zone",
+        "value": 0.4909,
+        "display": "49%",
+        "unit": "rate",
+        "n": 110,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "DEN.off.2026.zone.red_zone.epa_per_play",
+        "label": "DEN offense: EPA/play, red zone",
+        "value": 0.1678,
+        "display": "+0.17",
+        "unit": "epa",
+        "n": 110,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "DEN.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "DEN offense: pass rate, trailing by one score, two-minute",
+        "value": 0.6522,
+        "display": "65%",
+        "unit": "rate",
+        "n": 23,
+        "low_sample": false,
+        "league_value": 0.8304,
+        "league_display": "83%"
+      },
+      {
+        "id": "DEN.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "DEN offense: success rate, trailing by one score, two-minute",
+        "value": 0.4783,
+        "display": "48%",
+        "unit": "rate",
+        "n": 23,
+        "low_sample": false,
+        "league_value": 0.4546,
+        "league_display": "45%"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.epa_per_play",
+        "label": "BUF defense: EPA/play, all plays",
+        "value": 0.0195,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 856,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.success_rate",
+        "label": "BUF defense: success rate, all plays",
+        "value": 0.4591,
+        "display": "46%",
+        "unit": "rate",
+        "n": 856,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.explosive_rate",
+        "label": "BUF defense: explosive-play rate, all plays",
+        "value": 0.0946,
+        "display": "9%",
+        "unit": "rate",
+        "n": 856,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.blitz_rate",
+        "label": "BUF defense: blitz rate, all plays",
+        "value": 0.3459,
+        "display": "35%",
+        "unit": "rate",
+        "n": 856,
+        "low_sample": false,
+        "league_value": 0.3126,
+        "league_display": "31%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.success_rate",
+        "label": "BUF defense: success rate, 1st & long",
+        "value": 0.4657,
+        "display": "47%",
+        "unit": "rate",
+        "n": 350,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "BUF defense: run success rate, 1st & long",
+        "value": 0.4276,
+        "display": "43%",
+        "unit": "rate",
+        "n": 350,
+        "low_sample": false,
+        "league_value": 0.38,
+        "league_display": "38%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "BUF defense: dropback success rate, 1st & long",
+        "value": 0.4949,
+        "display": "49%",
+        "unit": "rate",
+        "n": 350,
+        "low_sample": false,
+        "league_value": 0.5007,
+        "league_display": "50%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "BUF defense: explosive-play rate, 1st & long",
+        "value": 0.0914,
+        "display": "9%",
+        "unit": "rate",
+        "n": 350,
+        "low_sample": false,
+        "league_value": 0.0993,
+        "league_display": "10%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-short.success_rate",
+        "label": "BUF defense: success rate, 3rd & short",
+        "value": 0.5833,
+        "display": "58%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "BUF defense: run success rate, 3rd & short",
+        "value": 0.6818,
+        "display": "68%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "BUF defense: blitz rate, 3rd & short",
+        "value": 0.3077,
+        "display": "31%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.3935,
+        "league_display": "39%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "BUF defense: dropback success rate, 3rd & long",
+        "value": 0.3261,
+        "display": "33%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "BUF defense: blitz rate, 3rd & long",
+        "value": 0.3043,
+        "display": "30%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.4415,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.def.2026.zone.red_zone.success_rate",
+        "label": "BUF defense: success rate, red zone",
+        "value": 0.472,
+        "display": "47%",
+        "unit": "rate",
+        "n": 125,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "BUF.def.2026.zone.red_zone.epa_per_play",
+        "label": "BUF defense: EPA/play, red zone",
+        "value": 0.0628,
+        "display": "+0.06",
+        "unit": "epa",
+        "n": 125,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "BUF.def.2026.zone.red_zone.pass_success_rate",
+        "label": "BUF defense: dropback success rate, red zone",
+        "value": 0.4487,
+        "display": "45%",
+        "unit": "rate",
+        "n": 125,
+        "low_sample": false,
+        "league_value": 0.4286,
+        "league_display": "43%"
+      },
+      {
+        "id": "BUF.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "BUF defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.5283,
+        "display": "53%",
+        "unit": "rate",
+        "n": 58,
+        "low_sample": false,
+        "league_value": 0.4371,
+        "league_display": "44%"
+      }
+    ]
+  },
+  "headline": "Against a defense that blitzes often and allows high EPA in red zone, DEN must rely on quick passes and play-action to exploit coverage gaps and avoid deep shots.",
+  "keys": [
+    {
+      "detail": "DEN's pass rate is about league average, but success rate is well below league average on 1st & long, indicating poor conversion on first downs.",
+      "stat_ids": [
+        "DEN.off.2026.down_dist.d1-long.success_rate",
+        "DEN.off.2026.down_dist.d1-long.pass_rate",
+        "DEN.off.2026.down_dist.d1-long.proe"
+      ],
+      "title": "Poor 1st & Long Conversion"
+    },
+    {
+      "detail": "DEN's explosive-play rate is 8%, slightly below league average, and play-action is used at 38% on 1st & long, suggesting a need for more play-action to create space against a blitzing defense.",
+      "stat_ids": [
+        "DEN.off.2026.down_dist.d1-long.play_action_rate",
+        "DEN.off.2026.overall.all.explosive_rate",
+        "DEN.off.2026.down_dist.d1-long.proe"
+      ],
+      "title": "Low Explosive Play Rate"
+    },
+    {
+      "detail": "In red zone, DEN's pass rate is slightly above league average, and EPA per play is well above league average, indicating a favorable environment for quick, high-impact passes.",
+      "stat_ids": [
+        "DEN.off.2026.zone.red_zone.pass_rate",
+        "DEN.off.2026.zone.red_zone.epa_per_play",
+        "DEN.off.2026.zone.red_zone.success_rate"
+      ],
+      "title": "Red Zone Advantage"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "early_down"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DEN.off.2026.down_dist.d1-long.play_action_rate",
+            "BUF.def.2026.down_dist.d1-long.success_rate",
+            "BUF.def.2026.down_dist.d1-long.pass_success_rate"
+          ],
+          "text": "DEN's play-action rate on 1st & long is below league average, and BUF's defense allows high success on 1st & long, suggesting play-action can exploit coverage gaps."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.overall.all.blitz_rate",
+            "DEN.off.2026.down_dist.d1-long.proe"
+          ],
+          "text": "BUF's blitz rate is above league average, and DEN's pass rate over expected is negative, indicating play-action may be more effective than dropbacks."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "third_short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DEN.off.2026.down_dist.d3-short.run_success_rate",
+            "BUF.def.2026.down_dist.d3-short.run_success_rate",
+            "DEN.off.2026.down_dist.d3-short.success_rate"
+          ],
+          "text": "DEN's run success rate on 3rd & short is above league average, and BUF's run success rate is also above league average, indicating runs are effective in this context."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "BUF's blitz rate on 3rd & short is below league average, suggesting fewer defensive pressures on runs."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "third_long"
+        }
+      ],
+      "caveats": [],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DEN.off.2026.down_dist.d3-long.screen_rate",
+            "DEN.off.2026.down_dist.d3-long.pass_success_rate",
+            "BUF.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "DEN's screen rate on 3rd & long is 10%, above league average, and BUF's blitz rate on 3rd & long is below league average, suggesting screens can create space."
+        },
+        {
+          "stat_ids": [
+            "DEN.off.2026.down_dist.d3-long.sack_rate",
+            "BUF.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "DEN's sack rate is low, and BUF's pass success rate on 3rd & long is league average, indicating screens may be a safer option than deep passes."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Quick slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DEN.off.2026.zone.red_zone.pass_rate",
+            "DEN.off.2026.zone.red_zone.success_rate",
+            "DEN.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "DEN's red zone pass rate is above league average and EPA per play is well above league average, indicating a favorable environment for quick, high-impact passes."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.zone.red_zone.pass_success_rate",
+            "BUF.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "BUF's red zone pass success rate is slightly below league average, suggesting quick passes may be more effective than deep shots."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick slant",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick slant",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "DEN.off.2026.zone.red_zone.pass_rate",
+            "DEN.off.2026.zone.red_zone.success_rate",
+            "BUF.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "DEN's red zone pass rate is above league average, and BUF's pass success rate in two-minute scenarios is above league average, indicating quick passes are effective."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.zone.red_zone.epa_per_play",
+            "DEN.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "Both teams have high EPA in red zone, suggesting a high-impact pass environment."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

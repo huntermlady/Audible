@@ -1,0 +1,665 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_16_ARI_NO",
+  "season": 2026,
+  "week": 16,
+  "team": "ARI",
+  "opponent": "NO",
+  "role": "OC",
+  "generated_at": "2026-12-23T11:04:56Z",
+  "stats_as_of": "2026-12-21",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_16_ARI_NO",
+      "season": 2026,
+      "team": "ARI",
+      "opponent": "NO",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "ARI.off.2026.overall.all.epa_per_play",
+        "label": "ARI offense: EPA/play, all plays",
+        "value": -0.0606,
+        "display": "-0.06",
+        "unit": "epa",
+        "n": 883,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "ARI.off.2026.overall.all.success_rate",
+        "label": "ARI offense: success rate, all plays",
+        "value": 0.4417,
+        "display": "44%",
+        "unit": "rate",
+        "n": 883,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "ARI.off.2026.overall.all.pass_rate",
+        "label": "ARI offense: pass rate, all plays",
+        "value": 0.6195,
+        "display": "62%",
+        "unit": "rate",
+        "n": 883,
+        "low_sample": false,
+        "league_value": 0.5988,
+        "league_display": "60%"
+      },
+      {
+        "id": "ARI.off.2026.overall.all.proe",
+        "label": "ARI offense: pass rate over expected, all plays",
+        "value": -0.0323,
+        "display": "-3%",
+        "unit": "rate",
+        "n": 883,
+        "low_sample": false,
+        "league_value": -0.0154,
+        "league_display": "-2%"
+      },
+      {
+        "id": "ARI.off.2026.overall.all.explosive_rate",
+        "label": "ARI offense: explosive-play rate, all plays",
+        "value": 0.0623,
+        "display": "6%",
+        "unit": "rate",
+        "n": 883,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d1-long.pass_rate",
+        "label": "ARI offense: pass rate, 1st & long",
+        "value": 0.5179,
+        "display": "52%",
+        "unit": "rate",
+        "n": 336,
+        "low_sample": false,
+        "league_value": 0.4928,
+        "league_display": "49%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d1-long.proe",
+        "label": "ARI offense: pass rate over expected, 1st & long",
+        "value": -0.0507,
+        "display": "-5%",
+        "unit": "rate",
+        "n": 336,
+        "low_sample": false,
+        "league_value": -0.0194,
+        "league_display": "-2%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d1-long.success_rate",
+        "label": "ARI offense: success rate, 1st & long",
+        "value": 0.4911,
+        "display": "49%",
+        "unit": "rate",
+        "n": 336,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "ARI offense: play-action rate, 1st & long",
+        "value": 0.3103,
+        "display": "31%",
+        "unit": "rate",
+        "n": 336,
+        "low_sample": false,
+        "league_value": 0.4038,
+        "league_display": "40%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d3-short.pass_rate",
+        "label": "ARI offense: pass rate, 3rd & short",
+        "value": 0.5634,
+        "display": "56%",
+        "unit": "rate",
+        "n": 71,
+        "low_sample": false,
+        "league_value": 0.4776,
+        "league_display": "48%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d3-short.success_rate",
+        "label": "ARI offense: success rate, 3rd & short",
+        "value": 0.5634,
+        "display": "56%",
+        "unit": "rate",
+        "n": 71,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "ARI offense: run success rate, 3rd & short",
+        "value": 0.8065,
+        "display": "81%",
+        "unit": "rate",
+        "n": 71,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "ARI offense: dropback success rate, 3rd & long",
+        "value": 0.2955,
+        "display": "30%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d3-long.sack_rate",
+        "label": "ARI offense: sack rate, 3rd & long",
+        "value": 0.0682,
+        "display": "7%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.104,
+        "league_display": "10%"
+      },
+      {
+        "id": "ARI.off.2026.down_dist.d3-long.screen_rate",
+        "label": "ARI offense: screen rate, 3rd & long",
+        "value": 0.0455,
+        "display": "5%",
+        "unit": "rate",
+        "n": 45,
+        "low_sample": false,
+        "league_value": 0.066,
+        "league_display": "7%"
+      },
+      {
+        "id": "ARI.off.2026.zone.red_zone.pass_rate",
+        "label": "ARI offense: pass rate, red zone",
+        "value": 0.6093,
+        "display": "61%",
+        "unit": "rate",
+        "n": 151,
+        "low_sample": false,
+        "league_value": 0.5251,
+        "league_display": "53%"
+      },
+      {
+        "id": "ARI.off.2026.zone.red_zone.success_rate",
+        "label": "ARI offense: success rate, red zone",
+        "value": 0.3841,
+        "display": "38%",
+        "unit": "rate",
+        "n": 151,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "ARI.off.2026.zone.red_zone.epa_per_play",
+        "label": "ARI offense: EPA/play, red zone",
+        "value": -0.1159,
+        "display": "-0.12",
+        "unit": "epa",
+        "n": 151,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "ARI.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "ARI offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8108,
+        "display": "81%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.8304,
+        "league_display": "83%"
+      },
+      {
+        "id": "ARI.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "ARI offense: success rate, trailing by one score, two-minute",
+        "value": 0.4324,
+        "display": "43%",
+        "unit": "rate",
+        "n": 37,
+        "low_sample": false,
+        "league_value": 0.4546,
+        "league_display": "45%"
+      },
+      {
+        "id": "NO.def.2026.overall.all.epa_per_play",
+        "label": "NO defense: EPA/play, all plays",
+        "value": 0.0467,
+        "display": "+0.05",
+        "unit": "epa",
+        "n": 870,
+        "low_sample": false,
+        "league_value": 0.0133,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "NO.def.2026.overall.all.success_rate",
+        "label": "NO defense: success rate, all plays",
+        "value": 0.4575,
+        "display": "46%",
+        "unit": "rate",
+        "n": 870,
+        "low_sample": false,
+        "league_value": 0.4419,
+        "league_display": "44%"
+      },
+      {
+        "id": "NO.def.2026.overall.all.explosive_rate",
+        "label": "NO defense: explosive-play rate, all plays",
+        "value": 0.0966,
+        "display": "10%",
+        "unit": "rate",
+        "n": 870,
+        "low_sample": false,
+        "league_value": 0.0872,
+        "league_display": "9%"
+      },
+      {
+        "id": "NO.def.2026.overall.all.blitz_rate",
+        "label": "NO defense: blitz rate, all plays",
+        "value": 0.3497,
+        "display": "35%",
+        "unit": "rate",
+        "n": 870,
+        "low_sample": false,
+        "league_value": 0.3126,
+        "league_display": "31%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d1-long.success_rate",
+        "label": "NO defense: success rate, 1st & long",
+        "value": 0.4524,
+        "display": "45%",
+        "unit": "rate",
+        "n": 347,
+        "low_sample": false,
+        "league_value": 0.4395,
+        "league_display": "44%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "NO defense: run success rate, 1st & long",
+        "value": 0.3859,
+        "display": "39%",
+        "unit": "rate",
+        "n": 347,
+        "low_sample": false,
+        "league_value": 0.38,
+        "league_display": "38%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "NO defense: dropback success rate, 1st & long",
+        "value": 0.5276,
+        "display": "53%",
+        "unit": "rate",
+        "n": 347,
+        "low_sample": false,
+        "league_value": 0.5007,
+        "league_display": "50%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "NO defense: explosive-play rate, 1st & long",
+        "value": 0.1066,
+        "display": "11%",
+        "unit": "rate",
+        "n": 347,
+        "low_sample": false,
+        "league_value": 0.0993,
+        "league_display": "10%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d3-short.success_rate",
+        "label": "NO defense: success rate, 3rd & short",
+        "value": 0.6379,
+        "display": "64%",
+        "unit": "rate",
+        "n": 58,
+        "low_sample": false,
+        "league_value": 0.606,
+        "league_display": "61%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "NO defense: run success rate, 3rd & short",
+        "value": 0.7059,
+        "display": "71%",
+        "unit": "rate",
+        "n": 58,
+        "low_sample": false,
+        "league_value": 0.6635,
+        "league_display": "66%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "NO defense: blitz rate, 3rd & short",
+        "value": 0.5417,
+        "display": "54%",
+        "unit": "rate",
+        "n": 58,
+        "low_sample": false,
+        "league_value": 0.3935,
+        "league_display": "39%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "NO defense: dropback success rate, 3rd & long",
+        "value": 0.3333,
+        "display": "33%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.3267,
+        "league_display": "33%"
+      },
+      {
+        "id": "NO.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "NO defense: blitz rate, 3rd & long",
+        "value": 0.5556,
+        "display": "56%",
+        "unit": "rate",
+        "n": 47,
+        "low_sample": false,
+        "league_value": 0.4415,
+        "league_display": "44%"
+      },
+      {
+        "id": "NO.def.2026.zone.red_zone.success_rate",
+        "label": "NO defense: success rate, red zone",
+        "value": 0.4471,
+        "display": "45%",
+        "unit": "rate",
+        "n": 170,
+        "low_sample": false,
+        "league_value": 0.4499,
+        "league_display": "45%"
+      },
+      {
+        "id": "NO.def.2026.zone.red_zone.epa_per_play",
+        "label": "NO defense: EPA/play, red zone",
+        "value": -0.0709,
+        "display": "-0.07",
+        "unit": "epa",
+        "n": 170,
+        "low_sample": false,
+        "league_value": 0.0536,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "NO.def.2026.zone.red_zone.pass_success_rate",
+        "label": "NO defense: dropback success rate, red zone",
+        "value": 0.3735,
+        "display": "37%",
+        "unit": "rate",
+        "n": 170,
+        "low_sample": false,
+        "league_value": 0.4286,
+        "league_display": "43%"
+      },
+      {
+        "id": "NO.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "NO defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.5263,
+        "display": "53%",
+        "unit": "rate",
+        "n": 22,
+        "low_sample": false,
+        "league_value": 0.4371,
+        "league_display": "44%"
+      }
+    ]
+  },
+  "headline": "Prioritize play-action and quick passes in third and long situations due to NO's high blitz rate and poor pass success in 3rd & long.",
+  "keys": [
+    {
+      "detail": "ARI's pass rate in 1st & long is well above league average, and their play-action rate is below league average, indicating a need to increase play-action usage to exploit NO's high blitz rate.",
+      "stat_ids": [
+        "ARI.off.2026.down_dist.d1-long.pass_rate",
+        "ARI.off.2026.down_dist.d1-long.play_action_rate",
+        "NO.def.2026.down_dist.d1-long.explosive_rate"
+      ],
+      "title": "Exploit NO's high blitz rate with play-action"
+    },
+    {
+      "detail": "ARI's explosive-play rate is below league average, and their pass rate over expected is negative, suggesting a need to rely on efficient, low-risk plays rather than high-risk deep shots.",
+      "stat_ids": [
+        "ARI.off.2026.overall.all.explosive_rate",
+        "ARI.off.2026.overall.all.proe"
+      ],
+      "title": "Avoid deep shots; favor efficient, low-risk passing"
+    },
+    {
+      "detail": "In red zone, ARI's pass rate is above league average, but success rate is below league average, indicating a need to use quick, short passes to avoid pressure and improve conversion chances.",
+      "stat_ids": [
+        "ARI.off.2026.zone.red_zone.pass_rate",
+        "ARI.off.2026.zone.red_zone.success_rate",
+        "NO.def.2026.zone.red_zone.pass_success_rate"
+      ],
+      "title": "Use quick red zone passes to avoid pressure"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "early_down"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=71 for d3-short run success rate; confidence reduced"
+      ],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ARI.off.2026.down_dist.d3-short.run_success_rate",
+            "NO.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "NO's blitz rate in 3rd & short is well above league average, making play-action a safer option to avoid pressure."
+        },
+        {
+          "stat_ids": [
+            "ARI.off.2026.overall.all.pass_rate",
+            "ARI.off.2026.overall.all.proe"
+          ],
+          "text": "ARI's pass rate is above league average, but pass rate over expected is negative, indicating inefficiency in passing; play-action may improve efficiency."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "third_short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ARI.off.2026.down_dist.d3-short.run_success_rate",
+            "NO.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "ARI's run success rate in 3rd & short is well above league average, and NO's run success rate is above league average, indicating a strong run game in this situation."
+        },
+        {
+          "stat_ids": [
+            "NO.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "NO's blitz rate in 3rd & short is above league average, making a run a safer option than a pass."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "third_long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: n=45 for d3-long screen rate; confidence reduced"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ARI.off.2026.down_dist.d3-long.screen_rate",
+            "NO.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "NO's blitz rate in 3rd & long is above league average, and ARI's screen rate is below league average, indicating a need to use screens to create space."
+        },
+        {
+          "stat_ids": [
+            "NO.def.2026.down_dist.d3-long.pass_success_rate"
+          ],
+          "text": "NO's dropback success rate in 3rd & long is league average, suggesting a lack of defensive consistency."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "ARI.off.2026.zone.red_zone.pass_rate",
+            "ARI.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "ARI's red zone pass rate is above league average, but success rate is below league average, indicating a need for shorter, quicker routes."
+        },
+        {
+          "stat_ids": [
+            "NO.def.2026.zone.red_zone.pass_success_rate"
+          ],
+          "text": "NO's red zone pass success rate is below league average, suggesting a vulnerability to quick, short passes."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "NO.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "NO's pass success rate in two-minute situations is above league average, suggesting a vulnerability to quick, short passes."
+        },
+        {
+          "stat_ids": [
+            "ARI.off.2026.overall.all.pass_rate"
+          ],
+          "text": "ARI's overall pass rate is above league average, supporting the use of quick passes in high-pressure situations."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}
