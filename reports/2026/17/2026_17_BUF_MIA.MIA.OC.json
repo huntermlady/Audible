@@ -1,0 +1,665 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_17_BUF_MIA",
+  "season": 2026,
+  "week": 17,
+  "team": "MIA",
+  "opponent": "BUF",
+  "role": "OC",
+  "generated_at": "2026-12-30T11:28:20Z",
+  "stats_as_of": "2026-12-28",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_17_BUF_MIA",
+      "season": 2026,
+      "team": "MIA",
+      "opponent": "BUF",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "MIA.off.2026.overall.all.epa_per_play",
+        "label": "MIA offense: EPA/play, all plays",
+        "value": -0.0949,
+        "display": "-0.09",
+        "unit": "epa",
+        "n": 848,
+        "low_sample": false,
+        "league_value": 0.009,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "MIA.off.2026.overall.all.success_rate",
+        "label": "MIA offense: success rate, all plays",
+        "value": 0.3632,
+        "display": "36%",
+        "unit": "rate",
+        "n": 848,
+        "low_sample": false,
+        "league_value": 0.4412,
+        "league_display": "44%"
+      },
+      {
+        "id": "MIA.off.2026.overall.all.pass_rate",
+        "label": "MIA offense: pass rate, all plays",
+        "value": 0.5979,
+        "display": "60%",
+        "unit": "rate",
+        "n": 848,
+        "low_sample": false,
+        "league_value": 0.5976,
+        "league_display": "60%"
+      },
+      {
+        "id": "MIA.off.2026.overall.all.proe",
+        "label": "MIA offense: pass rate over expected, all plays",
+        "value": -0.092,
+        "display": "-9%",
+        "unit": "rate",
+        "n": 848,
+        "low_sample": false,
+        "league_value": -0.0165,
+        "league_display": "-2%"
+      },
+      {
+        "id": "MIA.off.2026.overall.all.explosive_rate",
+        "label": "MIA offense: explosive-play rate, all plays",
+        "value": 0.0861,
+        "display": "9%",
+        "unit": "rate",
+        "n": 848,
+        "low_sample": false,
+        "league_value": 0.0868,
+        "league_display": "9%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d1-long.pass_rate",
+        "label": "MIA offense: pass rate, 1st & long",
+        "value": 0.4984,
+        "display": "50%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": 0.4899,
+        "league_display": "49%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d1-long.proe",
+        "label": "MIA offense: pass rate over expected, 1st & long",
+        "value": -0.0753,
+        "display": "-8%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": -0.0223,
+        "league_display": "-2%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d1-long.success_rate",
+        "label": "MIA offense: success rate, 1st & long",
+        "value": 0.3448,
+        "display": "34%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": 0.4388,
+        "league_display": "44%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "MIA offense: play-action rate, 1st & long",
+        "value": 0.3711,
+        "display": "37%",
+        "unit": "rate",
+        "n": 319,
+        "low_sample": false,
+        "league_value": 0.4046,
+        "league_display": "40%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d3-short.pass_rate",
+        "label": "MIA offense: pass rate, 3rd & short",
+        "value": 0.4359,
+        "display": "44%",
+        "unit": "rate",
+        "n": 39,
+        "low_sample": false,
+        "league_value": 0.4799,
+        "league_display": "48%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d3-short.success_rate",
+        "label": "MIA offense: success rate, 3rd & short",
+        "value": 0.6154,
+        "display": "62%",
+        "unit": "rate",
+        "n": 39,
+        "low_sample": false,
+        "league_value": 0.6039,
+        "league_display": "60%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "MIA offense: run success rate, 3rd & short",
+        "value": 0.6364,
+        "display": "64%",
+        "unit": "rate",
+        "n": 39,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "MIA offense: dropback success rate, 3rd & long",
+        "value": 0.2414,
+        "display": "24%",
+        "unit": "rate",
+        "n": 66,
+        "low_sample": false,
+        "league_value": 0.3269,
+        "league_display": "33%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d3-long.sack_rate",
+        "label": "MIA offense: sack rate, 3rd & long",
+        "value": 0.1207,
+        "display": "12%",
+        "unit": "rate",
+        "n": 66,
+        "low_sample": false,
+        "league_value": 0.1051,
+        "league_display": "11%"
+      },
+      {
+        "id": "MIA.off.2026.down_dist.d3-long.screen_rate",
+        "label": "MIA offense: screen rate, 3rd & long",
+        "value": 0.0172,
+        "display": "2%",
+        "unit": "rate",
+        "n": 66,
+        "low_sample": false,
+        "league_value": 0.0701,
+        "league_display": "7%"
+      },
+      {
+        "id": "MIA.off.2026.zone.red_zone.pass_rate",
+        "label": "MIA offense: pass rate, red zone",
+        "value": 0.449,
+        "display": "45%",
+        "unit": "rate",
+        "n": 98,
+        "low_sample": false,
+        "league_value": 0.5246,
+        "league_display": "52%"
+      },
+      {
+        "id": "MIA.off.2026.zone.red_zone.success_rate",
+        "label": "MIA offense: success rate, red zone",
+        "value": 0.3673,
+        "display": "37%",
+        "unit": "rate",
+        "n": 98,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "MIA.off.2026.zone.red_zone.epa_per_play",
+        "label": "MIA offense: EPA/play, red zone",
+        "value": -0.028,
+        "display": "-0.03",
+        "unit": "epa",
+        "n": 98,
+        "low_sample": false,
+        "league_value": 0.0516,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "MIA.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "MIA offense: pass rate, trailing by one score, two-minute",
+        "value": 0.7647,
+        "display": "76%",
+        "unit": "rate",
+        "n": 34,
+        "low_sample": false,
+        "league_value": 0.8357,
+        "league_display": "84%"
+      },
+      {
+        "id": "MIA.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "MIA offense: success rate, trailing by one score, two-minute",
+        "value": 0.3235,
+        "display": "32%",
+        "unit": "rate",
+        "n": 34,
+        "low_sample": false,
+        "league_value": 0.4594,
+        "league_display": "46%"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.epa_per_play",
+        "label": "BUF defense: EPA/play, all plays",
+        "value": 0.019,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 922,
+        "low_sample": false,
+        "league_value": 0.009,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.success_rate",
+        "label": "BUF defense: success rate, all plays",
+        "value": 0.4555,
+        "display": "46%",
+        "unit": "rate",
+        "n": 922,
+        "low_sample": false,
+        "league_value": 0.4412,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.explosive_rate",
+        "label": "BUF defense: explosive-play rate, all plays",
+        "value": 0.0954,
+        "display": "10%",
+        "unit": "rate",
+        "n": 922,
+        "low_sample": false,
+        "league_value": 0.0868,
+        "league_display": "9%"
+      },
+      {
+        "id": "BUF.def.2026.overall.all.blitz_rate",
+        "label": "BUF defense: blitz rate, all plays",
+        "value": 0.3344,
+        "display": "33%",
+        "unit": "rate",
+        "n": 922,
+        "low_sample": false,
+        "league_value": 0.3133,
+        "league_display": "31%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.success_rate",
+        "label": "BUF defense: success rate, 1st & long",
+        "value": 0.4548,
+        "display": "45%",
+        "unit": "rate",
+        "n": 376,
+        "low_sample": false,
+        "league_value": 0.4388,
+        "league_display": "44%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "BUF defense: run success rate, 1st & long",
+        "value": 0.4099,
+        "display": "41%",
+        "unit": "rate",
+        "n": 376,
+        "low_sample": false,
+        "league_value": 0.3804,
+        "league_display": "38%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "BUF defense: dropback success rate, 1st & long",
+        "value": 0.4884,
+        "display": "49%",
+        "unit": "rate",
+        "n": 376,
+        "low_sample": false,
+        "league_value": 0.4997,
+        "league_display": "50%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "BUF defense: explosive-play rate, 1st & long",
+        "value": 0.0931,
+        "display": "9%",
+        "unit": "rate",
+        "n": 376,
+        "low_sample": false,
+        "league_value": 0.0986,
+        "league_display": "10%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-short.success_rate",
+        "label": "BUF defense: success rate, 3rd & short",
+        "value": 0.5849,
+        "display": "58%",
+        "unit": "rate",
+        "n": 53,
+        "low_sample": false,
+        "league_value": 0.6039,
+        "league_display": "60%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "BUF defense: run success rate, 3rd & short",
+        "value": 0.64,
+        "display": "64%",
+        "unit": "rate",
+        "n": 53,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "BUF defense: blitz rate, 3rd & short",
+        "value": 0.2857,
+        "display": "29%",
+        "unit": "rate",
+        "n": 53,
+        "low_sample": false,
+        "league_value": 0.3892,
+        "league_display": "39%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "BUF defense: dropback success rate, 3rd & long",
+        "value": 0.3469,
+        "display": "35%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.3269,
+        "league_display": "33%"
+      },
+      {
+        "id": "BUF.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "BUF defense: blitz rate, 3rd & long",
+        "value": 0.3061,
+        "display": "31%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.4491,
+        "league_display": "45%"
+      },
+      {
+        "id": "BUF.def.2026.zone.red_zone.success_rate",
+        "label": "BUF defense: success rate, red zone",
+        "value": 0.4444,
+        "display": "44%",
+        "unit": "rate",
+        "n": 135,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "BUF.def.2026.zone.red_zone.epa_per_play",
+        "label": "BUF defense: EPA/play, red zone",
+        "value": 0.0156,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 135,
+        "low_sample": false,
+        "league_value": 0.0516,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "BUF.def.2026.zone.red_zone.pass_success_rate",
+        "label": "BUF defense: dropback success rate, red zone",
+        "value": 0.4186,
+        "display": "42%",
+        "unit": "rate",
+        "n": 135,
+        "low_sample": false,
+        "league_value": 0.4288,
+        "league_display": "43%"
+      },
+      {
+        "id": "BUF.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "BUF defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.5246,
+        "display": "52%",
+        "unit": "rate",
+        "n": 67,
+        "low_sample": false,
+        "league_value": 0.4449,
+        "league_display": "44%"
+      }
+    ]
+  },
+  "headline": "MIA must rely on quick passes and play-action to exploit BUF's high blitz rate and poor red zone success, especially in third and long situations.",
+  "keys": [
+    {
+      "detail": "MIA's pass rate over expected is 9% below league average, indicating inefficiency in passing execution.",
+      "stat_ids": [
+        "MIA.off.2026.overall.all.proe"
+      ],
+      "title": "Passing Inefficiency"
+    },
+    {
+      "detail": "MIA's success rate on 3rd & long is 24%, significantly below league average, and screen rate is only 2%, showing a lack of deep or quick options.",
+      "stat_ids": [
+        "MIA.off.2026.down_dist.d3-long.pass_success_rate",
+        "MIA.off.2026.down_dist.d3-long.screen_rate"
+      ],
+      "title": "Poor 3rd & Long Conversion"
+    },
+    {
+      "detail": "BUF's blitz rate is 33%, well above league average, and their red zone success rate is 44%, slightly below league average, indicating a vulnerable defense in key zones.",
+      "stat_ids": [
+        "BUF.def.2026.overall.all.blitz_rate",
+        "BUF.def.2026.zone.red_zone.success_rate"
+      ],
+      "title": "BUF's High Blitz and Red Zone Vulnerability"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "1st & 10"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: only 848 plays in overall data; no specific early-down data available"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Play-action",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "MIA.off.2026.overall.all.pass_rate",
+            "MIA.off.2026.overall.all.proe"
+          ],
+          "text": "MIA's pass rate is about league average, but pass rate over expected is 9% below league average, suggesting inefficiency; play-action may help offset this."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.overall.all.blitz_rate"
+          ],
+          "text": "BUF's blitz rate is well above league average, making play-action a high-probability option to create mismatches."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "3rd & short"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: only 39 plays in 3rd & short data; limited data for decision"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "MIA.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "MIA's run success rate on 3rd & short is 64%, about league average, suggesting runs are effective in this situation."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.down_dist.d3-short.blitz_rate"
+          ],
+          "text": "BUF's blitz rate on 3rd & short is 29%, below league average, indicating less pressure on runs."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "3rd & long"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: only 66 plays in 3rd & long data; screen rate is only 2%, indicating minimal use of this option"
+      ],
+      "confidence": "low",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "MIA.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "MIA's screen rate on 3rd & long is only 2%, the worst in this sheet, indicating a lack of use of this option."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "BUF's 3rd & long blitz rate is 31%, below league average, suggesting less pressure on dropbacks, making screen a viable option."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: only 98 plays in red zone data; limited insight into red zone performance"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "MIA.off.2026.zone.red_zone.pass_rate",
+            "MIA.off.2026.zone.red_zone.success_rate"
+          ],
+          "text": "MIA's red zone pass rate is 45% (below league 52%), and success rate is 37% (below league 45%), indicating poor red zone efficiency."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.zone.red_zone.success_rate"
+          ],
+          "text": "BUF's red zone success rate is 44%, slightly below league average, suggesting a vulnerability in coverage."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [
+        "LOW SAMPLE: only 67 plays in two-minute data; limited insight into defensive response"
+      ],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "MIA.off.2026.overall.all.pass_rate"
+          ],
+          "text": "MIA's overall pass rate is about league average, supporting use of quick passes in high-pressure situations."
+        },
+        {
+          "stat_ids": [
+            "BUF.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "BUF's two-minute pass success rate is 52%, above league average, suggesting they are less effective in this scenario."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "report_version": "1.0.0",
+  "game_id": "2026_17_DET_CHI",
+  "season": 2026,
+  "week": 17,
+  "team": "CHI",
+  "opponent": "DET",
+  "role": "OC",
+  "generated_at": "2026-12-30T11:28:20Z",
+  "stats_as_of": "2026-12-28",
+  "provider": "ollama",
+  "model": "qwen3:4b-instruct",
+  "validation_status": "passed",
+  "fact_sheet": {
+    "fact_sheet_version": "1.1.0",
+    "context": {
+      "kind": "matchup",
+      "game_id": "2026_17_DET_CHI",
+      "season": 2026,
+      "team": "CHI",
+      "opponent": "DET",
+      "role": "OC"
+    },
+    "derived": null,
+    "facts": [
+      {
+        "id": "CHI.off.2026.overall.all.epa_per_play",
+        "label": "CHI offense: EPA/play, all plays",
+        "value": 0.0477,
+        "display": "+0.05",
+        "unit": "epa",
+        "n": 996,
+        "low_sample": false,
+        "league_value": 0.009,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "CHI.off.2026.overall.all.success_rate",
+        "label": "CHI offense: success rate, all plays",
+        "value": 0.4548,
+        "display": "45%",
+        "unit": "rate",
+        "n": 996,
+        "low_sample": false,
+        "league_value": 0.4412,
+        "league_display": "44%"
+      },
+      {
+        "id": "CHI.off.2026.overall.all.pass_rate",
+        "label": "CHI offense: pass rate, all plays",
+        "value": 0.5723,
+        "display": "57%",
+        "unit": "rate",
+        "n": 996,
+        "low_sample": false,
+        "league_value": 0.5976,
+        "league_display": "60%"
+      },
+      {
+        "id": "CHI.off.2026.overall.all.proe",
+        "label": "CHI offense: pass rate over expected, all plays",
+        "value": -0.0031,
+        "display": "0%",
+        "unit": "rate",
+        "n": 996,
+        "low_sample": false,
+        "league_value": -0.0165,
+        "league_display": "-2%"
+      },
+      {
+        "id": "CHI.off.2026.overall.all.explosive_rate",
+        "label": "CHI offense: explosive-play rate, all plays",
+        "value": 0.0904,
+        "display": "9%",
+        "unit": "rate",
+        "n": 996,
+        "low_sample": false,
+        "league_value": 0.0868,
+        "league_display": "9%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d1-long.pass_rate",
+        "label": "CHI offense: pass rate, 1st & long",
+        "value": 0.5128,
+        "display": "51%",
+        "unit": "rate",
+        "n": 390,
+        "low_sample": false,
+        "league_value": 0.4899,
+        "league_display": "49%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d1-long.proe",
+        "label": "CHI offense: pass rate over expected, 1st & long",
+        "value": 0.0402,
+        "display": "4%",
+        "unit": "rate",
+        "n": 390,
+        "low_sample": false,
+        "league_value": -0.0223,
+        "league_display": "-2%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d1-long.success_rate",
+        "label": "CHI offense: success rate, 1st & long",
+        "value": 0.4231,
+        "display": "42%",
+        "unit": "rate",
+        "n": 390,
+        "low_sample": false,
+        "league_value": 0.4388,
+        "league_display": "44%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d1-long.play_action_rate",
+        "label": "CHI offense: play-action rate, 1st & long",
+        "value": 0.535,
+        "display": "54%",
+        "unit": "rate",
+        "n": 390,
+        "low_sample": false,
+        "league_value": 0.4046,
+        "league_display": "40%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d3-short.pass_rate",
+        "label": "CHI offense: pass rate, 3rd & short",
+        "value": 0.4394,
+        "display": "44%",
+        "unit": "rate",
+        "n": 66,
+        "low_sample": false,
+        "league_value": 0.4799,
+        "league_display": "48%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d3-short.success_rate",
+        "label": "CHI offense: success rate, 3rd & short",
+        "value": 0.5909,
+        "display": "59%",
+        "unit": "rate",
+        "n": 66,
+        "low_sample": false,
+        "league_value": 0.6039,
+        "league_display": "60%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d3-short.run_success_rate",
+        "label": "CHI offense: run success rate, 3rd & short",
+        "value": 0.6486,
+        "display": "65%",
+        "unit": "rate",
+        "n": 66,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d3-long.pass_success_rate",
+        "label": "CHI offense: dropback success rate, 3rd & long",
+        "value": 0.2609,
+        "display": "26%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.3269,
+        "league_display": "33%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d3-long.sack_rate",
+        "label": "CHI offense: sack rate, 3rd & long",
+        "value": 0.1087,
+        "display": "11%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.1051,
+        "league_display": "11%"
+      },
+      {
+        "id": "CHI.off.2026.down_dist.d3-long.screen_rate",
+        "label": "CHI offense: screen rate, 3rd & long",
+        "value": 0.087,
+        "display": "9%",
+        "unit": "rate",
+        "n": 48,
+        "low_sample": false,
+        "league_value": 0.0701,
+        "league_display": "7%"
+      },
+      {
+        "id": "CHI.off.2026.zone.red_zone.pass_rate",
+        "label": "CHI offense: pass rate, red zone",
+        "value": 0.4407,
+        "display": "44%",
+        "unit": "rate",
+        "n": 177,
+        "low_sample": false,
+        "league_value": 0.5246,
+        "league_display": "52%"
+      },
+      {
+        "id": "CHI.off.2026.zone.red_zone.success_rate",
+        "label": "CHI offense: success rate, red zone",
+        "value": 0.5028,
+        "display": "50%",
+        "unit": "rate",
+        "n": 177,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "CHI.off.2026.zone.red_zone.epa_per_play",
+        "label": "CHI offense: EPA/play, red zone",
+        "value": 0.1138,
+        "display": "+0.11",
+        "unit": "epa",
+        "n": 177,
+        "low_sample": false,
+        "league_value": 0.0516,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "CHI.off.2026.score_time.trail_1_8-two_minute.pass_rate",
+        "label": "CHI offense: pass rate, trailing by one score, two-minute",
+        "value": 0.8519,
+        "display": "85%",
+        "unit": "rate",
+        "n": 27,
+        "low_sample": false,
+        "league_value": 0.8357,
+        "league_display": "84%"
+      },
+      {
+        "id": "CHI.off.2026.score_time.trail_1_8-two_minute.success_rate",
+        "label": "CHI offense: success rate, trailing by one score, two-minute",
+        "value": 0.4444,
+        "display": "44%",
+        "unit": "rate",
+        "n": 27,
+        "low_sample": false,
+        "league_value": 0.4594,
+        "league_display": "46%"
+      },
+      {
+        "id": "DET.def.2026.overall.all.epa_per_play",
+        "label": "DET defense: EPA/play, all plays",
+        "value": 0.0221,
+        "display": "+0.02",
+        "unit": "epa",
+        "n": 957,
+        "low_sample": false,
+        "league_value": 0.009,
+        "league_display": "+0.01"
+      },
+      {
+        "id": "DET.def.2026.overall.all.success_rate",
+        "label": "DET defense: success rate, all plays",
+        "value": 0.4587,
+        "display": "46%",
+        "unit": "rate",
+        "n": 957,
+        "low_sample": false,
+        "league_value": 0.4412,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.def.2026.overall.all.explosive_rate",
+        "label": "DET defense: explosive-play rate, all plays",
+        "value": 0.0805,
+        "display": "8%",
+        "unit": "rate",
+        "n": 957,
+        "low_sample": false,
+        "league_value": 0.0868,
+        "league_display": "9%"
+      },
+      {
+        "id": "DET.def.2026.overall.all.blitz_rate",
+        "label": "DET defense: blitz rate, all plays",
+        "value": 0.2776,
+        "display": "28%",
+        "unit": "rate",
+        "n": 957,
+        "low_sample": false,
+        "league_value": 0.3133,
+        "league_display": "31%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d1-long.success_rate",
+        "label": "DET defense: success rate, 1st & long",
+        "value": 0.4635,
+        "display": "46%",
+        "unit": "rate",
+        "n": 384,
+        "low_sample": false,
+        "league_value": 0.4388,
+        "league_display": "44%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d1-long.run_success_rate",
+        "label": "DET defense: run success rate, 1st & long",
+        "value": 0.3671,
+        "display": "37%",
+        "unit": "rate",
+        "n": 384,
+        "low_sample": false,
+        "league_value": 0.3804,
+        "league_display": "38%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d1-long.pass_success_rate",
+        "label": "DET defense: dropback success rate, 1st & long",
+        "value": 0.531,
+        "display": "53%",
+        "unit": "rate",
+        "n": 384,
+        "low_sample": false,
+        "league_value": 0.4997,
+        "league_display": "50%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d1-long.explosive_rate",
+        "label": "DET defense: explosive-play rate, 1st & long",
+        "value": 0.0938,
+        "display": "9%",
+        "unit": "rate",
+        "n": 384,
+        "low_sample": false,
+        "league_value": 0.0986,
+        "league_display": "10%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d3-short.success_rate",
+        "label": "DET defense: success rate, 3rd & short",
+        "value": 0.678,
+        "display": "68%",
+        "unit": "rate",
+        "n": 59,
+        "low_sample": false,
+        "league_value": 0.6039,
+        "league_display": "60%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d3-short.run_success_rate",
+        "label": "DET defense: run success rate, 3rd & short",
+        "value": 0.8276,
+        "display": "83%",
+        "unit": "rate",
+        "n": 59,
+        "low_sample": false,
+        "league_value": 0.6634,
+        "league_display": "66%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d3-short.blitz_rate",
+        "label": "DET defense: blitz rate, 3rd & short",
+        "value": 0.2414,
+        "display": "24%",
+        "unit": "rate",
+        "n": 59,
+        "low_sample": false,
+        "league_value": 0.3892,
+        "league_display": "39%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d3-long.pass_success_rate",
+        "label": "DET defense: dropback success rate, 3rd & long",
+        "value": 0.3137,
+        "display": "31%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.3269,
+        "league_display": "33%"
+      },
+      {
+        "id": "DET.def.2026.down_dist.d3-long.blitz_rate",
+        "label": "DET defense: blitz rate, 3rd & long",
+        "value": 0.4694,
+        "display": "47%",
+        "unit": "rate",
+        "n": 51,
+        "low_sample": false,
+        "league_value": 0.4491,
+        "league_display": "45%"
+      },
+      {
+        "id": "DET.def.2026.zone.red_zone.success_rate",
+        "label": "DET defense: success rate, red zone",
+        "value": 0.5039,
+        "display": "50%",
+        "unit": "rate",
+        "n": 127,
+        "low_sample": false,
+        "league_value": 0.4512,
+        "league_display": "45%"
+      },
+      {
+        "id": "DET.def.2026.zone.red_zone.epa_per_play",
+        "label": "DET defense: EPA/play, red zone",
+        "value": 0.13,
+        "display": "+0.13",
+        "unit": "epa",
+        "n": 127,
+        "low_sample": false,
+        "league_value": 0.0516,
+        "league_display": "+0.05"
+      },
+      {
+        "id": "DET.def.2026.zone.red_zone.pass_success_rate",
+        "label": "DET defense: dropback success rate, red zone",
+        "value": 0.5181,
+        "display": "52%",
+        "unit": "rate",
+        "n": 127,
+        "low_sample": false,
+        "league_value": 0.4288,
+        "league_display": "43%"
+      },
+      {
+        "id": "DET.def.2026.score_time.trail_1_8-two_minute.pass_success_rate",
+        "label": "DET defense: dropback success rate, trailing by one score, two-minute",
+        "value": 0.4667,
+        "display": "47%",
+        "unit": "rate",
+        "n": 72,
+        "low_sample": false,
+        "league_value": 0.4449,
+        "league_display": "44%"
+      }
+    ]
+  },
+  "headline": "Leverage high play-action and pass rates on 1st & long, and exploit DET's high blitz rate with quick, intermediate routes and screen options.",
+  "keys": [
+    {
+      "detail": "CHI offense has a 54% play-action rate on 1st & long, well above league average, and a 4% pass rate over expected, indicating a strong tendency to use play-action to create mismatches.",
+      "stat_ids": [
+        "CHI.off.2026.down_dist.d1-long.play_action_rate",
+        "CHI.off.2026.down_dist.d1-long.proe"
+      ],
+      "title": "High Play-Action on 1st & Long"
+    },
+    {
+      "detail": "DET defense has a 47% blitz rate on 3rd & long, well above league average, and a 9% explosive-play rate, suggesting a high-pressure, aggressive front that favors quick, short dropbacks and screens.",
+      "stat_ids": [
+        "DET.def.2026.down_dist.d3-long.blitz_rate",
+        "DET.def.2026.down_dist.d3-long.pass_success_rate"
+      ],
+      "title": "DET's High Blitz on 3rd & Long"
+    },
+    {
+      "detail": "CHI offense has a 44% pass rate in the red zone, below league average, and a +0.11 EPA/play, indicating a strong EPA output despite lower pass volume; this suggests a need for quick, high-impact passes to maintain clock and field position.",
+      "stat_ids": [
+        "CHI.off.2026.zone.red_zone.pass_rate",
+        "CHI.off.2026.zone.red_zone.epa_per_play"
+      ],
+      "title": "Red Zone EPA Efficiency"
+    }
+  ],
+  "situational_calls": {
+    "early_down": {
+      "alternatives": [
+        {
+          "concept": "Play-action",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "play_action",
+          "pressure": null,
+          "when": "early_down"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Play-action",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "play_action",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CHI.off.2026.down_dist.d1-long.play_action_rate"
+          ],
+          "text": "CHI has a 54% play-action rate on 1st & long, well above league average, indicating a proven and effective use of play-action to exploit defensive fronts."
+        },
+        {
+          "stat_ids": [
+            "CHI.off.2026.overall.all.epa_per_play"
+          ],
+          "text": "CHI's overall EPA/play is +0.05, above league average, suggesting a consistent ability to gain efficiency on all plays, especially when using play-action."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_short": {
+      "alternatives": [
+        {
+          "concept": "Inside run",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "inside_run",
+          "pressure": null,
+          "when": "third_short"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Inside run",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "inside_run",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CHI.off.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "CHI has a 65% run success rate on 3rd & short, above league average, indicating strong run efficiency in short-yardage situations."
+        },
+        {
+          "stat_ids": [
+            "DET.def.2026.down_dist.d3-short.run_success_rate"
+          ],
+          "text": "DET has an 83% run success rate on 3rd & short, well above league average, suggesting a strong run defense that may not be as effective against inside runs."
+        }
+      ],
+      "role": "OC"
+    },
+    "third_long": {
+      "alternatives": [
+        {
+          "concept": "Screen",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "screen",
+          "pressure": null,
+          "when": "third_long"
+        }
+      ],
+      "caveats": [],
+      "confidence": "medium",
+      "primary": {
+        "concept": "Screen",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "screen",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CHI.off.2026.down_dist.d3-long.screen_rate"
+          ],
+          "text": "CHI has a 9% screen rate on 3rd & long, above league average, indicating a consistent use of screen plays to create space and avoid pressure."
+        },
+        {
+          "stat_ids": [
+            "DET.def.2026.down_dist.d3-long.blitz_rate"
+          ],
+          "text": "DET has a 47% blitz rate on 3rd & long, above league average, suggesting a high-pressure front that makes screens a viable option to avoid sacks."
+        }
+      ],
+      "role": "OC"
+    },
+    "red_zone": {
+      "alternatives": [
+        {
+          "concept": "Slant",
+          "coverage_shell": null,
+          "direction": "left",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "red_zone"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Slant",
+        "coverage_shell": null,
+        "direction": "left",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CHI.off.2026.zone.red_zone.pass_rate"
+          ],
+          "text": "CHI's red zone pass rate is 44%, below league average, indicating a need to increase pass volume to generate more EPA and field position."
+        },
+        {
+          "stat_ids": [
+            "CHI.off.2026.zone.red_zone.epa_per_play"
+          ],
+          "text": "CHI has a +0.11 EPA/play in the red zone, above league average, suggesting that quick, high-impact passes are effective in this zone."
+        }
+      ],
+      "role": "OC"
+    },
+    "two_minute": {
+      "alternatives": [
+        {
+          "concept": "Quick pass",
+          "coverage_shell": null,
+          "direction": "right",
+          "front": null,
+          "play_family": "quick_pass",
+          "pressure": null,
+          "when": "two_minute"
+        }
+      ],
+      "caveats": [],
+      "confidence": "high",
+      "primary": {
+        "concept": "Quick pass",
+        "coverage_shell": null,
+        "direction": "right",
+        "front": null,
+        "play_family": "quick_pass",
+        "pressure": null
+      },
+      "rationale": [
+        {
+          "stat_ids": [
+            "CHI.off.2026.overall.all.epa_per_play"
+          ],
+          "text": "CHI's overall EPA/play is +0.05, above league average, suggesting that quick, high-impact passes are effective in time-constrained situations."
+        },
+        {
+          "stat_ids": [
+            "DET.def.2026.score_time.trail_1_8-two_minute.pass_success_rate"
+          ],
+          "text": "DET has a 47% dropback success rate in two-minute situations, above league average, indicating a strong defensive presence that may be exploited with quick, high-velocity passes."
+        }
+      ],
+      "role": "OC"
+    }
+  }
+}
